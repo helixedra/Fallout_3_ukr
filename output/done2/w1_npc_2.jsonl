@@ -1,0 +1,705 @@
+{"id": "NPC_:00064915:FULL:0", "rec": "NPC_", "form_id": "00064915", "edid": "CG04Vault101Security05", "sub": "FULL", "idx": 0, "src": "Officer Richards", "dst": "Офіцер Річардс"}
+{"id": "NPC_:00064911:FULL:0", "rec": "NPC_", "form_id": "00064911", "edid": "CG04Vault101Security04", "sub": "FULL", "idx": 0, "src": "Officer Gomez", "dst": "Офіцер Гомес"}
+{"id": "NPC_:00064910:FULL:0", "rec": "NPC_", "form_id": "00064910", "edid": "CG04Vault101Security03", "sub": "FULL", "idx": 0, "src": "Officer Mack", "dst": "Офіцер Мак"}
+{"id": "NPC_:0006490F:FULL:0", "rec": "NPC_", "form_id": "0006490F", "edid": "CG04Vault101Security02", "sub": "FULL", "idx": 0, "src": "Officer Kendall", "dst": "Офіцер Кендалл"}
+{"id": "NPC_:0006490D:FULL:0", "rec": "NPC_", "form_id": "0006490D", "edid": "CG04Vault101Security01", "sub": "FULL", "idx": 0, "src": "Security Chief Hannon", "dst": "Начальник охорони Геннон"}
+{"id": "NPC_:00064906:FULL:0", "rec": "NPC_", "form_id": "00064906", "edid": "FFER69Slave", "sub": "FULL", "idx": 0, "src": "Escaped Slave", "dst": "Раб-утікач"}
+{"id": "NPC_:00063BFA:FULL:0", "rec": "NPC_", "form_id": "00063BFA", "edid": "CrazyWolfgang", "sub": "FULL", "idx": 0, "src": "Crazy Wolfgang", "dst": "Божевільний Вольфганг"}
+{"id": "NPC_:00063BF9:FULL:0", "rec": "NPC_", "form_id": "00063BF9", "edid": "LuckyHarith", "sub": "FULL", "idx": 0, "src": "Lucky Harith", "dst": "Щасливчик Гаріт"}
+{"id": "NPC_:00063BF8:FULL:0", "rec": "NPC_", "form_id": "00063BF8", "edid": "Crow", "sub": "FULL", "idx": 0, "src": "Crow", "dst": "Ворон"}
+{"id": "NPC_:00063BF7:FULL:0", "rec": "NPC_", "form_id": "00063BF7", "edid": "DocHoff", "sub": "FULL", "idx": 0, "src": "Doc Hoff", "dst": "Док Гофф"}
+{"id": "NPC_:00062AB2:FULL:0", "rec": "NPC_", "form_id": "00062AB2", "edid": "LLSlaver", "sub": "FULL", "idx": 0, "src": "Child Slaver", "dst": "Работорговець дітьми"}
+{"id": "NPC_:000617E7:FULL:0", "rec": "NPC_", "form_id": "000617E7", "edid": "YaoGuaiDenDeadSettler01", "sub": "FULL", "idx": 0, "src": "Dead Settler", "dst": "Мертвий поселенець"}
+{"id": "NPC_:00061794:FULL:0", "rec": "NPC_", "form_id": "00061794", "edid": "Biwwy", "sub": "FULL", "idx": 0, "src": "Biwwy", "dst": "Бівві"}
+{"id": "NPC_:000606CD:FULL:0", "rec": "NPC_", "form_id": "000606CD", "edid": "LDCapitolBuildingDead1", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0005F9CE:FULL:0", "rec": "NPC_", "form_id": "0005F9CE", "edid": "Stranger", "sub": "FULL", "idx": 0, "src": "Mysterious Stranger", "dst": "Таємничий незнайомець"}
+{"id": "NPC_:0005EDDF:FULL:0", "rec": "NPC_", "form_id": "0005EDDF", "edid": "CG00Mom", "sub": "FULL", "idx": 0, "src": "Catherine", "dst": "Кетрін"}
+{"id": "NPC_:0005CFE8:FULL:0", "rec": "NPC_", "form_id": "0005CFE8", "edid": "MQ05EnclaveGoon", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:000599A3:FULL:0", "rec": "NPC_", "form_id": "000599A3", "edid": "FFEU10NPC1", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:00059412:FULL:0", "rec": "NPC_", "form_id": "00059412", "edid": "CCTrader2", "sub": "FULL", "idx": 0, "src": "Caravan Trader", "dst": "Караванний торговець"}
+{"id": "NPC_:00059411:FULL:0", "rec": "NPC_", "form_id": "00059411", "edid": "CCTrader1", "sub": "FULL", "idx": 0, "src": "Caravan Trader", "dst": "Караванний торговець"}
+{"id": "NPC_:00058827:FULL:0", "rec": "NPC_", "form_id": "00058827", "edid": "FFDCArlingtonBoS01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:00058826:FULL:0", "rec": "NPC_", "form_id": "00058826", "edid": "FFDCArlingtonBoS02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:00058059:FULL:0", "rec": "NPC_", "form_id": "00058059", "edid": "FFEU09NPC", "sub": "FULL", "idx": 0, "src": "Mel", "dst": "Мел"}
+{"id": "NPC_:0003E554:FULL:0", "rec": "NPC_", "form_id": "0003E554", "edid": "LvlRegulatorGun", "sub": "FULL", "idx": 0, "src": "Regulator", "dst": "Регулятор"}
+{"id": "NPC_:0003E553:FULL:0", "rec": "NPC_", "form_id": "0003E553", "edid": "FFHitSquadDCReg01", "sub": "FULL", "idx": 0, "src": "Regulator", "dst": "Регулятор"}
+{"id": "NPC_:0003E552:FULL:0", "rec": "NPC_", "form_id": "0003E552", "edid": "FFHitSquadDCReg02", "sub": "FULL", "idx": 0, "src": "Regulator", "dst": "Регулятор"}
+{"id": "NPC_:0003E551:FULL:0", "rec": "NPC_", "form_id": "0003E551", "edid": "FFHitSquadDCRegLeader", "sub": "FULL", "idx": 0, "src": "Regulator", "dst": "Регулятор"}
+{"id": "NPC_:0002E032:FULL:0", "rec": "NPC_", "form_id": "0002E032", "edid": "FFDCChesterbrookBoS02", "sub": "FULL", "idx": 0, "src": "Paladin Northup", "dst": "Паладин Нортап"}
+{"id": "NPC_:0002C9F7:FULL:0", "rec": "NPC_", "form_id": "0002C9F7", "edid": "Vault101Security05", "sub": "FULL", "idx": 0, "src": "Officer Richards", "dst": "Офіцер Річардс"}
+{"id": "NPC_:000290A6:FULL:0", "rec": "NPC_", "form_id": "000290A6", "edid": "CG00Dad", "sub": "FULL", "idx": 0, "src": "Dad", "dst": "Тато"}
+{"id": "NPC_:000290A3:FULL:0", "rec": "NPC_", "form_id": "000290A3", "edid": "CG00DoctorLi", "sub": "FULL", "idx": 0, "src": "Doctor Li", "dst": "Доктор Лі"}
+{"id": "NPC_:00052163:FULL:0", "rec": "NPC_", "form_id": "00052163", "edid": "FFDCRockCreekHunter07", "sub": "FULL", "idx": 0, "src": "Rock Crick Hunter", "dst": "Мисливець із Рок-Крік"}
+{"id": "NPC_:00052162:FULL:0", "rec": "NPC_", "form_id": "00052162", "edid": "FFDCRockCreekHunter06", "sub": "FULL", "idx": 0, "src": "Rock Crick Hunter", "dst": "Мисливець із Рок-Крік"}
+{"id": "NPC_:00052161:FULL:0", "rec": "NPC_", "form_id": "00052161", "edid": "FFDCRockCreekHunter05", "sub": "FULL", "idx": 0, "src": "Rock Crick Hunter", "dst": "Мисливець із Рок-Крік"}
+{"id": "NPC_:00052160:FULL:0", "rec": "NPC_", "form_id": "00052160", "edid": "FFDCRockCreekHunter04", "sub": "FULL", "idx": 0, "src": "Rock Crick Hunter", "dst": "Мисливець із Рок-Крік"}
+{"id": "NPC_:0005215F:FULL:0", "rec": "NPC_", "form_id": "0005215F", "edid": "GrandmaSparkle", "sub": "FULL", "idx": 0, "src": "Grandma Sparkle", "dst": "Бабуся Спаркл"}
+{"id": "NPC_:0005215E:FULL:0", "rec": "NPC_", "form_id": "0005215E", "edid": "FFDCRockCreekHunter02", "sub": "FULL", "idx": 0, "src": "Rock Crick Hunter", "dst": "Мисливець із Рок-Крік"}
+{"id": "NPC_:0005215D:FULL:0", "rec": "NPC_", "form_id": "0005215D", "edid": "FFDCRockCreekHunter01", "sub": "FULL", "idx": 0, "src": "Rock Crick Hunter", "dst": "Мисливець із Рок-Крік"}
+{"id": "NPC_:0005213F:FULL:0", "rec": "NPC_", "form_id": "0005213F", "edid": "FFDCAdamsMorganPreacher", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0005213B:FULL:0", "rec": "NPC_", "form_id": "0005213B", "edid": "FFDCAdamsMorganCrazedWastelander", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0005157A:FULL:0", "rec": "NPC_", "form_id": "0005157A", "edid": "ChristineKendall", "sub": "FULL", "idx": 0, "src": "Christine Kendall", "dst": "Крістін Кендалл"}
+{"id": "NPC_:0004F47F:FULL:0", "rec": "NPC_", "form_id": "0004F47F", "edid": "FFER12NPCNormal", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:0004F47E:FULL:0", "rec": "NPC_", "form_id": "0004F47E", "edid": "FFER12NPCFatman", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:0004E896:FULL:0", "rec": "NPC_", "form_id": "0004E896", "edid": "FreddieGomez", "sub": "FULL", "idx": 0, "src": "Freddie Gomez", "dst": "Фредді Гомес"}
+{"id": "NPC_:0004E895:FULL:0", "rec": "NPC_", "form_id": "0004E895", "edid": "SusieMack", "sub": "FULL", "idx": 0, "src": "Susie Mack", "dst": "Сьюзі Мак"}
+{"id": "NPC_:0004E894:FULL:0", "rec": "NPC_", "form_id": "0004E894", "edid": "WallyMack", "sub": "FULL", "idx": 0, "src": "Wally Mack", "dst": "Воллі Мак"}
+{"id": "NPC_:0004CFC7:FULL:0", "rec": "NPC_", "form_id": "0004CFC7", "edid": "LDFortCTara", "sub": "FULL", "idx": 0, "src": "Tara", "dst": "Тара"}
+{"id": "NPC_:0004BF63:FULL:0", "rec": "NPC_", "form_id": "0004BF63", "edid": "Talon1GunHMDEAD", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004B359:FULL:0", "rec": "NPC_", "form_id": "0004B359", "edid": "Vault106LunaticTEMPLATE", "sub": "FULL", "idx": 0, "src": "Insane Survivor", "dst": "Божевільний уцілілий"}
+{"id": "NPC_:0004837F:FULL:0", "rec": "NPC_", "form_id": "0004837F", "edid": "EvergreenMillsSlave02", "sub": "FULL", "idx": 0, "src": "Slave", "dst": "Раб"}
+{"id": "NPC_:0004837D:FULL:0", "rec": "NPC_", "form_id": "0004837D", "edid": "EvergreenMillsSlave01", "sub": "FULL", "idx": 0, "src": "Slave", "dst": "Раб"}
+{"id": "NPC_:00048127:FULL:0", "rec": "NPC_", "form_id": "00048127", "edid": "MS06Slaver07", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00048122:FULL:0", "rec": "NPC_", "form_id": "00048122", "edid": "RonaldLarenDead", "sub": "FULL", "idx": 0, "src": "Ronald Laren", "dst": "Рональд Ларен"}
+{"id": "NPC_:000474C5:FULL:0", "rec": "NPC_", "form_id": "000474C5", "edid": "FFEU06NPC1", "sub": "FULL", "idx": 0, "src": "Laszlo Radford", "dst": "Ласло Редфорд"}
+{"id": "NPC_:000464F8:FULL:0", "rec": "NPC_", "form_id": "000464F8", "edid": "MS06Slaver06", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000464F7:FULL:0", "rec": "NPC_", "form_id": "000464F7", "edid": "MS06Slaver05", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000464F6:FULL:0", "rec": "NPC_", "form_id": "000464F6", "edid": "MS06Slaver04", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000458BE:FULL:0", "rec": "NPC_", "form_id": "000458BE", "edid": "FFEU53Sniper", "sub": "FULL", "idx": 0, "src": "Sam Warrick", "dst": "Сем Воррік"}
+{"id": "NPC_:0001816A:FULL:0", "rec": "NPC_", "form_id": "0001816A", "edid": "CGPresetAfricanAmericanF01", "sub": "FULL", "idx": 0, "src": "raceAfricanAmericanF01", "dst": "raceAfricanAmericanF01"}
+{"id": "NPC_:000444AB:FULL:0", "rec": "NPC_", "form_id": "000444AB", "edid": "Talon3MissileHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:000444A9:FULL:0", "rec": "NPC_", "form_id": "000444A9", "edid": "Talon3MissileCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:000444A7:FULL:0", "rec": "NPC_", "form_id": "000444A7", "edid": "Talon3MissileAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:000444A4:FULL:0", "rec": "NPC_", "form_id": "000444A4", "edid": "Talon3MissileAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:000444A3:FULL:0", "rec": "NPC_", "form_id": "000444A3", "edid": "Talon2SpecialHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:000444A1:FULL:0", "rec": "NPC_", "form_id": "000444A1", "edid": "Talon2SpecialCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004449E:FULL:0", "rec": "NPC_", "form_id": "0004449E", "edid": "Talon2SpecialAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004449C:FULL:0", "rec": "NPC_", "form_id": "0004449C", "edid": "Talon2SpecialAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044491:FULL:0", "rec": "NPC_", "form_id": "00044491", "edid": "Talon3MeleeHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004448F:FULL:0", "rec": "NPC_", "form_id": "0004448F", "edid": "Talon3MeleeCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004448D:FULL:0", "rec": "NPC_", "form_id": "0004448D", "edid": "Talon3MeleeAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004448A:FULL:0", "rec": "NPC_", "form_id": "0004448A", "edid": "Talon3MeleeAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044489:FULL:0", "rec": "NPC_", "form_id": "00044489", "edid": "Talon2MeleeHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044487:FULL:0", "rec": "NPC_", "form_id": "00044487", "edid": "Talon2MeleeCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044485:FULL:0", "rec": "NPC_", "form_id": "00044485", "edid": "Talon2MeleeAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044481:FULL:0", "rec": "NPC_", "form_id": "00044481", "edid": "Talon2MeleeAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044480:FULL:0", "rec": "NPC_", "form_id": "00044480", "edid": "Talon1MeleeHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004447E:FULL:0", "rec": "NPC_", "form_id": "0004447E", "edid": "Talon1MeleeCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004447C:FULL:0", "rec": "NPC_", "form_id": "0004447C", "edid": "Talon1MeleeAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004445A:FULL:0", "rec": "NPC_", "form_id": "0004445A", "edid": "Talon3GunHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044458:FULL:0", "rec": "NPC_", "form_id": "00044458", "edid": "Talon3GunCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044456:FULL:0", "rec": "NPC_", "form_id": "00044456", "edid": "Talon3GunAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044453:FULL:0", "rec": "NPC_", "form_id": "00044453", "edid": "Talon3GunAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044452:FULL:0", "rec": "NPC_", "form_id": "00044452", "edid": "Talon2GunHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044450:FULL:0", "rec": "NPC_", "form_id": "00044450", "edid": "Talon2GunCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004444E:FULL:0", "rec": "NPC_", "form_id": "0004444E", "edid": "Talon2GunAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:0004444B:FULL:0", "rec": "NPC_", "form_id": "0004444B", "edid": "Talon2GunAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044449:FULL:0", "rec": "NPC_", "form_id": "00044449", "edid": "Talon1GunHM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044447:FULL:0", "rec": "NPC_", "form_id": "00044447", "edid": "Talon1GunCM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044446:FULL:0", "rec": "NPC_", "form_id": "00044446", "edid": "Talon1GunAM", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044443:FULL:0", "rec": "NPC_", "form_id": "00044443", "edid": "Talon1MeleeAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00044442:FULL:0", "rec": "NPC_", "form_id": "00044442", "edid": "Talon1GunAAMTEMPLATE", "sub": "FULL", "idx": 0, "src": "Talon Company Merc", "dst": "Найманець компанії «Кіготь»"}
+{"id": "NPC_:00043DEC:FULL:0", "rec": "NPC_", "form_id": "00043DEC", "edid": "DefenderRockfowl", "sub": "FULL", "idx": 0, "src": "Defender Rockfowl", "dst": "Захисник Рокфаул"}
+{"id": "NPC_:00043DEB:FULL:0", "rec": "NPC_", "form_id": "00043DEB", "edid": "DefenderMorgan", "sub": "FULL", "idx": 0, "src": "Defender Morgan", "dst": "Захисник Морган"}
+{"id": "NPC_:00042861:FULL:0", "rec": "NPC_", "form_id": "00042861", "edid": "MegatonClinicPatient01", "sub": "FULL", "idx": 0, "src": "Patient", "dst": "Пацієнт"}
+{"id": "NPC_:00042860:FULL:0", "rec": "NPC_", "form_id": "00042860", "edid": "MegatonClinicPatient03", "sub": "FULL", "idx": 0, "src": "Patient", "dst": "Пацієнт"}
+{"id": "NPC_:0004285F:FULL:0", "rec": "NPC_", "form_id": "0004285F", "edid": "MegatonClinicPatient02", "sub": "FULL", "idx": 0, "src": "Patient", "dst": "Пацієнт"}
+{"id": "NPC_:0004171E:FULL:0", "rec": "NPC_", "form_id": "0004171E", "edid": "MegatonChildOfAtom04", "sub": "FULL", "idx": 0, "src": "Child of Atom", "dst": "Дитя Атома"}
+{"id": "NPC_:0004171D:FULL:0", "rec": "NPC_", "form_id": "0004171D", "edid": "MegatonChildOfAtom03", "sub": "FULL", "idx": 0, "src": "Child of Atom", "dst": "Дитя Атома"}
+{"id": "NPC_:0004171C:FULL:0", "rec": "NPC_", "form_id": "0004171C", "edid": "MegatonChildOfAtom02", "sub": "FULL", "idx": 0, "src": "Child of Atom", "dst": "Дитя Атома"}
+{"id": "NPC_:0004171B:FULL:0", "rec": "NPC_", "form_id": "0004171B", "edid": "MegatonChildOfAtom01", "sub": "FULL", "idx": 0, "src": "Child of Atom", "dst": "Дитя Атома"}
+{"id": "NPC_:00041712:FULL:0", "rec": "NPC_", "form_id": "00041712", "edid": "MegatonBrassLanternCustomer03", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:00041711:FULL:0", "rec": "NPC_", "form_id": "00041711", "edid": "MegatonBrassLanternCustomer02", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:00041710:FULL:0", "rec": "NPC_", "form_id": "00041710", "edid": "MegatonBrassLanternCustomer01", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:00041708:FULL:0", "rec": "NPC_", "form_id": "00041708", "edid": "MegatonMoriartysCustomer03", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:00041706:FULL:0", "rec": "NPC_", "form_id": "00041706", "edid": "MegatonMoriartysCustomer02", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:00041704:FULL:0", "rec": "NPC_", "form_id": "00041704", "edid": "MegatonMoriartysCustomer01", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:0004168A:FULL:0", "rec": "NPC_", "form_id": "0004168A", "edid": "LDGary1", "sub": "FULL", "idx": 0, "src": "Gary 1", "dst": "Гері 1"}
+{"id": "NPC_:00041688:FULL:0", "rec": "NPC_", "form_id": "00041688", "edid": "LDGary12", "sub": "FULL", "idx": 0, "src": "Gary 12", "dst": "Гері 12"}
+{"id": "NPC_:00041686:FULL:0", "rec": "NPC_", "form_id": "00041686", "edid": "LDGary17", "sub": "FULL", "idx": 0, "src": "Gary 17", "dst": "Гері 17"}
+{"id": "NPC_:00041684:FULL:0", "rec": "NPC_", "form_id": "00041684", "edid": "LDGary47", "sub": "FULL", "idx": 0, "src": "Gary 47", "dst": "Гері 47"}
+{"id": "NPC_:00041682:FULL:0", "rec": "NPC_", "form_id": "00041682", "edid": "LDGary43", "sub": "FULL", "idx": 0, "src": "Gary 43", "dst": "Гері 43"}
+{"id": "NPC_:00041680:FULL:0", "rec": "NPC_", "form_id": "00041680", "edid": "LDGary27", "sub": "FULL", "idx": 0, "src": "Gary 27", "dst": "Гері 27"}
+{"id": "NPC_:0004167E:FULL:0", "rec": "NPC_", "form_id": "0004167E", "edid": "LDGary33", "sub": "FULL", "idx": 0, "src": "Gary 33", "dst": "Гері 33"}
+{"id": "NPC_:0004167C:FULL:0", "rec": "NPC_", "form_id": "0004167C", "edid": "LDGary29", "sub": "FULL", "idx": 0, "src": "Gary 29", "dst": "Гері 29"}
+{"id": "NPC_:0004167A:FULL:0", "rec": "NPC_", "form_id": "0004167A", "edid": "LDGary25", "sub": "FULL", "idx": 0, "src": "Gary 25", "dst": "Гері 25"}
+{"id": "NPC_:00041677:FULL:0", "rec": "NPC_", "form_id": "00041677", "edid": "LDGary32", "sub": "FULL", "idx": 0, "src": "Gary 32", "dst": "Гері 32"}
+{"id": "NPC_:00040EF8:FULL:0", "rec": "NPC_", "form_id": "00040EF8", "edid": "FFEU51Hunter3", "sub": "FULL", "idx": 0, "src": "Hunter", "dst": "Мисливець"}
+{"id": "NPC_:00040EF7:FULL:0", "rec": "NPC_", "form_id": "00040EF7", "edid": "FFEU51Hunter2", "sub": "FULL", "idx": 0, "src": "Hunter", "dst": "Мисливець"}
+{"id": "NPC_:00040EF6:FULL:0", "rec": "NPC_", "form_id": "00040EF6", "edid": "FFER63Hunter", "sub": "FULL", "idx": 0, "src": "Hunter", "dst": "Мисливець"}
+{"id": "NPC_:00040EF5:FULL:0", "rec": "NPC_", "form_id": "00040EF5", "edid": "FFEU51Hunter1", "sub": "FULL", "idx": 0, "src": "Hunter", "dst": "Мисливець"}
+{"id": "NPC_:00040C39:FULL:0", "rec": "NPC_", "form_id": "00040C39", "edid": "ProtectorCasdin", "sub": "FULL", "idx": 0, "src": "Protector Casdin", "dst": "Протектор Касдін"}
+{"id": "NPC_:000406A9:FULL:0", "rec": "NPC_", "form_id": "000406A9", "edid": "FFER10NPC1", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:0003A587:FULL:0", "rec": "NPC_", "form_id": "0003A587", "edid": "FFER08Hunter", "sub": "FULL", "idx": 0, "src": "Hunter", "dst": "Мисливець"}
+{"id": "NPC_:0003A586:FULL:0", "rec": "NPC_", "form_id": "0003A586", "edid": "LvlHunter", "sub": "FULL", "idx": 0, "src": "Hunter", "dst": "Мисливець"}
+{"id": "NPC_:00037804:FULL:0", "rec": "NPC_", "form_id": "00037804", "edid": "FFER06NPC1", "sub": "FULL", "idx": 0, "src": "Wasteland Doctor", "dst": "Лікар Пустки"}
+{"id": "NPC_:00030A41:FULL:0", "rec": "NPC_", "form_id": "00030A41", "edid": "CGPresetHispanicM02", "sub": "FULL", "idx": 0, "src": "raceHispanicM02", "dst": "raceHispanicM02"}
+{"id": "NPC_:00030A40:FULL:0", "rec": "NPC_", "form_id": "00030A40", "edid": "CGPresetHispanicM01", "sub": "FULL", "idx": 0, "src": "raceHispanicM01", "dst": "raceHispanicM01"}
+{"id": "NPC_:00030A39:FULL:0", "rec": "NPC_", "form_id": "00030A39", "edid": "CGPresetHispanicF02", "sub": "FULL", "idx": 0, "src": "raceHispanicF02", "dst": "raceHispanicF02"}
+{"id": "NPC_:00030A2E:FULL:0", "rec": "NPC_", "form_id": "00030A2E", "edid": "CGPresetHispanicF01", "sub": "FULL", "idx": 0, "src": "raceHispanicF01", "dst": "raceHispanicF01"}
+{"id": "NPC_:00030A17:FULL:0", "rec": "NPC_", "form_id": "00030A17", "edid": "CGPresetCaucasianM02", "sub": "FULL", "idx": 0, "src": "raceCaucasianM02", "dst": "raceCaucasianM02"}
+{"id": "NPC_:000309FE:FULL:0", "rec": "NPC_", "form_id": "000309FE", "edid": "CGPresetCaucasianM01", "sub": "FULL", "idx": 0, "src": "raceCaucasianM01", "dst": "raceCaucasianM01"}
+{"id": "NPC_:000309FA:FULL:0", "rec": "NPC_", "form_id": "000309FA", "edid": "CGPresetCaucasianF02", "sub": "FULL", "idx": 0, "src": "raceCaucasianF02", "dst": "raceCaucasianF02"}
+{"id": "NPC_:000309F4:FULL:0", "rec": "NPC_", "form_id": "000309F4", "edid": "CGPresetCaucasianF01", "sub": "FULL", "idx": 0, "src": "raceCaucasianF01", "dst": "raceCaucasianF01"}
+{"id": "NPC_:000309F3:FULL:0", "rec": "NPC_", "form_id": "000309F3", "edid": "CGPresetAsianM02", "sub": "FULL", "idx": 0, "src": "raceAsianM02", "dst": "raceAsianM02"}
+{"id": "NPC_:000309F2:FULL:0", "rec": "NPC_", "form_id": "000309F2", "edid": "CGPresetAsianM01", "sub": "FULL", "idx": 0, "src": "raceAsianM01", "dst": "raceAsianM01"}
+{"id": "NPC_:000309EB:FULL:0", "rec": "NPC_", "form_id": "000309EB", "edid": "CGPresetAsianF02", "sub": "FULL", "idx": 0, "src": "raceAsianF02", "dst": "raceAsianF02"}
+{"id": "NPC_:000309E9:FULL:0", "rec": "NPC_", "form_id": "000309E9", "edid": "CGPresetAsianF01", "sub": "FULL", "idx": 0, "src": "raceAsianF01", "dst": "raceAsianF01"}
+{"id": "NPC_:000309E7:FULL:0", "rec": "NPC_", "form_id": "000309E7", "edid": "CGPresetAfricanAmericanM02", "sub": "FULL", "idx": 0, "src": "raceAfricanAmericanM02", "dst": "raceAfricanAmericanM02"}
+{"id": "NPC_:000309E5:FULL:0", "rec": "NPC_", "form_id": "000309E5", "edid": "CGPresetAfricanAmericanM01", "sub": "FULL", "idx": 0, "src": "raceAfricanAmericanM01", "dst": "raceAfricanAmericanM01"}
+{"id": "NPC_:000309DA:FULL:0", "rec": "NPC_", "form_id": "000309DA", "edid": "CGPresetAfricanAmericanF02", "sub": "FULL", "idx": 0, "src": "raceAfricanAmericanF02", "dst": "raceAfricanAmericanF02"}
+{"id": "NPC_:000307BA:FULL:0", "rec": "NPC_", "form_id": "000307BA", "edid": "FFER59Scavenger", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:000302CC:FULL:0", "rec": "NPC_", "form_id": "000302CC", "edid": "FFER58NPC1", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:000302CB:FULL:0", "rec": "NPC_", "form_id": "000302CB", "edid": "FFER05NPC1", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:000302CA:FULL:0", "rec": "NPC_", "form_id": "000302CA", "edid": "LvlScavenger", "sub": "FULL", "idx": 0, "src": "Scavenger", "dst": "Сміттяр"}
+{"id": "NPC_:0002FB18:FULL:0", "rec": "NPC_", "form_id": "0002FB18", "edid": "FFER57Slave", "sub": "FULL", "idx": 0, "src": "Escaped Slave", "dst": "Раб-утікач"}
+{"id": "NPC_:0002FA28:FULL:0", "rec": "NPC_", "form_id": "0002FA28", "edid": "FFER56Slave", "sub": "FULL", "idx": 0, "src": "Slave", "dst": "Раб"}
+{"id": "NPC_:0002F7A0:FULL:0", "rec": "NPC_", "form_id": "0002F7A0", "edid": "FFER55Slaver", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:0002F6E1:FULL:0", "rec": "NPC_", "form_id": "0002F6E1", "edid": "Raider3GunHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6E0:FULL:0", "rec": "NPC_", "form_id": "0002F6E0", "edid": "Raider3GunHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6DF:FULL:0", "rec": "NPC_", "form_id": "0002F6DF", "edid": "Raider3GunCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6DE:FULL:0", "rec": "NPC_", "form_id": "0002F6DE", "edid": "Raider3GunCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6DD:FULL:0", "rec": "NPC_", "form_id": "0002F6DD", "edid": "Raider3GunAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6DC:FULL:0", "rec": "NPC_", "form_id": "0002F6DC", "edid": "Raider3GunAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6DB:FULL:0", "rec": "NPC_", "form_id": "0002F6DB", "edid": "Raider3GunAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6DA:FULL:0", "rec": "NPC_", "form_id": "0002F6DA", "edid": "Raider3GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D9:FULL:0", "rec": "NPC_", "form_id": "0002F6D9", "edid": "Raider1GunHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D8:FULL:0", "rec": "NPC_", "form_id": "0002F6D8", "edid": "Raider1GunHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D7:FULL:0", "rec": "NPC_", "form_id": "0002F6D7", "edid": "Raider1GunCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D6:FULL:0", "rec": "NPC_", "form_id": "0002F6D6", "edid": "Raider1GunCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D5:FULL:0", "rec": "NPC_", "form_id": "0002F6D5", "edid": "Raider1GunAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D4:FULL:0", "rec": "NPC_", "form_id": "0002F6D4", "edid": "Raider1GunAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D3:FULL:0", "rec": "NPC_", "form_id": "0002F6D3", "edid": "Raider1GunAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D2:FULL:0", "rec": "NPC_", "form_id": "0002F6D2", "edid": "Raider1GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D1:FULL:0", "rec": "NPC_", "form_id": "0002F6D1", "edid": "Raider3MeleeHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6D0:FULL:0", "rec": "NPC_", "form_id": "0002F6D0", "edid": "Raider3MeleeHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6CF:FULL:0", "rec": "NPC_", "form_id": "0002F6CF", "edid": "Raider3MeleeCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6CE:FULL:0", "rec": "NPC_", "form_id": "0002F6CE", "edid": "Raider3MeleeCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6CD:FULL:0", "rec": "NPC_", "form_id": "0002F6CD", "edid": "Raider3MeleeAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6CC:FULL:0", "rec": "NPC_", "form_id": "0002F6CC", "edid": "Raider3MeleeAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6CB:FULL:0", "rec": "NPC_", "form_id": "0002F6CB", "edid": "Raider3MeleeAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6CA:FULL:0", "rec": "NPC_", "form_id": "0002F6CA", "edid": "Raider3MeleeAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C9:FULL:0", "rec": "NPC_", "form_id": "0002F6C9", "edid": "Raider2MeleeHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C8:FULL:0", "rec": "NPC_", "form_id": "0002F6C8", "edid": "Raider2MeleeHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C7:FULL:0", "rec": "NPC_", "form_id": "0002F6C7", "edid": "Raider2MeleeCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C6:FULL:0", "rec": "NPC_", "form_id": "0002F6C6", "edid": "Raider2MeleeCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C5:FULL:0", "rec": "NPC_", "form_id": "0002F6C5", "edid": "Raider2MeleeAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C4:FULL:0", "rec": "NPC_", "form_id": "0002F6C4", "edid": "Raider2MeleeAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C3:FULL:0", "rec": "NPC_", "form_id": "0002F6C3", "edid": "Raider2MeleeAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F6C2:FULL:0", "rec": "NPC_", "form_id": "0002F6C2", "edid": "Raider2MeleeAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002F566:FULL:0", "rec": "NPC_", "form_id": "0002F566", "edid": "FFER55Slave", "sub": "FULL", "idx": 0, "src": "Slave", "dst": "Раб"}
+{"id": "NPC_:0002F565:FULL:0", "rec": "NPC_", "form_id": "0002F565", "edid": "LvlSlave", "sub": "FULL", "idx": 0, "src": "Slave", "dst": "Раб"}
+{"id": "NPC_:0002E2A2:FULL:0", "rec": "NPC_", "form_id": "0002E2A2", "edid": "WastelanderHF", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E2A1:FULL:0", "rec": "NPC_", "form_id": "0002E2A1", "edid": "WastelanderHM", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E2A0:FULL:0", "rec": "NPC_", "form_id": "0002E2A0", "edid": "WastelanderCF", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E29F:FULL:0", "rec": "NPC_", "form_id": "0002E29F", "edid": "WastelanderCM", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E29E:FULL:0", "rec": "NPC_", "form_id": "0002E29E", "edid": "WastelanderAF", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E29D:FULL:0", "rec": "NPC_", "form_id": "0002E29D", "edid": "WastelanderAM", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E29C:FULL:0", "rec": "NPC_", "form_id": "0002E29C", "edid": "WastelanderAAM", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002E29B:FULL:0", "rec": "NPC_", "form_id": "0002E29B", "edid": "WastelanderAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:00026362:FULL:0", "rec": "NPC_", "form_id": "00026362", "edid": "MQ08EnclaveGuard02", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00026361:FULL:0", "rec": "NPC_", "form_id": "00026361", "edid": "MQ08EnclaveGuard01", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0003D34A:FULL:0", "rec": "NPC_", "form_id": "0003D34A", "edid": "Agatha", "sub": "FULL", "idx": 0, "src": "Agatha", "dst": "Агата"}
+{"id": "NPC_:0003D347:FULL:0", "rec": "NPC_", "form_id": "0003D347", "edid": "MrBrotch", "sub": "FULL", "idx": 0, "src": "Mr. Brotch", "dst": "Містер Бротч"}
+{"id": "NPC_:0003D346:FULL:0", "rec": "NPC_", "form_id": "0003D346", "edid": "AllenMack", "sub": "FULL", "idx": 0, "src": "Overseer Mack", "dst": "Наглядач Мак"}
+{"id": "NPC_:0003C182:FULL:0", "rec": "NPC_", "form_id": "0003C182", "edid": "MQ09EnclaveScriptedGuard", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0003B280:FULL:0", "rec": "NPC_", "form_id": "0003B280", "edid": "DeadSettler", "sub": "FULL", "idx": 0, "src": "Dead Settler", "dst": "Мертвий поселенець"}
+{"id": "NPC_:0003A389:FULL:0", "rec": "NPC_", "form_id": "0003A389", "edid": "MQ09EnclaveControlRoomGuard", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00039634:FULL:0", "rec": "NPC_", "form_id": "00039634", "edid": "MQ09EnclaveOfficer", "sub": "FULL", "idx": 0, "src": "Enclave Officer", "dst": "Офіцер Анклаву"}
+{"id": "NPC_:00038DF5:FULL:0", "rec": "NPC_", "form_id": "00038DF5", "edid": "AnnaHolt", "sub": "FULL", "idx": 0, "src": "Anna Holt", "dst": "Анна Голт"}
+{"id": "NPC_:000388E3:FULL:0", "rec": "NPC_", "form_id": "000388E3", "edid": "LugNut", "sub": "FULL", "idx": 0, "src": "Lug-Nut", "dst": "Гайка"}
+{"id": "NPC_:000388E1:FULL:0", "rec": "NPC_", "form_id": "000388E1", "edid": "RonaldLaren", "sub": "FULL", "idx": 0, "src": "Ronald Laren", "dst": "Рональд Ларен"}
+{"id": "NPC_:000388DF:FULL:0", "rec": "NPC_", "form_id": "000388DF", "edid": "SierraPetrovita", "sub": "FULL", "idx": 0, "src": "Sierra Petrovita", "dst": "Сьєрра Петровіта"}
+{"id": "NPC_:00038837:FULL:0", "rec": "NPC_", "form_id": "00038837", "edid": "LLKid2", "sub": "FULL", "idx": 0, "src": "Little Lamplighter", "dst": "Мешканець Літтл-Лемплайта"}
+{"id": "NPC_:00038836:FULL:0", "rec": "NPC_", "form_id": "00038836", "edid": "LLKid1", "sub": "FULL", "idx": 0, "src": "Little Lamplighter", "dst": "Мешканець Літтл-Лемплайта"}
+{"id": "NPC_:000384D6:FULL:0", "rec": "NPC_", "form_id": "000384D6", "edid": "Ymir", "sub": "FULL", "idx": 0, "src": "Ymir", "dst": "Імір"}
+{"id": "NPC_:000384D5:FULL:0", "rec": "NPC_", "form_id": "000384D5", "edid": "Jotun", "sub": "FULL", "idx": 0, "src": "Jotun", "dst": "Йотун"}
+{"id": "NPC_:000384D4:FULL:0", "rec": "NPC_", "form_id": "000384D4", "edid": "CarolinaRed", "sub": "FULL", "idx": 0, "src": "Carolina Red", "dst": "Кароліна Ред"}
+{"id": "NPC_:00037142:FULL:0", "rec": "NPC_", "form_id": "00037142", "edid": "ParadiseFallsSlaverGuard04", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00037141:FULL:0", "rec": "NPC_", "form_id": "00037141", "edid": "ParadiseFallsSlaverGuard03", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00037140:FULL:0", "rec": "NPC_", "form_id": "00037140", "edid": "ParadiseFallsSlaverGuard01", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:0003713F:FULL:0", "rec": "NPC_", "form_id": "0003713F", "edid": "ParadiseFallsSlaverGuard02", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00036F86:FULL:0", "rec": "NPC_", "form_id": "00036F86", "edid": "FFER54NPC1", "sub": "FULL", "idx": 0, "src": "Tinker Joe", "dst": "Механік Джо"}
+{"id": "NPC_:00036C1C:FULL:0", "rec": "NPC_", "form_id": "00036C1C", "edid": "AntAgonizer", "sub": "FULL", "idx": 0, "src": "The AntAgonizer", "dst": "Антагоністка"}
+{"id": "NPC_:00036C1B:FULL:0", "rec": "NPC_", "form_id": "00036C1B", "edid": "Mechanist", "sub": "FULL", "idx": 0, "src": "The Mechanist", "dst": "Механіст"}
+{"id": "NPC_:00034202:FULL:0", "rec": "NPC_", "form_id": "00034202", "edid": "CG03ChristineKendall", "sub": "FULL", "idx": 0, "src": "Christine Kendall", "dst": "Крістін Кендалл"}
+{"id": "NPC_:00032F74:FULL:0", "rec": "NPC_", "form_id": "00032F74", "edid": "FFER51NPC02", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00032F73:FULL:0", "rec": "NPC_", "form_id": "00032F73", "edid": "FFER51NPC01", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00032F72:FULL:0", "rec": "NPC_", "form_id": "00032F72", "edid": "FFER51NPC03", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0003210B:FULL:0", "rec": "NPC_", "form_id": "0003210B", "edid": "FFEU04NPC1", "sub": "FULL", "idx": 0, "src": "Wasteland Settler", "dst": "Поселенець Пустки"}
+{"id": "NPC_:0003210A:FULL:0", "rec": "NPC_", "form_id": "0003210A", "edid": "FFEU03NPC4", "sub": "FULL", "idx": 0, "src": "Wasteland Settler", "dst": "Поселенець Пустки"}
+{"id": "NPC_:00032109:FULL:0", "rec": "NPC_", "form_id": "00032109", "edid": "FFEU03NPC3", "sub": "FULL", "idx": 0, "src": "Wasteland Settler", "dst": "Поселенець Пустки"}
+{"id": "NPC_:00032108:FULL:0", "rec": "NPC_", "form_id": "00032108", "edid": "FFEU03NPC2", "sub": "FULL", "idx": 0, "src": "Escaped Slave", "dst": "Раб-утікач"}
+{"id": "NPC_:00032107:FULL:0", "rec": "NPC_", "form_id": "00032107", "edid": "FFEU03NPC1", "sub": "FULL", "idx": 0, "src": "Escaped Slave", "dst": "Раб-утікач"}
+{"id": "NPC_:00031ECA:FULL:0", "rec": "NPC_", "form_id": "00031ECA", "edid": "JoePorter", "sub": "FULL", "idx": 0, "src": "Joe Porter", "dst": "Джо Портер"}
+{"id": "NPC_:00031EC9:FULL:0", "rec": "NPC_", "form_id": "00031EC9", "edid": "UncleRoe", "sub": "FULL", "idx": 0, "src": "Uncle Roe", "dst": "Дядечко Роу"}
+{"id": "NPC_:00031EC8:FULL:0", "rec": "NPC_", "form_id": "00031EC8", "edid": "Machete", "sub": "FULL", "idx": 0, "src": "Machete", "dst": "Мачете"}
+{"id": "NPC_:00031EC7:FULL:0", "rec": "NPC_", "form_id": "00031EC7", "edid": "DerekPacion", "sub": "FULL", "idx": 0, "src": "Derek Pacion", "dst": "Дерек Пасіон"}
+{"id": "NPC_:00031EC6:FULL:0", "rec": "NPC_", "form_id": "00031EC6", "edid": "DominicDEllsadro", "sub": "FULL", "idx": 0, "src": "Dominic D'Ellsadro", "dst": "Домінік Д'Еллсадро"}
+{"id": "NPC_:00031E28:FULL:0", "rec": "NPC_", "form_id": "00031E28", "edid": "FFEU01NPC1", "sub": "FULL", "idx": 0, "src": "Ben Canning", "dst": "Бен Каннінг"}
+{"id": "NPC_:0003197A:FULL:0", "rec": "NPC_", "form_id": "0003197A", "edid": "FredWilks", "sub": "FULL", "idx": 0, "src": "Fred Wilks", "dst": "Фред Вілкс"}
+{"id": "NPC_:00031648:FULL:0", "rec": "NPC_", "form_id": "00031648", "edid": "CG02Stanley", "sub": "FULL", "idx": 0, "src": "Stanley", "dst": "Стенлі"}
+{"id": "NPC_:0003142E:FULL:0", "rec": "NPC_", "form_id": "0003142E", "edid": "UnderworldGhoul06", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:0003142D:FULL:0", "rec": "NPC_", "form_id": "0003142D", "edid": "UnderworldGhoul09", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:0003142C:FULL:0", "rec": "NPC_", "form_id": "0003142C", "edid": "UnderworldGhoul08", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:0003142B:FULL:0", "rec": "NPC_", "form_id": "0003142B", "edid": "UnderworldGhoul13", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:0003142A:FULL:0", "rec": "NPC_", "form_id": "0003142A", "edid": "UnderworldGhoul12", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00031429:FULL:0", "rec": "NPC_", "form_id": "00031429", "edid": "UnderworldGhoul11", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00031428:FULL:0", "rec": "NPC_", "form_id": "00031428", "edid": "UnderworldGhoul10", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00031427:FULL:0", "rec": "NPC_", "form_id": "00031427", "edid": "UnderworldGhoul07", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00030DE1:FULL:0", "rec": "NPC_", "form_id": "00030DE1", "edid": "RoachKing", "sub": "FULL", "idx": 0, "src": "The Roach King", "dst": "Король тарганів"}
+{"id": "NPC_:00030D82:FULL:0", "rec": "NPC_", "form_id": "00030D82", "edid": "Carter", "sub": "FULL", "idx": 0, "src": "Carter", "dst": "Картер"}
+{"id": "NPC_:000309C5:FULL:0", "rec": "NPC_", "form_id": "000309C5", "edid": "Rosie", "sub": "FULL", "idx": 0, "src": "Rosie", "dst": "Розі"}
+{"id": "NPC_:000309B0:FULL:0", "rec": "NPC_", "form_id": "000309B0", "edid": "CG02StevieMack", "sub": "FULL", "idx": 0, "src": "Stevie Mack", "dst": "Стіві Мак"}
+{"id": "NPC_:000309AE:FULL:0", "rec": "NPC_", "form_id": "000309AE", "edid": "CG02Vault101Security04", "sub": "FULL", "idx": 0, "src": "Officer Gomez", "dst": "Офіцер Гомес"}
+{"id": "NPC_:000309AC:FULL:0", "rec": "NPC_", "form_id": "000309AC", "edid": "CG02Beatrice", "sub": "FULL", "idx": 0, "src": "Beatrice", "dst": "Беатріс"}
+{"id": "NPC_:000309A7:FULL:0", "rec": "NPC_", "form_id": "000309A7", "edid": "CG02OldLadyPalmer", "sub": "FULL", "idx": 0, "src": "Old Lady Palmer", "dst": "Стара леді Палмер"}
+{"id": "NPC_:000309A6:FULL:0", "rec": "NPC_", "form_id": "000309A6", "edid": "OldLadyPalmer", "sub": "FULL", "idx": 0, "src": "Old Lady Palmer", "dst": "Стара леді Палмер"}
+{"id": "NPC_:000307C8:FULL:0", "rec": "NPC_", "form_id": "000307C8", "edid": "DoctorLesko", "sub": "FULL", "idx": 0, "src": "Doctor Lesko", "dst": "Доктор Леско"}
+{"id": "NPC_:000307C7:FULL:0", "rec": "NPC_", "form_id": "000307C7", "edid": "BryanWilks", "sub": "FULL", "idx": 0, "src": "Bryan Wilks", "dst": "Браян Вілкс"}
+{"id": "NPC_:0003072C:FULL:0", "rec": "NPC_", "form_id": "0003072C", "edid": "UnderworldGhoul05", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:0003072B:FULL:0", "rec": "NPC_", "form_id": "0003072B", "edid": "UnderworldGhoul04", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:0003072A:FULL:0", "rec": "NPC_", "form_id": "0003072A", "edid": "UnderworldGhoul03", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00030729:FULL:0", "rec": "NPC_", "form_id": "00030729", "edid": "UnderworldGhoul02", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00030728:FULL:0", "rec": "NPC_", "form_id": "00030728", "edid": "UnderworldGhoul01", "sub": "FULL", "idx": 0, "src": "Underworld Resident", "dst": "Мешканець Підземелля"}
+{"id": "NPC_:00030104:FULL:0", "rec": "NPC_", "form_id": "00030104", "edid": "HubrisComicsJohnnyWes", "sub": "FULL", "idx": 0, "src": "Mad Johnny Wes", "dst": "Божевільний Джонні Вес"}
+{"id": "NPC_:000300F0:FULL:0", "rec": "NPC_", "form_id": "000300F0", "edid": "CG02Overseer", "sub": "FULL", "idx": 0, "src": "The Overseer", "dst": "Наглядач"}
+{"id": "NPC_:000300EC:FULL:0", "rec": "NPC_", "form_id": "000300EC", "edid": "CG02WallyMack", "sub": "FULL", "idx": 0, "src": "Wally Mack", "dst": "Воллі Мак"}
+{"id": "NPC_:000300EB:FULL:0", "rec": "NPC_", "form_id": "000300EB", "edid": "CG02PaulHannon", "sub": "FULL", "idx": 0, "src": "Paul Hannon", "dst": "Пол Геннон"}
+{"id": "NPC_:000300EA:FULL:0", "rec": "NPC_", "form_id": "000300EA", "edid": "CG02Butch", "sub": "FULL", "idx": 0, "src": "Butch", "dst": "Бутч"}
+{"id": "NPC_:000300E9:FULL:0", "rec": "NPC_", "form_id": "000300E9", "edid": "CG02Amata", "sub": "FULL", "idx": 0, "src": "Amata", "dst": "Амата"}
+{"id": "NPC_:000300E7:FULL:0", "rec": "NPC_", "form_id": "000300E7", "edid": "CG02Jonas", "sub": "FULL", "idx": 0, "src": "Jonas", "dst": "Джонас"}
+{"id": "NPC_:000300A3:FULL:0", "rec": "NPC_", "form_id": "000300A3", "edid": "Meat", "sub": "FULL", "idx": 0, "src": "Meat", "dst": "М'ясо"}
+{"id": "NPC_:000300A2:FULL:0", "rec": "NPC_", "form_id": "000300A2", "edid": "Ethyl", "sub": "FULL", "idx": 0, "src": "Ethyl", "dst": "Етіл"}
+{"id": "NPC_:0002FDCF:FULL:0", "rec": "NPC_", "form_id": "0002FDCF", "edid": "CG02Dad", "sub": "FULL", "idx": 0, "src": "Dad", "dst": "Тато"}
+{"id": "NPC_:0002EA46:FULL:0", "rec": "NPC_", "form_id": "0002EA46", "edid": "CG01Dad", "sub": "FULL", "idx": 0, "src": "Dad", "dst": "Тато"}
+{"id": "NPC_:0002DC08:FULL:0", "rec": "NPC_", "form_id": "0002DC08", "edid": "AndaleVictim03", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002DC07:FULL:0", "rec": "NPC_", "form_id": "0002DC07", "edid": "AndaleVictim02", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002DC06:FULL:0", "rec": "NPC_", "form_id": "0002DC06", "edid": "AndaleVictim01", "sub": "FULL", "idx": 0, "src": "Wastelander", "dst": "Мешканець Пустки"}
+{"id": "NPC_:0002DB1A:FULL:0", "rec": "NPC_", "form_id": "0002DB1A", "edid": "MQ01BoSGNNBattleDialogue1", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:0002D3C0:FULL:0", "rec": "NPC_", "form_id": "0002D3C0", "edid": "MoiraBrown", "sub": "FULL", "idx": 0, "src": "Moira Brown", "dst": "Мойра Браун"}
+{"id": "NPC_:0002D043:FULL:0", "rec": "NPC_", "form_id": "0002D043", "edid": "Overseer", "sub": "FULL", "idx": 0, "src": "The Overseer", "dst": "Наглядач"}
+{"id": "NPC_:0002C884:FULL:0", "rec": "NPC_", "form_id": "0002C884", "edid": "Shawna", "sub": "FULL", "idx": 0, "src": "Shawna", "dst": "Шона"}
+{"id": "NPC_:0002BD23:FULL:0", "rec": "NPC_", "form_id": "0002BD23", "edid": "Arkansas", "sub": "FULL", "idx": 0, "src": "Arkansas", "dst": "Арканзас"}
+{"id": "NPC_:0002B8EC:FULL:0", "rec": "NPC_", "form_id": "0002B8EC", "edid": "MQ04ChineseSoldier", "sub": "FULL", "idx": 0, "src": "Chinese Commando", "dst": "Китайський командос"}
+{"id": "NPC_:0002B89D:FULL:0", "rec": "NPC_", "form_id": "0002B89D", "edid": "Ralph", "sub": "FULL", "idx": 0, "src": "Ralph", "dst": "Ральф"}
+{"id": "NPC_:0002B89C:FULL:0", "rec": "NPC_", "form_id": "0002B89C", "edid": "Flower", "sub": "FULL", "idx": 0, "src": "Flower", "dst": "Квітка"}
+{"id": "NPC_:0002B89B:FULL:0", "rec": "NPC_", "form_id": "0002B89B", "edid": "Rachael", "sub": "FULL", "idx": 0, "src": "Rachael", "dst": "Рейчел"}
+{"id": "NPC_:0002B89A:FULL:0", "rec": "NPC_", "form_id": "0002B89A", "edid": "Mary", "sub": "FULL", "idx": 0, "src": "Mary", "dst": "Мері"}
+{"id": "NPC_:0002B898:FULL:0", "rec": "NPC_", "form_id": "0002B898", "edid": "Bob", "sub": "FULL", "idx": 0, "src": "Bob", "dst": "Боб"}
+{"id": "NPC_:0002B896:FULL:0", "rec": "NPC_", "form_id": "0002B896", "edid": "Jessica", "sub": "FULL", "idx": 0, "src": "Jessica", "dst": "Джессіка"}
+{"id": "NPC_:0002B509:FULL:0", "rec": "NPC_", "form_id": "0002B509", "edid": "IntroMovieBrotherhood", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel", "dst": "Братство Сталі"}
+{"id": "NPC_:0002AE21:FULL:0", "rec": "NPC_", "form_id": "0002AE21", "edid": "Cherry", "sub": "FULL", "idx": 0, "src": "Cherry", "dst": "Черрі"}
+{"id": "NPC_:0002AE20:FULL:0", "rec": "NPC_", "form_id": "0002AE20", "edid": "Fantasia", "sub": "FULL", "idx": 0, "src": "Fantasia", "dst": "Фантазія"}
+{"id": "NPC_:0002AE1E:FULL:0", "rec": "NPC_", "form_id": "0002AE1E", "edid": "Dukov", "sub": "FULL", "idx": 0, "src": "Dukov", "dst": "Дуков"}
+{"id": "NPC_:000288BC:FULL:0", "rec": "NPC_", "form_id": "000288BC", "edid": "BigtownSentry", "sub": "FULL", "idx": 0, "src": "Dusty", "dst": "Дасті"}
+{"id": "NPC_:0002805A:FULL:0", "rec": "NPC_", "form_id": "0002805A", "edid": "Timebomb", "sub": "FULL", "idx": 0, "src": "Timebomb", "dst": "Таймбомб"}
+{"id": "NPC_:0002796C:FULL:0", "rec": "NPC_", "form_id": "0002796C", "edid": "Pappy", "sub": "FULL", "idx": 0, "src": "Pappy", "dst": "Паппі"}
+{"id": "NPC_:0002796B:FULL:0", "rec": "NPC_", "form_id": "0002796B", "edid": "Flash", "sub": "FULL", "idx": 0, "src": "Flash", "dst": "Флеш"}
+{"id": "NPC_:0002796A:FULL:0", "rec": "NPC_", "form_id": "0002796A", "edid": "Bittercup", "sub": "FULL", "idx": 0, "src": "Bittercup", "dst": "Лютик"}
+{"id": "NPC_:0002AB95:FULL:0", "rec": "NPC_", "form_id": "0002AB95", "edid": "Shorty", "sub": "FULL", "idx": 0, "src": "Shorty", "dst": "Шорті"}
+{"id": "NPC_:0002AB94:FULL:0", "rec": "NPC_", "form_id": "0002AB94", "edid": "Kimba", "sub": "FULL", "idx": 0, "src": "Kimba", "dst": "Кімба"}
+{"id": "NPC_:0002A9FF:FULL:0", "rec": "NPC_", "form_id": "0002A9FF", "edid": "NurseGraves", "sub": "FULL", "idx": 0, "src": "Nurse Graves", "dst": "Медсестра Грейвз"}
+{"id": "NPC_:0002A7FC:FULL:0", "rec": "NPC_", "form_id": "0002A7FC", "edid": "Raider3SpecialHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7FB:FULL:0", "rec": "NPC_", "form_id": "0002A7FB", "edid": "Raider3SpecialCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7FA:FULL:0", "rec": "NPC_", "form_id": "0002A7FA", "edid": "Raider3SpecialAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7F9:FULL:0", "rec": "NPC_", "form_id": "0002A7F9", "edid": "Raider3SpecialAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7F8:FULL:0", "rec": "NPC_", "form_id": "0002A7F8", "edid": "Raider2SpecialHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7F7:FULL:0", "rec": "NPC_", "form_id": "0002A7F7", "edid": "Raider2SpecialCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7F6:FULL:0", "rec": "NPC_", "form_id": "0002A7F6", "edid": "Raider2SpecialAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7F5:FULL:0", "rec": "NPC_", "form_id": "0002A7F5", "edid": "Raider2SpecialAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002A7F4:FULL:0", "rec": "NPC_", "form_id": "0002A7F4", "edid": "Outcast3SpecialHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7F3:FULL:0", "rec": "NPC_", "form_id": "0002A7F3", "edid": "Outcast3SpecialCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7F2:FULL:0", "rec": "NPC_", "form_id": "0002A7F2", "edid": "Outcast3SpecialAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7F1:FULL:0", "rec": "NPC_", "form_id": "0002A7F1", "edid": "Outcast3SpecialAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7F0:FULL:0", "rec": "NPC_", "form_id": "0002A7F0", "edid": "Outcast1SpecialHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7EF:FULL:0", "rec": "NPC_", "form_id": "0002A7EF", "edid": "Outcast1SpecialCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7EE:FULL:0", "rec": "NPC_", "form_id": "0002A7EE", "edid": "Outcast1SpecialAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7ED:FULL:0", "rec": "NPC_", "form_id": "0002A7ED", "edid": "Outcast1SpecialAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002A7EC:FULL:0", "rec": "NPC_", "form_id": "0002A7EC", "edid": "Enclave3MissileHF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7EB:FULL:0", "rec": "NPC_", "form_id": "0002A7EB", "edid": "Enclave3MissileCF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7EA:FULL:0", "rec": "NPC_", "form_id": "0002A7EA", "edid": "Enclave3MissileAF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E9:FULL:0", "rec": "NPC_", "form_id": "0002A7E9", "edid": "Enclave3MissileAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E8:FULL:0", "rec": "NPC_", "form_id": "0002A7E8", "edid": "Enclave1RipperHF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E7:FULL:0", "rec": "NPC_", "form_id": "0002A7E7", "edid": "Enclave1RipperCF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E6:FULL:0", "rec": "NPC_", "form_id": "0002A7E6", "edid": "Enclave1RipperAF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E5:FULL:0", "rec": "NPC_", "form_id": "0002A7E5", "edid": "Enclave1RipperAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E4:FULL:0", "rec": "NPC_", "form_id": "0002A7E4", "edid": "Enclave2FlamerHM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E3:FULL:0", "rec": "NPC_", "form_id": "0002A7E3", "edid": "Enclave2FlamerCM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E2:FULL:0", "rec": "NPC_", "form_id": "0002A7E2", "edid": "Enclave2FlamerAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002A7E1:FULL:0", "rec": "NPC_", "form_id": "0002A7E1", "edid": "Enclave2FlamerAAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029AA9:FULL:0", "rec": "NPC_", "form_id": "00029AA9", "edid": "OldManHarris", "sub": "FULL", "idx": 0, "src": "Old Man Harris", "dst": "Старий Гарріс"}
+{"id": "NPC_:00029AA8:FULL:0", "rec": "NPC_", "form_id": "00029AA8", "edid": "KarenJohnson", "sub": "FULL", "idx": 0, "src": "Karen Johnson", "dst": "Карен Джонсон"}
+{"id": "NPC_:00029AA7:FULL:0", "rec": "NPC_", "form_id": "00029AA7", "edid": "TuckJohnson", "sub": "FULL", "idx": 0, "src": "Tuck Johnson", "dst": "Так Джонсон"}
+{"id": "NPC_:00029AA6:FULL:0", "rec": "NPC_", "form_id": "00029AA6", "edid": "JennyWilson", "sub": "FULL", "idx": 0, "src": "Jenny Wilson", "dst": "Дженні Вілсон"}
+{"id": "NPC_:00029AA5:FULL:0", "rec": "NPC_", "form_id": "00029AA5", "edid": "MarthaWilson", "sub": "FULL", "idx": 0, "src": "Martha Wilson", "dst": "Марта Вілсон"}
+{"id": "NPC_:00029AA4:FULL:0", "rec": "NPC_", "form_id": "00029AA4", "edid": "BillWilson", "sub": "FULL", "idx": 0, "src": "Bill Wilson", "dst": "Білл Вілсон"}
+{"id": "NPC_:00029AA3:FULL:0", "rec": "NPC_", "form_id": "00029AA3", "edid": "JuniorSmith", "sub": "FULL", "idx": 0, "src": "Junior Smith", "dst": "Джуніор Сміт"}
+{"id": "NPC_:00029AA2:FULL:0", "rec": "NPC_", "form_id": "00029AA2", "edid": "LindaSmith", "sub": "FULL", "idx": 0, "src": "Linda Smith", "dst": "Лінда Сміт"}
+{"id": "NPC_:00029AA1:FULL:0", "rec": "NPC_", "form_id": "00029AA1", "edid": "JackSmith", "sub": "FULL", "idx": 0, "src": "Jack Smith", "dst": "Джек Сміт"}
+{"id": "NPC_:00029A98:FULL:0", "rec": "NPC_", "form_id": "00029A98", "edid": "Dave", "sub": "FULL", "idx": 0, "src": "Dave", "dst": "Дейв"}
+{"id": "NPC_:000296AD:FULL:0", "rec": "NPC_", "form_id": "000296AD", "edid": "Outcast3SpecialHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296AC:FULL:0", "rec": "NPC_", "form_id": "000296AC", "edid": "Outcast3SpecialCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296AB:FULL:0", "rec": "NPC_", "form_id": "000296AB", "edid": "Outcast3SpecialAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296AA:FULL:0", "rec": "NPC_", "form_id": "000296AA", "edid": "Outcast3SpecialAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A9:FULL:0", "rec": "NPC_", "form_id": "000296A9", "edid": "Outcast1SpecialHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A8:FULL:0", "rec": "NPC_", "form_id": "000296A8", "edid": "Outcast1SpecialCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A7:FULL:0", "rec": "NPC_", "form_id": "000296A7", "edid": "Outcast1SpecialAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A6:FULL:0", "rec": "NPC_", "form_id": "000296A6", "edid": "Outcast1SpecialAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A5:FULL:0", "rec": "NPC_", "form_id": "000296A5", "edid": "Outcast3BigGunsHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A4:FULL:0", "rec": "NPC_", "form_id": "000296A4", "edid": "Outcast3BigGunsCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A3:FULL:0", "rec": "NPC_", "form_id": "000296A3", "edid": "Outcast3BigGunsAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A2:FULL:0", "rec": "NPC_", "form_id": "000296A2", "edid": "Outcast3BigGunsAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A1:FULL:0", "rec": "NPC_", "form_id": "000296A1", "edid": "Outcast3BigGunsHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:000296A0:FULL:0", "rec": "NPC_", "form_id": "000296A0", "edid": "Outcast3BigGunsCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002969F:FULL:0", "rec": "NPC_", "form_id": "0002969F", "edid": "Outcast3BigGunsAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002969E:FULL:0", "rec": "NPC_", "form_id": "0002969E", "edid": "Outcast3BigGunsAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002969D:FULL:0", "rec": "NPC_", "form_id": "0002969D", "edid": "Outcast2GunHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002969C:FULL:0", "rec": "NPC_", "form_id": "0002969C", "edid": "Outcast2GunCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002969B:FULL:0", "rec": "NPC_", "form_id": "0002969B", "edid": "Outcast2GunAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002969A:FULL:0", "rec": "NPC_", "form_id": "0002969A", "edid": "Outcast2GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029699:FULL:0", "rec": "NPC_", "form_id": "00029699", "edid": "Outcast2GunHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029698:FULL:0", "rec": "NPC_", "form_id": "00029698", "edid": "Outcast2GunCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029697:FULL:0", "rec": "NPC_", "form_id": "00029697", "edid": "Outcast2GunAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029696:FULL:0", "rec": "NPC_", "form_id": "00029696", "edid": "Outcast2GunAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029695:FULL:0", "rec": "NPC_", "form_id": "00029695", "edid": "Outcast1GunHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029694:FULL:0", "rec": "NPC_", "form_id": "00029694", "edid": "Outcast1GunCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029693:FULL:0", "rec": "NPC_", "form_id": "00029693", "edid": "Outcast1GunAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029692:FULL:0", "rec": "NPC_", "form_id": "00029692", "edid": "Outcast1GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029691:FULL:0", "rec": "NPC_", "form_id": "00029691", "edid": "Outcast1GunHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029690:FULL:0", "rec": "NPC_", "form_id": "00029690", "edid": "Outcast1GunCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002968F:FULL:0", "rec": "NPC_", "form_id": "0002968F", "edid": "Outcast1GunAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002968B:FULL:0", "rec": "NPC_", "form_id": "0002968B", "edid": "Outcast1GunAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002968A:FULL:0", "rec": "NPC_", "form_id": "0002968A", "edid": "Outcast3MeleeHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029689:FULL:0", "rec": "NPC_", "form_id": "00029689", "edid": "Outcast3MeleeCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029688:FULL:0", "rec": "NPC_", "form_id": "00029688", "edid": "Outcast3MeleeAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029687:FULL:0", "rec": "NPC_", "form_id": "00029687", "edid": "Outcast3MeleeAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029686:FULL:0", "rec": "NPC_", "form_id": "00029686", "edid": "Outcast3MeleeHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029685:FULL:0", "rec": "NPC_", "form_id": "00029685", "edid": "Outcast3MeleeCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029684:FULL:0", "rec": "NPC_", "form_id": "00029684", "edid": "Outcast3MeleeAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029683:FULL:0", "rec": "NPC_", "form_id": "00029683", "edid": "Outcast3MeleeAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029682:FULL:0", "rec": "NPC_", "form_id": "00029682", "edid": "Outcast2MeleeHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029681:FULL:0", "rec": "NPC_", "form_id": "00029681", "edid": "Outcast2MeleeCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029680:FULL:0", "rec": "NPC_", "form_id": "00029680", "edid": "Outcast2MeleeAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002967F:FULL:0", "rec": "NPC_", "form_id": "0002967F", "edid": "Outcast2MeleeAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002967E:FULL:0", "rec": "NPC_", "form_id": "0002967E", "edid": "Outcast2MeleeCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002967D:FULL:0", "rec": "NPC_", "form_id": "0002967D", "edid": "Outcast2MeleeHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002967C:FULL:0", "rec": "NPC_", "form_id": "0002967C", "edid": "Outcast2MeleeAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002967B:FULL:0", "rec": "NPC_", "form_id": "0002967B", "edid": "Outcast2MeleeAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029676:FULL:0", "rec": "NPC_", "form_id": "00029676", "edid": "Outcast1MeleeHF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029675:FULL:0", "rec": "NPC_", "form_id": "00029675", "edid": "Outcast1MeleeCF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029674:FULL:0", "rec": "NPC_", "form_id": "00029674", "edid": "Outcast1MeleeAF", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029673:FULL:0", "rec": "NPC_", "form_id": "00029673", "edid": "Outcast1MeleeAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029672:FULL:0", "rec": "NPC_", "form_id": "00029672", "edid": "Outcast1MeleeHM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029671:FULL:0", "rec": "NPC_", "form_id": "00029671", "edid": "Outcast1MeleeCM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:00029670:FULL:0", "rec": "NPC_", "form_id": "00029670", "edid": "Outcast1MeleeAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002966F:FULL:0", "rec": "NPC_", "form_id": "0002966F", "edid": "Outcast1MeleeAAM", "sub": "FULL", "idx": 0, "src": "Brotherhood Outcast", "dst": "Вигнанець Братства"}
+{"id": "NPC_:0002966B:FULL:0", "rec": "NPC_", "form_id": "0002966B", "edid": "Enclave3MissileHM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002966A:FULL:0", "rec": "NPC_", "form_id": "0002966A", "edid": "Enclave3MissileCM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029669:FULL:0", "rec": "NPC_", "form_id": "00029669", "edid": "Enclave3MissileAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029668:FULL:0", "rec": "NPC_", "form_id": "00029668", "edid": "Enclave3MissileAAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029667:FULL:0", "rec": "NPC_", "form_id": "00029667", "edid": "Enclave2FlamerHF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029666:FULL:0", "rec": "NPC_", "form_id": "00029666", "edid": "Enclave2FlamerCF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029665:FULL:0", "rec": "NPC_", "form_id": "00029665", "edid": "Enclave2FlamerAF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029664:FULL:0", "rec": "NPC_", "form_id": "00029664", "edid": "Enclave2FlamerAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029663:FULL:0", "rec": "NPC_", "form_id": "00029663", "edid": "Enclave1RipperCM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029662:FULL:0", "rec": "NPC_", "form_id": "00029662", "edid": "Enclave1RipperAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029661:FULL:0", "rec": "NPC_", "form_id": "00029661", "edid": "Enclave1RipperAAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002965F:FULL:0", "rec": "NPC_", "form_id": "0002965F", "edid": "Enclave1RipperHM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002965A:FULL:0", "rec": "NPC_", "form_id": "0002965A", "edid": "Enclave3BigGunHF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029659:FULL:0", "rec": "NPC_", "form_id": "00029659", "edid": "Enclave3BigGunCF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029658:FULL:0", "rec": "NPC_", "form_id": "00029658", "edid": "Enclave3BigGunAF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029657:FULL:0", "rec": "NPC_", "form_id": "00029657", "edid": "Enclave3BigGunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029656:FULL:0", "rec": "NPC_", "form_id": "00029656", "edid": "Enclave3BigGunCM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029655:FULL:0", "rec": "NPC_", "form_id": "00029655", "edid": "Enclave3BigGunAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029654:FULL:0", "rec": "NPC_", "form_id": "00029654", "edid": "Enclave3BigGunAAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029653:FULL:0", "rec": "NPC_", "form_id": "00029653", "edid": "Enclave3BigGunHM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029652:FULL:0", "rec": "NPC_", "form_id": "00029652", "edid": "Enclave2GunHF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029651:FULL:0", "rec": "NPC_", "form_id": "00029651", "edid": "Enclave2GunCF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029650:FULL:0", "rec": "NPC_", "form_id": "00029650", "edid": "Enclave2GunAF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002964F:FULL:0", "rec": "NPC_", "form_id": "0002964F", "edid": "Enclave2GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002964E:FULL:0", "rec": "NPC_", "form_id": "0002964E", "edid": "Enclave2GunAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002964D:FULL:0", "rec": "NPC_", "form_id": "0002964D", "edid": "Enclave2GunCM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002964C:FULL:0", "rec": "NPC_", "form_id": "0002964C", "edid": "Enclave2GunAAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029636:FULL:0", "rec": "NPC_", "form_id": "00029636", "edid": "Enclave2GunHM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029635:FULL:0", "rec": "NPC_", "form_id": "00029635", "edid": "Enclave1GunHM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029634:FULL:0", "rec": "NPC_", "form_id": "00029634", "edid": "Enclave1GunCM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029633:FULL:0", "rec": "NPC_", "form_id": "00029633", "edid": "Enclave1GunAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029632:FULL:0", "rec": "NPC_", "form_id": "00029632", "edid": "Enclave1GunAAM", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029631:FULL:0", "rec": "NPC_", "form_id": "00029631", "edid": "Enclave1GunHF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:00029630:FULL:0", "rec": "NPC_", "form_id": "00029630", "edid": "Enclave1GunCF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002962F:FULL:0", "rec": "NPC_", "form_id": "0002962F", "edid": "Enclave1GunAF", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002962B:FULL:0", "rec": "NPC_", "form_id": "0002962B", "edid": "Enclave1GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Enclave Soldier", "dst": "Солдат Анклаву"}
+{"id": "NPC_:0002961B:FULL:0", "rec": "NPC_", "form_id": "0002961B", "edid": "Raider3SpecialAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002961A:FULL:0", "rec": "NPC_", "form_id": "0002961A", "edid": "Raider3SpecialCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029619:FULL:0", "rec": "NPC_", "form_id": "00029619", "edid": "Raider3SpecialAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029618:FULL:0", "rec": "NPC_", "form_id": "00029618", "edid": "Raider2SpecialCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029617:FULL:0", "rec": "NPC_", "form_id": "00029617", "edid": "Raider2SpecialAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029616:FULL:0", "rec": "NPC_", "form_id": "00029616", "edid": "Raider2SpecialAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029607:FULL:0", "rec": "NPC_", "form_id": "00029607", "edid": "Raider2GunHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029606:FULL:0", "rec": "NPC_", "form_id": "00029606", "edid": "Raider2GunCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029605:FULL:0", "rec": "NPC_", "form_id": "00029605", "edid": "Raider2GunAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029604:FULL:0", "rec": "NPC_", "form_id": "00029604", "edid": "Raider2GunAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029603:FULL:0", "rec": "NPC_", "form_id": "00029603", "edid": "Raider2GunAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029602:FULL:0", "rec": "NPC_", "form_id": "00029602", "edid": "Raider2GunCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029601:FULL:0", "rec": "NPC_", "form_id": "00029601", "edid": "Raider2GunAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00029600:FULL:0", "rec": "NPC_", "form_id": "00029600", "edid": "Raider1MeleeHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295FF:FULL:0", "rec": "NPC_", "form_id": "000295FF", "edid": "Raider1MeleeCF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295FE:FULL:0", "rec": "NPC_", "form_id": "000295FE", "edid": "Raider1MeleeAF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295FD:FULL:0", "rec": "NPC_", "form_id": "000295FD", "edid": "Raider1MeleeAAFTEMPLATE", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295FC:FULL:0", "rec": "NPC_", "form_id": "000295FC", "edid": "Raider1MeleeAAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295FB:FULL:0", "rec": "NPC_", "form_id": "000295FB", "edid": "Raider1MeleeCM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295FA:FULL:0", "rec": "NPC_", "form_id": "000295FA", "edid": "Raider1MeleeAM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:000295EB:FULL:0", "rec": "NPC_", "form_id": "000295EB", "edid": "Sticky", "sub": "FULL", "idx": 0, "src": "Sticky", "dst": "Стікі"}
+{"id": "NPC_:00029579:FULL:0", "rec": "NPC_", "form_id": "00029579", "edid": "RRTheo", "sub": "FULL", "idx": 0, "src": "Theo", "dst": "Тео"}
+{"id": "NPC_:00029578:FULL:0", "rec": "NPC_", "form_id": "00029578", "edid": "RRButcher", "sub": "FULL", "idx": 0, "src": "Butcher", "dst": "М'ясник"}
+{"id": "NPC_:00029577:FULL:0", "rec": "NPC_", "form_id": "00029577", "edid": "RRDonovan", "sub": "FULL", "idx": 0, "src": "Donovan", "dst": "Донован"}
+{"id": "NPC_:00029576:FULL:0", "rec": "NPC_", "form_id": "00029576", "edid": "RRBrick", "sub": "FULL", "idx": 0, "src": "Brick", "dst": "Брік"}
+{"id": "NPC_:000289C1:FULL:0", "rec": "NPC_", "form_id": "000289C1", "edid": "MQ02PlanetariumVoice", "sub": "FULL", "idx": 0, "src": "Planetarium Guy", "dst": "Хлопець із планетарію"}
+{"id": "NPC_:00027FB1:FULL:0", "rec": "NPC_", "form_id": "00027FB1", "edid": "MS06Slaver02", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00027FB0:FULL:0", "rec": "NPC_", "form_id": "00027FB0", "edid": "MS06Slaver03", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00027FAF:FULL:0", "rec": "NPC_", "form_id": "00027FAF", "edid": "MS06Slaver01TEMPLATE", "sub": "FULL", "idx": 0, "src": "Silas", "dst": "Сайлас"}
+{"id": "NPC_:00027F65:FULL:0", "rec": "NPC_", "form_id": "00027F65", "edid": "Butch", "sub": "FULL", "idx": 0, "src": "Butch", "dst": "Бутч"}
+{"id": "NPC_:00027977:FULL:0", "rec": "NPC_", "form_id": "00027977", "edid": "TestQAHiuLaiPlayer", "sub": "FULL", "idx": 0, "src": "TestQAHiuLaiPlayer", "dst": "TestQAHiuLaiPlayer"}
+{"id": "NPC_:000273CB:FULL:0", "rec": "NPC_", "form_id": "000273CB", "edid": "EllenDeLoria", "sub": "FULL", "idx": 0, "src": "Ellen DeLoria", "dst": "Еллен ДеЛорія"}
+{"id": "NPC_:00027057:FULL:0", "rec": "NPC_", "form_id": "00027057", "edid": "Vault101Security04", "sub": "FULL", "idx": 0, "src": "Officer Gomez", "dst": "Офіцер Гомес"}
+{"id": "NPC_:00027056:FULL:0", "rec": "NPC_", "form_id": "00027056", "edid": "Vault101Security03", "sub": "FULL", "idx": 0, "src": "Officer Mack", "dst": "Офіцер Мак"}
+{"id": "NPC_:00027055:FULL:0", "rec": "NPC_", "form_id": "00027055", "edid": "Vault101Security02", "sub": "FULL", "idx": 0, "src": "Officer Kendall", "dst": "Офіцер Кендалл"}
+{"id": "NPC_:00027054:FULL:0", "rec": "NPC_", "form_id": "00027054", "edid": "Vault101Security01", "sub": "FULL", "idx": 0, "src": "Security Chief Hannon", "dst": "Начальник охорони Геннон"}
+{"id": "NPC_:00026C57:FULL:0", "rec": "NPC_", "form_id": "00026C57", "edid": "PaladinGunny", "sub": "FULL", "idx": 0, "src": "Paladin Gunny", "dst": "Паладин Ганні"}
+{"id": "NPC_:00025FD0:FULL:0", "rec": "NPC_", "form_id": "00025FD0", "edid": "ScribeJameson", "sub": "FULL", "idx": 0, "src": "Scribe Jameson", "dst": "Писар Джеймсон"}
+{"id": "NPC_:00025A90:FULL:0", "rec": "NPC_", "form_id": "00025A90", "edid": "Trigger", "sub": "FULL", "idx": 0, "src": "Trigger", "dst": "Курок"}
+{"id": "NPC_:000259F9:FULL:0", "rec": "NPC_", "form_id": "000259F9", "edid": "LittleToe", "sub": "FULL", "idx": 0, "src": "Little Toe", "dst": "Мізинець"}
+{"id": "NPC_:00025955:FULL:0", "rec": "NPC_", "form_id": "00025955", "edid": "GNRKnightDillon", "sub": "FULL", "idx": 0, "src": "Knight Dillon", "dst": "Лицар Діллон"}
+{"id": "NPC_:00025954:FULL:0", "rec": "NPC_", "form_id": "00025954", "edid": "GNRKnightFinley", "sub": "FULL", "idx": 0, "src": "Knight Finley", "dst": "Лицар Фінлі"}
+{"id": "NPC_:00025953:FULL:0", "rec": "NPC_", "form_id": "00025953", "edid": "GNRKnightSergeantWilks", "sub": "FULL", "idx": 0, "src": "Knight Sergeant Wilks", "dst": "Лицар-сержант Вілкс"}
+{"id": "NPC_:0002549E:FULL:0", "rec": "NPC_", "form_id": "0002549E", "edid": "Amata", "sub": "FULL", "idx": 0, "src": "Amata", "dst": "Амата"}
+{"id": "NPC_:00025251:FULL:0", "rec": "NPC_", "form_id": "00025251", "edid": "Red", "sub": "FULL", "idx": 0, "src": "Red", "dst": "Руда"}
+{"id": "NPC_:00025093:FULL:0", "rec": "NPC_", "form_id": "00025093", "edid": "TimmyNeusbaum", "sub": "FULL", "idx": 0, "src": "Timmy Neusbaum", "dst": "Тіммі Нойсбаум"}
+{"id": "NPC_:000244A3:FULL:0", "rec": "NPC_", "form_id": "000244A3", "edid": "MabelHenderson", "sub": "FULL", "idx": 0, "src": "Mabel Henderson", "dst": "Мейбл Гендерсон"}
+{"id": "NPC_:000244A2:FULL:0", "rec": "NPC_", "form_id": "000244A2", "edid": "OldLadyDithers", "sub": "FULL", "idx": 0, "src": "Old Lady Dithers", "dst": "Стара леді Дітерс"}
+{"id": "NPC_:000244A1:FULL:0", "rec": "NPC_", "form_id": "000244A1", "edid": "MarthaSimpson", "sub": "FULL", "idx": 0, "src": "Martha Simpson", "dst": "Марта Сімпсон"}
+{"id": "NPC_:000244A0:FULL:0", "rec": "NPC_", "form_id": "000244A0", "edid": "RogerRockwell", "sub": "FULL", "idx": 0, "src": "Roger Rockwell", "dst": "Роджер Роквелл"}
+{"id": "NPC_:0002449F:FULL:0", "rec": "NPC_", "form_id": "0002449F", "edid": "JanetRockwell", "sub": "FULL", "idx": 0, "src": "Janet Rockwell", "dst": "Джанет Роквелл"}
+{"id": "NPC_:0002449E:FULL:0", "rec": "NPC_", "form_id": "0002449E", "edid": "PatNeusbaum", "sub": "FULL", "idx": 0, "src": "Pat Neusbaum", "dst": "Пет Нойсбаум"}
+{"id": "NPC_:0002449D:FULL:0", "rec": "NPC_", "form_id": "0002449D", "edid": "GeorgeNeusbaum", "sub": "FULL", "idx": 0, "src": "George Neusbaum", "dst": "Джордж Нойсбаум"}
+{"id": "NPC_:0002449C:FULL:0", "rec": "NPC_", "form_id": "0002449C", "edid": "Betty", "sub": "FULL", "idx": 0, "src": "Betty", "dst": "Бетті"}
+{"id": "NPC_:000239D2:FULL:0", "rec": "NPC_", "form_id": "000239D2", "edid": "BillSeward", "sub": "FULL", "idx": 0, "src": "Bill Seward", "dst": "Білл Сьюард"}
+{"id": "NPC_:000239D1:FULL:0", "rec": "NPC_", "form_id": "000239D1", "edid": "AlejandraTorres", "sub": "FULL", "idx": 0, "src": "Alejandra Torres", "dst": "Алехандра Торрес"}
+{"id": "NPC_:000239D0:FULL:0", "rec": "NPC_", "form_id": "000239D0", "edid": "SimoneCameron", "sub": "FULL", "idx": 0, "src": "Simone Cameron", "dst": "Сімона Кемерон"}
+{"id": "NPC_:000239CF:FULL:0", "rec": "NPC_", "form_id": "000239CF", "edid": "CalebSmith", "sub": "FULL", "idx": 0, "src": "Caleb Smith", "dst": "Калеб Сміт"}
+{"id": "NPC_:000239CE:FULL:0", "rec": "NPC_", "form_id": "000239CE", "edid": "LeroyWalker", "sub": "FULL", "idx": 0, "src": "Leroy Walker", "dst": "Лерой Вокер"}
+{"id": "NPC_:000239CD:FULL:0", "rec": "NPC_", "form_id": "000239CD", "edid": "HannibalHamlin", "sub": "FULL", "idx": 0, "src": "Hannibal Hamlin", "dst": "Ганнібал Гемлін"}
+{"id": "NPC_:00023968:FULL:0", "rec": "NPC_", "form_id": "00023968", "edid": "CitadelBrotherhoodInitiate05", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Initiate", "dst": "Послушник Братства Сталі"}
+{"id": "NPC_:00023967:FULL:0", "rec": "NPC_", "form_id": "00023967", "edid": "CitadelBrotherhoodInitiate04", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Initiate", "dst": "Послушник Братства Сталі"}
+{"id": "NPC_:0002359C:FULL:0", "rec": "NPC_", "form_id": "0002359C", "edid": "Raider3SpecialHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:0002359B:FULL:0", "rec": "NPC_", "form_id": "0002359B", "edid": "Raider2SpecialHF", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00023598:FULL:0", "rec": "NPC_", "form_id": "00023598", "edid": "Raider2GunHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00023597:FULL:0", "rec": "NPC_", "form_id": "00023597", "edid": "Raider1MeleeHM", "sub": "FULL", "idx": 0, "src": "Raider", "dst": "Рейдер"}
+{"id": "NPC_:00023176:FULL:0", "rec": "NPC_", "form_id": "00023176", "edid": "CitadelBrotherhoodInitiate03", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Initiate", "dst": "Послушник Братства Сталі"}
+{"id": "NPC_:0001E55F:FULL:0", "rec": "NPC_", "form_id": "0001E55F", "edid": "CitadelBrotherhoodInitiate01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Initiate", "dst": "Послушник Братства Сталі"}
+{"id": "NPC_:0001E55E:FULL:0", "rec": "NPC_", "form_id": "0001E55E", "edid": "CitadelBrotherhoodInitiate02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Initiate", "dst": "Послушник Братства Сталі"}
+{"id": "NPC_:00019938:FULL:0", "rec": "NPC_", "form_id": "00019938", "edid": "FFDCFallsChurchBoSLostInititate", "sub": "FULL", "idx": 0, "src": "Initiate Pek", "dst": "Послушник Пек"}
+{"id": "NPC_:0001558E:FULL:0", "rec": "NPC_", "form_id": "0001558E", "edid": "FFDCFallsChurchBoSLeader02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:00015502:FULL:0", "rec": "NPC_", "form_id": "00015502", "edid": "FFDCFallsChurchBoSLeader01", "sub": "FULL", "idx": 0, "src": "Paladin Hoss", "dst": "Паладин Госс"}
+{"id": "NPC_:0002248B:FULL:0", "rec": "NPC_", "form_id": "0002248B", "edid": "ThreeDog", "sub": "FULL", "idx": 0, "src": "Three Dog", "dst": "Три Доги"}
+{"id": "NPC_:00022242:FULL:0", "rec": "NPC_", "form_id": "00022242", "edid": "FFDCFallsChurchBoS02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:0002222C:FULL:0", "rec": "NPC_", "form_id": "0002222C", "edid": "FFDCFallsChurchBoS01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:000221DA:FULL:0", "rec": "NPC_", "form_id": "000221DA", "edid": "MQ01BoSGNNBattleWander1", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:00021E9F:FULL:0", "rec": "NPC_", "form_id": "00021E9F", "edid": "MQ01BoSGNNBattlePatrol1", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:000210ED:FULL:0", "rec": "NPC_", "form_id": "000210ED", "edid": "CitadelJourneymanScribeLibrary02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:000210DF:FULL:0", "rec": "NPC_", "form_id": "000210DF", "edid": "CitadelJourneymanScribeArchives01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:000210DE:FULL:0", "rec": "NPC_", "form_id": "000210DE", "edid": "CitadelJourneymanScribeLibrary01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:000210D9:FULL:0", "rec": "NPC_", "form_id": "000210D9", "edid": "CitadelBrotherhoodKnightExterior3", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:000210D8:FULL:0", "rec": "NPC_", "form_id": "000210D8", "edid": "CitadelBrotherhoodKnightExterior2", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:00020D85:FULL:0", "rec": "NPC_", "form_id": "00020D85", "edid": "MQ01CorpseWithFatman", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:0001F355:FULL:0", "rec": "NPC_", "form_id": "0001F355", "edid": "MQ01JenningsDead", "sub": "FULL", "idx": 0, "src": "Initiate Jennings", "dst": "Послушник Дженнінгс"}
+{"id": "NPC_:0001EF46:FULL:0", "rec": "NPC_", "form_id": "0001EF46", "edid": "CitadelJourneymanScribeLibertyPrime04", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:0001EF45:FULL:0", "rec": "NPC_", "form_id": "0001EF45", "edid": "CitadelJourneymanScribeLibertyPrime03", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:0001EF44:FULL:0", "rec": "NPC_", "form_id": "0001EF44", "edid": "CitadelJourneymanScribeLibertyPrime02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:0001EF43:FULL:0", "rec": "NPC_", "form_id": "0001EF43", "edid": "CitadelJourneymanScribeLibertyPrime01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Scribe", "dst": "Писар Братства Сталі"}
+{"id": "NPC_:0001E71A:FULL:0", "rec": "NPC_", "form_id": "0001E71A", "edid": "KnightSergeantDurga", "sub": "FULL", "idx": 0, "src": "Knight Captain Durga", "dst": "Лицар-капітан Дурга"}
+{"id": "NPC_:0001937E:FULL:0", "rec": "NPC_", "form_id": "0001937E", "edid": "CitadelBrotherhoodKnightExterior4", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:0001937D:FULL:0", "rec": "NPC_", "form_id": "0001937D", "edid": "KnightArtemis", "sub": "FULL", "idx": 0, "src": "Knight Artemis", "dst": "Лицар Артеміс"}
+{"id": "NPC_:0001937A:FULL:0", "rec": "NPC_", "form_id": "0001937A", "edid": "CitadelBrotherhoodKnightBarracksPost2", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:00019379:FULL:0", "rec": "NPC_", "form_id": "00019379", "edid": "CitadelBrotherhoodKnightBarracksPost1", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:000184AE:FULL:0", "rec": "NPC_", "form_id": "000184AE", "edid": "CitadelBrotherhoodKnightExterior1", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:00003A22:FULL:0", "rec": "NPC_", "form_id": "00003A22", "edid": "Sydney", "sub": "FULL", "idx": 0, "src": "Sydney", "dst": "Сідні"}
+{"id": "NPC_:000208F6:FULL:0", "rec": "NPC_", "form_id": "000208F6", "edid": "MegatonSettler10", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000208F5:FULL:0", "rec": "NPC_", "form_id": "000208F5", "edid": "MegatonSettler09", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000208F4:FULL:0", "rec": "NPC_", "form_id": "000208F4", "edid": "MegatonSettler08", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000208F3:FULL:0", "rec": "NPC_", "form_id": "000208F3", "edid": "MegatonSettler07", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000208F2:FULL:0", "rec": "NPC_", "form_id": "000208F2", "edid": "MegatonSettler06", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:0002044F:FULL:0", "rec": "NPC_", "form_id": "0002044F", "edid": "RCSecurityGatePostNight", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:0002044E:FULL:0", "rec": "NPC_", "form_id": "0002044E", "edid": "RCSecurityGatePostDay", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:0002029B:FULL:0", "rec": "NPC_", "form_id": "0002029B", "edid": "MQ01BoSGNNBattleCommander", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:000200CD:FULL:0", "rec": "NPC_", "form_id": "000200CD", "edid": "TheFamilyRobert", "sub": "FULL", "idx": 0, "src": "Robert", "dst": "Роберт"}
+{"id": "NPC_:000200C9:FULL:0", "rec": "NPC_", "form_id": "000200C9", "edid": "TheFamilyJustin", "sub": "FULL", "idx": 0, "src": "Justin", "dst": "Джастін"}
+{"id": "NPC_:000200C4:FULL:0", "rec": "NPC_", "form_id": "000200C4", "edid": "TheFamilyKarl", "sub": "FULL", "idx": 0, "src": "Karl", "dst": "Карл"}
+{"id": "NPC_:000200BE:FULL:0", "rec": "NPC_", "form_id": "000200BE", "edid": "TheFamilyAlan", "sub": "FULL", "idx": 0, "src": "Alan", "dst": "Алан"}
+{"id": "NPC_:000200BB:FULL:0", "rec": "NPC_", "form_id": "000200BB", "edid": "TheFamilyBrianna", "sub": "FULL", "idx": 0, "src": "Brianna", "dst": "Бріанна"}
+{"id": "NPC_:0001FF12:FULL:0", "rec": "NPC_", "form_id": "0001FF12", "edid": "MegatonSettlerMercCraterside", "sub": "FULL", "idx": 0, "src": "Mercenary", "dst": "Найманець"}
+{"id": "NPC_:0001F1CB:FULL:0", "rec": "NPC_", "form_id": "0001F1CB", "edid": "RCSecurityPatrolNight", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:0001E7AE:FULL:0", "rec": "NPC_", "form_id": "0001E7AE", "edid": "Armitage", "sub": "FULL", "idx": 0, "src": "Armitage", "dst": "Армітедж"}
+{"id": "NPC_:0001E759:FULL:0", "rec": "NPC_", "form_id": "0001E759", "edid": "MisterLopez", "sub": "FULL", "idx": 0, "src": "Mister Lopez", "dst": "Містер Лопес"}
+{"id": "NPC_:0001E745:FULL:0", "rec": "NPC_", "form_id": "0001E745", "edid": "Sister", "sub": "FULL", "idx": 0, "src": "Sister", "dst": "Сестра"}
+{"id": "NPC_:0001E379:FULL:0", "rec": "NPC_", "form_id": "0001E379", "edid": "ChiefGustavo", "sub": "FULL", "idx": 0, "src": "Chief Gustavo", "dst": "Шеф Густаво"}
+{"id": "NPC_:0001DC19:FULL:0", "rec": "NPC_", "form_id": "0001DC19", "edid": "MichaelMasters", "sub": "FULL", "idx": 0, "src": "Michael Masters", "dst": "Майкл Мастерс"}
+{"id": "NPC_:0001DC18:FULL:0", "rec": "NPC_", "form_id": "0001DC18", "edid": "BessieLynn", "sub": "FULL", "idx": 0, "src": "Bessie Lynn", "dst": "Бессі Лінн"}
+{"id": "NPC_:0001D7B0:FULL:0", "rec": "NPC_", "form_id": "0001D7B0", "edid": "RoyPhillips", "sub": "FULL", "idx": 0, "src": "Roy Phillips", "dst": "Рой Філліпс"}
+{"id": "NPC_:0001D036:FULL:0", "rec": "NPC_", "form_id": "0001D036", "edid": "Garza", "sub": "FULL", "idx": 0, "src": "Garza", "dst": "Гарса"}
+{"id": "NPC_:0001D02A:FULL:0", "rec": "NPC_", "form_id": "0001D02A", "edid": "PepperGomez", "sub": "FULL", "idx": 0, "src": "Pepper Gomez", "dst": "Пеппер Гомес"}
+{"id": "NPC_:0001D019:FULL:0", "rec": "NPC_", "form_id": "0001D019", "edid": "CG03FreddieGomez", "sub": "FULL", "idx": 0, "src": "Freddie Gomez", "dst": "Фредді Гомес"}
+{"id": "NPC_:0001CFDD:FULL:0", "rec": "NPC_", "form_id": "0001CFDD", "edid": "CG03SusieMack", "sub": "FULL", "idx": 0, "src": "Susie Mack", "dst": "Сьюзі Мак"}
+{"id": "NPC_:0001CFD8:FULL:0", "rec": "NPC_", "form_id": "0001CFD8", "edid": "Stanley", "sub": "FULL", "idx": 0, "src": "Stanley", "dst": "Стенлі"}
+{"id": "NPC_:0001CFBF:FULL:0", "rec": "NPC_", "form_id": "0001CFBF", "edid": "Beatrice", "sub": "FULL", "idx": 0, "src": "Beatrice", "dst": "Беатріс"}
+{"id": "NPC_:0001CFBC:FULL:0", "rec": "NPC_", "form_id": "0001CFBC", "edid": "CG03Jonas", "sub": "FULL", "idx": 0, "src": "Jonas", "dst": "Джонас"}
+{"id": "NPC_:0001CFB7:FULL:0", "rec": "NPC_", "form_id": "0001CFB7", "edid": "CG03MrBrotch", "sub": "FULL", "idx": 0, "src": "Mr. Brotch", "dst": "Містер Бротч"}
+{"id": "NPC_:0001CE38:FULL:0", "rec": "NPC_", "form_id": "0001CE38", "edid": "CG03Dad", "sub": "FULL", "idx": 0, "src": "Dad", "dst": "Тато"}
+{"id": "NPC_:0001CE2A:FULL:0", "rec": "NPC_", "form_id": "0001CE2A", "edid": "CG03WallyMack", "sub": "FULL", "idx": 0, "src": "Wally Mack", "dst": "Воллі Мак"}
+{"id": "NPC_:0001CE28:FULL:0", "rec": "NPC_", "form_id": "0001CE28", "edid": "CG03PaulHannon", "sub": "FULL", "idx": 0, "src": "Paul Hannon", "dst": "Пол Геннон"}
+{"id": "NPC_:0001CE26:FULL:0", "rec": "NPC_", "form_id": "0001CE26", "edid": "CG03Butch", "sub": "FULL", "idx": 0, "src": "Butch", "dst": "Бутч"}
+{"id": "NPC_:0001CE24:FULL:0", "rec": "NPC_", "form_id": "0001CE24", "edid": "CG03Amata", "sub": "FULL", "idx": 0, "src": "Amata", "dst": "Амата"}
+{"id": "NPC_:0001CCA3:FULL:0", "rec": "NPC_", "form_id": "0001CCA3", "edid": "ProjectPurityAlexDargon", "sub": "FULL", "idx": 0, "src": "Alex Dargon", "dst": "Алекс Даргон"}
+{"id": "NPC_:0001CCA1:FULL:0", "rec": "NPC_", "form_id": "0001CCA1", "edid": "ProjectPurityDanielAgincourt", "sub": "FULL", "idx": 0, "src": "Daniel Agincourt", "dst": "Деніел Еджинкорт"}
+{"id": "NPC_:00019CEF:FULL:0", "rec": "NPC_", "form_id": "00019CEF", "edid": "MQDad", "sub": "FULL", "idx": 0, "src": "Dad", "dst": "Тато"}
+{"id": "NPC_:00019A1F:FULL:0", "rec": "NPC_", "form_id": "00019A1F", "edid": "ColonelAutumn", "sub": "FULL", "idx": 0, "src": "Colonel Autumn", "dst": "Полковник Отем"}
+{"id": "NPC_:00019A1C:FULL:0", "rec": "NPC_", "form_id": "00019A1C", "edid": "PresidentEden", "sub": "FULL", "idx": 0, "src": "President Eden", "dst": "Президент Іден"}
+{"id": "NPC_:00019420:FULL:0", "rec": "NPC_", "form_id": "00019420", "edid": "TheFamilyHolly", "sub": "FULL", "idx": 0, "src": "Holly", "dst": "Голлі"}
+{"id": "NPC_:00019020:FULL:0", "rec": "NPC_", "form_id": "00019020", "edid": "TenpennyGuardPenthouseGuard", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:0001901E:FULL:0", "rec": "NPC_", "form_id": "0001901E", "edid": "TenpennyGuardPatrol2ndFloor", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:0001901D:FULL:0", "rec": "NPC_", "form_id": "0001901D", "edid": "TenpennyGuardPatrolShops", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:00018FAF:FULL:0", "rec": "NPC_", "form_id": "00018FAF", "edid": "MQ01BoSGNNBattle", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Paladin", "dst": "Паладин Братства Сталі"}
+{"id": "NPC_:00018734:FULL:0", "rec": "NPC_", "form_id": "00018734", "edid": "CitadelBrotherhoodKnightLabPost02", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:00018732:FULL:0", "rec": "NPC_", "form_id": "00018732", "edid": "CitadelBrotherhoodKnightLabPost01", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:00017C2F:FULL:0", "rec": "NPC_", "form_id": "00017C2F", "edid": "WestFather", "sub": "FULL", "idx": 0, "src": "Lucy West's Father", "dst": "Батько Люсі Вест"}
+{"id": "NPC_:00017A02:FULL:0", "rec": "NPC_", "form_id": "00017A02", "edid": "TenpennyGuardSleep1", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:000179EE:FULL:0", "rec": "NPC_", "form_id": "000179EE", "edid": "CitadelBrotherhoodKnightLabPatrol", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Knight", "dst": "Лицар Братства Сталі"}
+{"id": "NPC_:000179EC:FULL:0", "rec": "NPC_", "form_id": "000179EC", "edid": "MargaretPrimrose", "sub": "FULL", "idx": 0, "src": "Margaret Primrose", "dst": "Маргарет Прімроуз"}
+{"id": "NPC_:000179D6:FULL:0", "rec": "NPC_", "form_id": "000179D6", "edid": "Zip", "sub": "FULL", "idx": 0, "src": "Zip", "dst": "Зіп"}
+{"id": "NPC_:0001D714:FULL:0", "rec": "NPC_", "form_id": "0001D714", "edid": "KarenSchenzy", "sub": "FULL", "idx": 0, "src": "Karen Schenzy", "dst": "Карен Шензі"}
+{"id": "NPC_:0001D711:FULL:0", "rec": "NPC_", "form_id": "0001D711", "edid": "BraileeEwers", "sub": "FULL", "idx": 0, "src": "Brailee Ewers", "dst": "Брейлі Юерс"}
+{"id": "NPC_:0001D710:FULL:0", "rec": "NPC_", "form_id": "0001D710", "edid": "KenEwers", "sub": "FULL", "idx": 0, "src": "Ken Ewers", "dst": "Кен Юерс"}
+{"id": "NPC_:0001D5F7:FULL:0", "rec": "NPC_", "form_id": "0001D5F7", "edid": "TheFamilyVance", "sub": "FULL", "idx": 0, "src": "Vance", "dst": "Венс"}
+{"id": "NPC_:0001D5F6:FULL:0", "rec": "NPC_", "form_id": "0001D5F6", "edid": "EvanKing", "sub": "FULL", "idx": 0, "src": "Evan King", "dst": "Еван Кінг"}
+{"id": "NPC_:0001D5F5:FULL:0", "rec": "NPC_", "form_id": "0001D5F5", "edid": "IanWest", "sub": "FULL", "idx": 0, "src": "Ian West", "dst": "Ієн Вест"}
+{"id": "NPC_:0001D44E:FULL:0", "rec": "NPC_", "form_id": "0001D44E", "edid": "MQ01Vargas", "sub": "FULL", "idx": 0, "src": "Paladin Vargas", "dst": "Паладин Варгас"}
+{"id": "NPC_:0001D432:FULL:0", "rec": "NPC_", "form_id": "0001D432", "edid": "MQ01Colvin", "sub": "FULL", "idx": 0, "src": "Knight Captain Colvin", "dst": "Лицар-капітан Колвін"}
+{"id": "NPC_:0001D430:FULL:0", "rec": "NPC_", "form_id": "0001D430", "edid": "MQ01SarahLyons", "sub": "FULL", "idx": 0, "src": "Sentinel Lyons", "dst": "Вартова Лайонс"}
+{"id": "NPC_:0001D42F:FULL:0", "rec": "NPC_", "form_id": "0001D42F", "edid": "MQ01Reddin", "sub": "FULL", "idx": 0, "src": "Initiate Reddin", "dst": "Послушниця Реддін"}
+{"id": "NPC_:000156F8:FULL:0", "rec": "NPC_", "form_id": "000156F8", "edid": "Tulip", "sub": "FULL", "idx": 0, "src": "Tulip", "dst": "Тюліп"}
+{"id": "NPC_:000156F7:FULL:0", "rec": "NPC_", "form_id": "000156F7", "edid": "Ahzrukhal", "sub": "FULL", "idx": 0, "src": "Ahzrukhal", "dst": "Азрухал"}
+{"id": "NPC_:000156F6:FULL:0", "rec": "NPC_", "form_id": "000156F6", "edid": "Charon", "sub": "FULL", "idx": 0, "src": "Charon", "dst": "Харон"}
+{"id": "NPC_:000156F5:FULL:0", "rec": "NPC_", "form_id": "000156F5", "edid": "MisterCrowley", "sub": "FULL", "idx": 0, "src": "Mister Crowley", "dst": "Містер Кроулі"}
+{"id": "NPC_:000156F4:FULL:0", "rec": "NPC_", "form_id": "000156F4", "edid": "Quinn", "sub": "FULL", "idx": 0, "src": "Quinn", "dst": "Квінн"}
+{"id": "NPC_:000156F3:FULL:0", "rec": "NPC_", "form_id": "000156F3", "edid": "Greta", "sub": "FULL", "idx": 0, "src": "Greta", "dst": "Грета"}
+{"id": "NPC_:000156F2:FULL:0", "rec": "NPC_", "form_id": "000156F2", "edid": "Carol", "sub": "FULL", "idx": 0, "src": "Carol", "dst": "Керол"}
+{"id": "NPC_:000156F1:FULL:0", "rec": "NPC_", "form_id": "000156F1", "edid": "RRReilly", "sub": "FULL", "idx": 0, "src": "Reilly", "dst": "Райлі"}
+{"id": "NPC_:000156F0:FULL:0", "rec": "NPC_", "form_id": "000156F0", "edid": "DoctorBarrows", "sub": "FULL", "idx": 0, "src": "Doctor Barrows", "dst": "Доктор Барроуз"}
+{"id": "NPC_:000156EF:FULL:0", "rec": "NPC_", "form_id": "000156EF", "edid": "Patchwork", "sub": "FULL", "idx": 0, "src": "Patchwork", "dst": "Патчворк"}
+{"id": "NPC_:000156EE:FULL:0", "rec": "NPC_", "form_id": "000156EE", "edid": "Winthrop", "sub": "FULL", "idx": 0, "src": "Winthrop", "dst": "Вінтроп"}
+{"id": "NPC_:000156ED:FULL:0", "rec": "NPC_", "form_id": "000156ED", "edid": "ScribePeabody", "sub": "FULL", "idx": 0, "src": "Scribe Peabody", "dst": "Писар Пібоді"}
+{"id": "NPC_:000156EC:FULL:0", "rec": "NPC_", "form_id": "000156EC", "edid": "ScribeBowditch", "sub": "FULL", "idx": 0, "src": "Scribe Bowditch", "dst": "Писар Боудітч"}
+{"id": "NPC_:000156EB:FULL:0", "rec": "NPC_", "form_id": "000156EB", "edid": "ScribeYearling", "sub": "FULL", "idx": 0, "src": "Scribe Yearling", "dst": "Писар Єрлінг"}
+{"id": "NPC_:000156EA:FULL:0", "rec": "NPC_", "form_id": "000156EA", "edid": "ScribeRothchild", "sub": "FULL", "idx": 0, "src": "Scribe Rothchild", "dst": "Писар Ротшильд"}
+{"id": "NPC_:000156E9:FULL:0", "rec": "NPC_", "form_id": "000156E9", "edid": "PaladinGlade", "sub": "FULL", "idx": 0, "src": "Paladin Glade", "dst": "Паладин Глейд"}
+{"id": "NPC_:000156E8:FULL:0", "rec": "NPC_", "form_id": "000156E8", "edid": "KnightCaptainGallows", "sub": "FULL", "idx": 0, "src": "Knight Captain Gallows", "dst": "Лицар-капітан Геллоуз"}
+{"id": "NPC_:000156E7:FULL:0", "rec": "NPC_", "form_id": "000156E7", "edid": "KnightCaptainDusk", "sub": "FULL", "idx": 0, "src": "Knight Captain Dusk", "dst": "Лицар-капітан Даск"}
+{"id": "NPC_:000156E6:FULL:0", "rec": "NPC_", "form_id": "000156E6", "edid": "PaladinKodiak", "sub": "FULL", "idx": 0, "src": "Paladin Kodiak", "dst": "Паладин Кодіак"}
+{"id": "NPC_:000156E5:FULL:0", "rec": "NPC_", "form_id": "000156E5", "edid": "StarPaladinCross", "sub": "FULL", "idx": 0, "src": "Star Paladin Cross", "dst": "Зоряний паладин Кросс"}
+{"id": "NPC_:000156E4:FULL:0", "rec": "NPC_", "form_id": "000156E4", "edid": "ElderLyons", "sub": "FULL", "idx": 0, "src": "Elder Lyons", "dst": "Старійшина Лайонс"}
+{"id": "NPC_:000156E2:FULL:0", "rec": "NPC_", "form_id": "000156E2", "edid": "SquireMaxson", "sub": "FULL", "idx": 0, "src": "Squire Maxson", "dst": "Зброєносець Максон"}
+{"id": "NPC_:000156E0:FULL:0", "rec": "NPC_", "form_id": "000156E0", "edid": "AllistairTenpenny", "sub": "FULL", "idx": 0, "src": "Allistair Tenpenny", "dst": "Алістер Тенпенні"}
+{"id": "NPC_:000156DF:FULL:0", "rec": "NPC_", "form_id": "000156DF", "edid": "HerbertDashwood", "sub": "FULL", "idx": 0, "src": "Herbert \"Daring\" Dashwood", "dst": "Герберт «Відважний» Дешвуд"}
+{"id": "NPC_:000156DE:FULL:0", "rec": "NPC_", "form_id": "000156DE", "edid": "SusanLancaster", "sub": "FULL", "idx": 0, "src": "Susan Lancaster", "dst": "Сьюзен Ланкастер"}
+{"id": "NPC_:000156DD:FULL:0", "rec": "NPC_", "form_id": "000156DD", "edid": "TiffanyCheng", "sub": "FULL", "idx": 0, "src": "Tiffany Cheng", "dst": "Тіффані Чен"}
+{"id": "NPC_:000156DC:FULL:0", "rec": "NPC_", "form_id": "000156DC", "edid": "IrvingCheng", "sub": "FULL", "idx": 0, "src": "Irving Cheng", "dst": "Ірвінг Чен"}
+{"id": "NPC_:000156DB:FULL:0", "rec": "NPC_", "form_id": "000156DB", "edid": "AnthonyLing", "sub": "FULL", "idx": 0, "src": "Anthony Ling", "dst": "Ентоні Лінг"}
+{"id": "NPC_:000156DA:FULL:0", "rec": "NPC_", "form_id": "000156DA", "edid": "LydiaMontenegro", "sub": "FULL", "idx": 0, "src": "Lydia Montenegro", "dst": "Лідія Монтенегро"}
+{"id": "NPC_:000156D9:FULL:0", "rec": "NPC_", "form_id": "000156D9", "edid": "DoctorBanfield", "sub": "FULL", "idx": 0, "src": "Doctor Banfield", "dst": "Доктор Бенфілд"}
+{"id": "NPC_:000156D8:FULL:0", "rec": "NPC_", "form_id": "000156D8", "edid": "MillicentWellington", "sub": "FULL", "idx": 0, "src": "Millicent Wellington", "dst": "Міллісент Веллінгтон"}
+{"id": "NPC_:000156D7:FULL:0", "rec": "NPC_", "form_id": "000156D7", "edid": "EdgarWellingtonII", "sub": "FULL", "idx": 0, "src": "Edgar Wellington II", "dst": "Едгар Веллінгтон II"}
+{"id": "NPC_:000156D6:FULL:0", "rec": "NPC_", "form_id": "000156D6", "edid": "MichaelHawthorne", "sub": "FULL", "idx": 0, "src": "Michael Hawthorne", "dst": "Майкл Готорн"}
+{"id": "NPC_:000156D5:FULL:0", "rec": "NPC_", "form_id": "000156D5", "edid": "TenpennyGuardPatrolLobbyUpper", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:000156D3:FULL:0", "rec": "NPC_", "form_id": "000156D3", "edid": "TenpennyGuardPatrolLobby", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:000156D2:FULL:0", "rec": "NPC_", "form_id": "000156D2", "edid": "TenpennyGuardTargetPractice1", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:000156D1:FULL:0", "rec": "NPC_", "form_id": "000156D1", "edid": "TenpennyGuardTEMPLATE", "sub": "FULL", "idx": 0, "src": "Security Guard", "dst": "Охоронець"}
+{"id": "NPC_:000156D0:FULL:0", "rec": "NPC_", "form_id": "000156D0", "edid": "DoctorPreston", "sub": "FULL", "idx": 0, "src": "Doctor Preston", "dst": "Доктор Престон"}
+{"id": "NPC_:000156CF:FULL:0", "rec": "NPC_", "form_id": "000156CF", "edid": "AbrahamWashington", "sub": "FULL", "idx": 0, "src": "Abraham Washington", "dst": "Абрахам Вашингтон"}
+{"id": "NPC_:000156CE:FULL:0", "rec": "NPC_", "form_id": "000156CE", "edid": "Diego", "sub": "FULL", "idx": 0, "src": "Diego", "dst": "Дієго"}
+{"id": "NPC_:000156CD:FULL:0", "rec": "NPC_", "form_id": "000156CD", "edid": "FatherClifford", "sub": "FULL", "idx": 0, "src": "Father Clifford", "dst": "Отець Кліффорд"}
+{"id": "NPC_:000156CC:FULL:0", "rec": "NPC_", "form_id": "000156CC", "edid": "DoctorLi", "sub": "FULL", "idx": 0, "src": "Doctor Li", "dst": "Доктор Лі"}
+{"id": "NPC_:000156CB:FULL:0", "rec": "NPC_", "form_id": "000156CB", "edid": "JaniceKaplinski", "sub": "FULL", "idx": 0, "src": "Janice Kaplinski", "dst": "Дженіс Каплінскі"}
+{"id": "NPC_:000156CA:FULL:0", "rec": "NPC_", "form_id": "000156CA", "edid": "Pinkerton", "sub": "FULL", "idx": 0, "src": "Pinkerton", "dst": "Пінкертон"}
+{"id": "NPC_:000156C8:FULL:0", "rec": "NPC_", "form_id": "000156C8", "edid": "ChristieYoung", "sub": "FULL", "idx": 0, "src": "Christie Young", "dst": "Крісті Янг"}
+{"id": "NPC_:000156C7:FULL:0", "rec": "NPC_", "form_id": "000156C7", "edid": "HenryYoung", "sub": "FULL", "idx": 0, "src": "Henry Young", "dst": "Генрі Янг"}
+{"id": "NPC_:000156C6:FULL:0", "rec": "NPC_", "form_id": "000156C6", "edid": "CJYoung", "sub": "FULL", "idx": 0, "src": "C.J. Young", "dst": "С. Дж. Янг"}
+{"id": "NPC_:000156C5:FULL:0", "rec": "NPC_", "form_id": "000156C5", "edid": "TammyHargrave", "sub": "FULL", "idx": 0, "src": "Tammy Hargrave", "dst": "Теммі Гаргрейв"}
+{"id": "NPC_:000156C4:FULL:0", "rec": "NPC_", "form_id": "000156C4", "edid": "JamesHargrave", "sub": "FULL", "idx": 0, "src": "James Hargrave", "dst": "Джеймс Гаргрейв"}
+{"id": "NPC_:000156C3:FULL:0", "rec": "NPC_", "form_id": "000156C3", "edid": "Trinnie", "sub": "FULL", "idx": 0, "src": "Trinnie", "dst": "Трінні"}
+{"id": "NPC_:000156C2:FULL:0", "rec": "NPC_", "form_id": "000156C2", "edid": "Brock", "sub": "FULL", "idx": 0, "src": "Brock", "dst": "Брок"}
+{"id": "NPC_:000156C1:FULL:0", "rec": "NPC_", "form_id": "000156C1", "edid": "BelleBonny", "sub": "FULL", "idx": 0, "src": "Belle Bonny", "dst": "Бель Бонні"}
+{"id": "NPC_:000156BF:FULL:0", "rec": "NPC_", "form_id": "000156BF", "edid": "MeiWong", "sub": "FULL", "idx": 0, "src": "Mei Wong", "dst": "Мей Вонг"}
+{"id": "NPC_:000156BE:FULL:0", "rec": "NPC_", "form_id": "000156BE", "edid": "TedStrayer", "sub": "FULL", "idx": 0, "src": "Ted Strayer", "dst": "Тед Стреєр"}
+{"id": "NPC_:000156BD:FULL:0", "rec": "NPC_", "form_id": "000156BD", "edid": "AngelaStaley", "sub": "FULL", "idx": 0, "src": "Angela Staley", "dst": "Анджела Стейлі"}
+{"id": "NPC_:000156BC:FULL:0", "rec": "NPC_", "form_id": "000156BC", "edid": "GaryStaley", "sub": "FULL", "idx": 0, "src": "Gary Staley", "dst": "Гері Стейлі"}
+{"id": "NPC_:000156BB:FULL:0", "rec": "NPC_", "form_id": "000156BB", "edid": "SeagraveHolmes", "sub": "FULL", "idx": 0, "src": "Seagrave Holmes", "dst": "Сігрейв Голмс"}
+{"id": "NPC_:000156B9:FULL:0", "rec": "NPC_", "form_id": "000156B9", "edid": "Zimmer", "sub": "FULL", "idx": 0, "src": "Dr. Zimmer", "dst": "Д-р Циммер"}
+{"id": "NPC_:000156B8:FULL:0", "rec": "NPC_", "form_id": "000156B8", "edid": "VeraWeatherly", "sub": "FULL", "idx": 0, "src": "Vera Weatherly", "dst": "Вера Везерлі"}
+{"id": "NPC_:000156B7:FULL:0", "rec": "NPC_", "form_id": "000156B7", "edid": "CindyCantelli", "sub": "FULL", "idx": 0, "src": "Cindy Cantelli", "dst": "Сінді Кантеллі"}
+{"id": "NPC_:000156B6:FULL:0", "rec": "NPC_", "form_id": "000156B6", "edid": "PaulieCantelli", "sub": "FULL", "idx": 0, "src": "Paulie Cantelli", "dst": "Полі Кантеллі"}
+{"id": "NPC_:000156B5:FULL:0", "rec": "NPC_", "form_id": "000156B5", "edid": "Bannon", "sub": "FULL", "idx": 0, "src": "Bannon", "dst": "Беннон"}
+{"id": "NPC_:000156B4:FULL:0", "rec": "NPC_", "form_id": "000156B4", "edid": "Shrapnel", "sub": "FULL", "idx": 0, "src": "Shrapnel", "dst": "Шрапнель"}
+{"id": "NPC_:000156B3:FULL:0", "rec": "NPC_", "form_id": "000156B3", "edid": "Flak", "sub": "FULL", "idx": 0, "src": "Flak", "dst": "Флак"}
+{"id": "NPC_:000156B2:FULL:0", "rec": "NPC_", "form_id": "000156B2", "edid": "RCSecurityPatrolDay", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:000156B1:FULL:0", "rec": "NPC_", "form_id": "000156B1", "edid": "RCSecurityBridgePostNight", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:000156B0:FULL:0", "rec": "NPC_", "form_id": "000156B0", "edid": "RCSecurityBridgePostDayTEMPLATE", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:000156AF:FULL:0", "rec": "NPC_", "form_id": "000156AF", "edid": "RCSecurityHangarPostNight", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:000156AE:FULL:0", "rec": "NPC_", "form_id": "000156AE", "edid": "RCSecurityHangarPostDay", "sub": "FULL", "idx": 0, "src": "Rivet City Security", "dst": "Охорона Рівет-Сіті"}
+{"id": "NPC_:000156AD:FULL:0", "rec": "NPC_", "form_id": "000156AD", "edid": "Danvers", "sub": "FULL", "idx": 0, "src": "Commander Danvers", "dst": "Командир Денверс"}
+{"id": "NPC_:000156AC:FULL:0", "rec": "NPC_", "form_id": "000156AC", "edid": "MayorMacCready", "sub": "FULL", "idx": 0, "src": "Mayor MacCready", "dst": "Мер МакКріді"}
+{"id": "NPC_:000156AB:FULL:0", "rec": "NPC_", "form_id": "000156AB", "edid": "Stacey", "sub": "FULL", "idx": 0, "src": "Stacey", "dst": "Стейсі"}
+{"id": "NPC_:000156AA:FULL:0", "rec": "NPC_", "form_id": "000156AA", "edid": "Harkness", "sub": "FULL", "idx": 0, "src": "Harkness", "dst": "Харкнесс"}
+{"id": "NPC_:000156A9:FULL:0", "rec": "NPC_", "form_id": "000156A9", "edid": "ParadiseFallsSlaver5", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000156A8:FULL:0", "rec": "NPC_", "form_id": "000156A8", "edid": "ParadiseFallsSlaver4", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000156A7:FULL:0", "rec": "NPC_", "form_id": "000156A7", "edid": "ParadiseFallsSlaver3", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000156A6:FULL:0", "rec": "NPC_", "form_id": "000156A6", "edid": "ParadiseFallsSlaver2", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000156A5:FULL:0", "rec": "NPC_", "form_id": "000156A5", "edid": "ParadiseFallsSlaver1", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:000156A4:FULL:0", "rec": "NPC_", "form_id": "000156A4", "edid": "Pronto", "sub": "FULL", "idx": 0, "src": "Pronto", "dst": "Пронто"}
+{"id": "NPC_:000156A3:FULL:0", "rec": "NPC_", "form_id": "000156A3", "edid": "Cutter", "sub": "FULL", "idx": 0, "src": "Cutter", "dst": "Каттер"}
+{"id": "NPC_:000156A2:FULL:0", "rec": "NPC_", "form_id": "000156A2", "edid": "Clover", "sub": "FULL", "idx": 0, "src": "Clover", "dst": "Кловер"}
+{"id": "NPC_:000156A1:FULL:0", "rec": "NPC_", "form_id": "000156A1", "edid": "Crimson", "sub": "FULL", "idx": 0, "src": "Crimson", "dst": "Крімсон"}
+{"id": "NPC_:000156A0:FULL:0", "rec": "NPC_", "form_id": "000156A0", "edid": "Forty", "sub": "FULL", "idx": 0, "src": "Forty", "dst": "Сороковий"}
+{"id": "NPC_:0001569F:FULL:0", "rec": "NPC_", "form_id": "0001569F", "edid": "EulogyJones", "sub": "FULL", "idx": 0, "src": "Eulogy Jones", "dst": "Юлоджі Джонс"}
+{"id": "NPC_:0001569E:FULL:0", "rec": "NPC_", "form_id": "0001569E", "edid": "RoryMaclaren", "sub": "FULL", "idx": 0, "src": "Rory Maclaren", "dst": "Рорі Макларен"}
+{"id": "NPC_:0001569D:FULL:0", "rec": "NPC_", "form_id": "0001569D", "edid": "Bleak", "sub": "FULL", "idx": 0, "src": "Bleak", "dst": "Блік"}
+{"id": "NPC_:0001569C:FULL:0", "rec": "NPC_", "form_id": "0001569C", "edid": "MissJeanette", "sub": "FULL", "idx": 0, "src": "Miss Jeanette", "dst": "Міс Джанетт"}
+{"id": "NPC_:0001569B:FULL:0", "rec": "NPC_", "form_id": "0001569B", "edid": "Bronson", "sub": "FULL", "idx": 0, "src": "Bronson", "dst": "Бронсон"}
+{"id": "NPC_:0001569A:FULL:0", "rec": "NPC_", "form_id": "0001569A", "edid": "Breadbox", "sub": "FULL", "idx": 0, "src": "Breadbox", "dst": "Хлібниця"}
+{"id": "NPC_:00015699:FULL:0", "rec": "NPC_", "form_id": "00015699", "edid": "Bumble", "sub": "FULL", "idx": 0, "src": "Bumble", "dst": "Бамбл"}
+{"id": "NPC_:00015698:FULL:0", "rec": "NPC_", "form_id": "00015698", "edid": "Grouse", "sub": "FULL", "idx": 0, "src": "Grouse", "dst": "Граус"}
+{"id": "NPC_:00015697:FULL:0", "rec": "NPC_", "form_id": "00015697", "edid": "Richter", "sub": "FULL", "idx": 0, "src": "Slaver", "dst": "Работорговець"}
+{"id": "NPC_:00015696:FULL:0", "rec": "NPC_", "form_id": "00015696", "edid": "Lucy", "sub": "FULL", "idx": 0, "src": "Lucy", "dst": "Люсі"}
+{"id": "NPC_:00015693:FULL:0", "rec": "NPC_", "form_id": "00015693", "edid": "KnockKnock", "sub": "FULL", "idx": 0, "src": "Knock Knock", "dst": "Тук-Тук"}
+{"id": "NPC_:00015692:FULL:0", "rec": "NPC_", "form_id": "00015692", "edid": "KnickKnack", "sub": "FULL", "idx": 0, "src": "Knick Knack", "dst": "Нік-Нак"}
+{"id": "NPC_:00015691:FULL:0", "rec": "NPC_", "form_id": "00015691", "edid": "Penny", "sub": "FULL", "idx": 0, "src": "Penny", "dst": "Пенні"}
+{"id": "NPC_:0001568D:FULL:0", "rec": "NPC_", "form_id": "0001568D", "edid": "Joseph", "sub": "FULL", "idx": 0, "src": "Joseph", "dst": "Джозеф"}
+{"id": "NPC_:00015686:FULL:0", "rec": "NPC_", "form_id": "00015686", "edid": "Squirrel", "sub": "FULL", "idx": 0, "src": "Squirrel", "dst": "Білка"}
+{"id": "NPC_:00015685:FULL:0", "rec": "NPC_", "form_id": "00015685", "edid": "Princess", "sub": "FULL", "idx": 0, "src": "Princess", "dst": "Принцеса"}
+{"id": "NPC_:00015684:FULL:0", "rec": "NPC_", "form_id": "00015684", "edid": "Sammy", "sub": "FULL", "idx": 0, "src": "Sammy", "dst": "Семмі"}
+{"id": "NPC_:00015682:FULL:0", "rec": "NPC_", "form_id": "00015682", "edid": "Eclair", "sub": "FULL", "idx": 0, "src": "Eclair", "dst": "Еклер"}
+{"id": "NPC_:00014F14:FULL:0", "rec": "NPC_", "form_id": "00014F14", "edid": "MegatonSettler05", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000043CA:FULL:0", "rec": "NPC_", "form_id": "000043CA", "edid": "MegatonSettler04", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000043C8:FULL:0", "rec": "NPC_", "form_id": "000043C8", "edid": "MegatonSettler03", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000043C6:FULL:0", "rec": "NPC_", "form_id": "000043C6", "edid": "MegatonSettler02", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:000043C4:FULL:0", "rec": "NPC_", "form_id": "000043C4", "edid": "MegatonSettler01", "sub": "FULL", "idx": 0, "src": "Megaton Settler", "dst": "Поселенець Мегатонни"}
+{"id": "NPC_:00003B1C:FULL:0", "rec": "NPC_", "form_id": "00003B1C", "edid": "Stockholm", "sub": "FULL", "idx": 0, "src": "Stockholm", "dst": "Стокгольм"}
+{"id": "NPC_:00000A73:FULL:0", "rec": "NPC_", "form_id": "00000A73", "edid": "HardenSimms", "sub": "FULL", "idx": 0, "src": "Harden Simms", "dst": "Гарден Сіммс"}
+{"id": "NPC_:00000A71:FULL:0", "rec": "NPC_", "form_id": "00000A71", "edid": "Jericho", "sub": "FULL", "idx": 0, "src": "Jericho", "dst": "Джеріко"}
+{"id": "NPC_:00000A70:FULL:0", "rec": "NPC_", "form_id": "00000A70", "edid": "MotherMaya", "sub": "FULL", "idx": 0, "src": "Mother Maya", "dst": "Мати Мая"}
+{"id": "NPC_:00000A6F:FULL:0", "rec": "NPC_", "form_id": "00000A6F", "edid": "ConfessorCromwell", "sub": "FULL", "idx": 0, "src": "Confessor Cromwell", "dst": "Сповідник Кромвель"}
+{"id": "NPC_:00000A6E:FULL:0", "rec": "NPC_", "form_id": "00000A6E", "edid": "DocChurch", "sub": "FULL", "idx": 0, "src": "Doc Church", "dst": "Док Черч"}
+{"id": "NPC_:00000A6D:FULL:0", "rec": "NPC_", "form_id": "00000A6D", "edid": "JennyStahl", "sub": "FULL", "idx": 0, "src": "Jenny Stahl", "dst": "Дженні Сталь"}
+{"id": "NPC_:00000A6C:FULL:0", "rec": "NPC_", "form_id": "00000A6C", "edid": "AndyStahl", "sub": "FULL", "idx": 0, "src": "Andy Stahl", "dst": "Енді Сталь"}
+{"id": "NPC_:00000A6B:FULL:0", "rec": "NPC_", "form_id": "00000A6B", "edid": "LeoStahl", "sub": "FULL", "idx": 0, "src": "Leo Stahl", "dst": "Лео Сталь"}
+{"id": "NPC_:00000A6A:FULL:0", "rec": "NPC_", "form_id": "00000A6A", "edid": "MisterBurke", "sub": "FULL", "idx": 0, "src": "Mister Burke", "dst": "Містер Берк"}
+{"id": "NPC_:00000A69:FULL:0", "rec": "NPC_", "form_id": "00000A69", "edid": "LucyWest", "sub": "FULL", "idx": 0, "src": "Lucy West", "dst": "Люсі Вест"}
+{"id": "NPC_:00000A68:FULL:0", "rec": "NPC_", "form_id": "00000A68", "edid": "Manya", "sub": "FULL", "idx": 0, "src": "Manya", "dst": "Маня"}
+{"id": "NPC_:00000A67:FULL:0", "rec": "NPC_", "form_id": "00000A67", "edid": "Nathan", "sub": "FULL", "idx": 0, "src": "Nathan", "dst": "Нейтан"}
+{"id": "NPC_:00000A66:FULL:0", "rec": "NPC_", "form_id": "00000A66", "edid": "Maggie", "sub": "FULL", "idx": 0, "src": "Maggie", "dst": "Меггі"}
+{"id": "NPC_:00000A65:FULL:0", "rec": "NPC_", "form_id": "00000A65", "edid": "BillyCreel", "sub": "FULL", "idx": 0, "src": "Billy Creel", "dst": "Біллі Кріл"}
+{"id": "NPC_:00000A64:FULL:0", "rec": "NPC_", "form_id": "00000A64", "edid": "Walter", "sub": "FULL", "idx": 0, "src": "Walter", "dst": "Волтер"}
+{"id": "NPC_:00000A63:FULL:0", "rec": "NPC_", "form_id": "00000A63", "edid": "Nova", "sub": "FULL", "idx": 0, "src": "Nova", "dst": "Нова"}
+{"id": "NPC_:00000A62:FULL:0", "rec": "NPC_", "form_id": "00000A62", "edid": "Gob", "sub": "FULL", "idx": 0, "src": "Gob", "dst": "Гоб"}
+{"id": "NPC_:00000A61:FULL:0", "rec": "NPC_", "form_id": "00000A61", "edid": "ColinMoriarty", "sub": "FULL", "idx": 0, "src": "Colin Moriarty", "dst": "Колін Моріарті"}
+{"id": "NPC_:00000A60:FULL:0", "rec": "NPC_", "form_id": "00000A60", "edid": "LucasSimms", "sub": "FULL", "idx": 0, "src": "Lucas Simms", "dst": "Лукас Сіммс"}

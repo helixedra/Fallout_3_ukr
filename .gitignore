@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+installer/stage/
+installer/*.sed
+backups/
+*.bak

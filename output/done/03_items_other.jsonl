@@ -1,0 +1,835 @@
+{"id": "MGEF:0005E0CC:FULL:0", "rec": "MGEF", "form_id": "0005E0CC", "edid": "MS13RemoveCollarEffect", "sub": "FULL", "idx": 0, "src": "MS13RemoveCollarEffect", "dst": "Ефект зняття нашийника (MS13)"}
+{"id": "MGEF:00051DEE:FULL:0", "rec": "MGEF", "form_id": "00051DEE", "edid": "MS14WithdrawalEffect", "sub": "FULL", "idx": 0, "src": "MS14 Med-X Withdrawal", "dst": "Ломка від Мед-Іксу (MS14)"}
+{"id": "MGEF:000770C7:FULL:0", "rec": "MGEF", "form_id": "000770C7", "edid": "YaoGuaiEffect", "sub": "FULL", "idx": 0, "src": "Damage +10%", "dst": "Шкода +10%"}
+{"id": "MGEF:0006DC6D:FULL:0", "rec": "MGEF", "form_id": "0006DC6D", "edid": "AddictRedSTAntNectar", "sub": "FULL", "idx": 0, "src": "Reduce Strength", "dst": "Зниження сили"}
+{"id": "MGEF:000679F4:FULL:0", "rec": "MGEF", "form_id": "000679F4", "edid": "PsychoMagicEffect", "sub": "FULL", "idx": 0, "src": "Damage +25%", "dst": "Шкода +25%"}
+{"id": "MGEF:00066EC3:FULL:0", "rec": "MGEF", "form_id": "00066EC3", "edid": "ChemIncDRMorphine", "sub": "FULL", "idx": 0, "src": "Increase Damage Resistance - Med-X", "dst": "Підвищ. опору шкоді — Мед-Ікс"}
+{"id": "MGEF:00066EB8:FULL:0", "rec": "MGEF", "form_id": "00066EB8", "edid": "ChemIncAPJet", "sub": "FULL", "idx": 0, "src": "Increase Action Points - Jet", "dst": "Підвищення ОД — Джет"}
+{"id": "MGEF:00066EB2:FULL:0", "rec": "MGEF", "form_id": "00066EB2", "edid": "ChemIncCHAlcohol", "sub": "FULL", "idx": 0, "src": "Increase Charisma - Alcohol", "dst": "Підвищення харизми — Алкоголь"}
+{"id": "MGEF:0005A340:FULL:0", "rec": "MGEF", "form_id": "0005A340", "edid": "AddictRedCHJet", "sub": "FULL", "idx": 0, "src": "Reduce Charisma", "dst": "Зниження харизми"}
+{"id": "MGEF:0005A33F:FULL:0", "rec": "MGEF", "form_id": "0005A33F", "edid": "AddictRedCHBuffout", "sub": "FULL", "idx": 0, "src": "Reduce Charisma", "dst": "Зниження харизми"}
+{"id": "MGEF:0005A33D:FULL:0", "rec": "MGEF", "form_id": "0005A33D", "edid": "AddictRedCHPsycho", "sub": "FULL", "idx": 0, "src": "Reduce Charisma", "dst": "Зниження харизми"}
+{"id": "MGEF:0005A1AF:FULL:0", "rec": "MGEF", "form_id": "0005A1AF", "edid": "AddictRedCHAlcohol", "sub": "FULL", "idx": 0, "src": "Reduce Charisma", "dst": "Зниження харизми"}
+{"id": "MGEF:0001DEA7:FULL:0", "rec": "MGEF", "form_id": "0001DEA7", "edid": "VictoryRifleKnockdownEffect", "sub": "FULL", "idx": 0, "src": "VictoryRifleKnockdownEffect", "dst": "Збивання з ніг гвинтівки «Перемога»"}
+{"id": "MGEF:000C1937:FULL:0", "rec": "MGEF", "form_id": "000C1937", "edid": "GlowOneBurstMagicEffect", "sub": "FULL", "idx": 0, "src": "GlowingOneBurstScriptEffect", "dst": "Скрипт-ефект вибуху Сяйного"}
+{"id": "MGEF:000C0546:FULL:0", "rec": "MGEF", "form_id": "000C0546", "edid": "GNRBroadcastEffect", "sub": "FULL", "idx": 0, "src": "GNR Boradcast Effect", "dst": "Ефект трансляції ГНР"}
+{"id": "MGEF:000BFF66:FULL:0", "rec": "MGEF", "form_id": "000BFF66", "edid": "ShockerEffect", "sub": "FULL", "idx": 0, "src": "Shocker Effect", "dst": "Ефект шокера"}
+{"id": "MGEF:000BDA2F:FULL:0", "rec": "MGEF", "form_id": "000BDA2F", "edid": "LaserDisintegrationEffect", "sub": "FULL", "idx": 0, "src": "Disintegration", "dst": "Дезінтеграція"}
+{"id": "MGEF:00065960:FULL:0", "rec": "MGEF", "form_id": "00065960", "edid": "ChemIncHealthBuffout", "sub": "FULL", "idx": 0, "src": "Increased Health - Buffout", "dst": "Підвищене здоров'я — Бафаут"}
+{"id": "MGEF:0001BE9C:FULL:0", "rec": "MGEF", "form_id": "0001BE9C", "edid": "MS13Frenzy", "sub": "FULL", "idx": 0, "src": "MS13Frenzy", "dst": "Лють (MS13)"}
+{"id": "MGEF:0001B17B:FULL:0", "rec": "MGEF", "form_id": "0001B17B", "edid": "IncreaseConfidence", "sub": "FULL", "idx": 0, "src": "Increased Confidence", "dst": "Підвищена впевненість"}
+{"id": "MGEF:000BD475:FULL:0", "rec": "MGEF", "form_id": "000BD475", "edid": "FlamerSmokeMagicEffect", "sub": "FULL", "idx": 0, "src": "Flamer Smoke Effect", "dst": "Ефект диму вогнемета"}
+{"id": "MGEF:000BD474:FULL:0", "rec": "MGEF", "form_id": "000BD474", "edid": "FlamerFireDamage", "sub": "FULL", "idx": 0, "src": "Flamer Fire Damage", "dst": "Вогняна шкода вогнемета"}
+{"id": "MGEF:000AE697:FULL:0", "rec": "MGEF", "form_id": "000AE697", "edid": "ArtilleryStrikeMagicEffect", "sub": "FULL", "idx": 0, "src": "Artillery Strike", "dst": "Артобстріл"}
+{"id": "MGEF:000AAE52:FULL:0", "rec": "MGEF", "form_id": "000AAE52", "edid": "GlowOneBurstVisuals", "sub": "FULL", "idx": 0, "src": "Glowing One Rad B Self Effect", "dst": "Рад-вибух Сяйного (на себе)"}
+{"id": "MGEF:000A73DA:FULL:0", "rec": "MGEF", "form_id": "000A73DA", "edid": "FlamerExplodeMagicEffect", "sub": "FULL", "idx": 0, "src": "Flamer Burn", "dst": "Опік від вогнемета"}
+{"id": "MGEF:0009FE63:FULL:0", "rec": "MGEF", "form_id": "0009FE63", "edid": "RestoreHealthStimpak", "sub": "FULL", "idx": 0, "src": "Restore Health & Conditions", "dst": "Відновлення здоров'я і стану"}
+{"id": "MGEF:0009FB00:FULL:0", "rec": "MGEF", "form_id": "0009FB00", "edid": "AttackHealth", "sub": "FULL", "idx": 0, "src": "Attack Health", "dst": "Атака здоров'я"}
+{"id": "MGEF:00061DDF:FULL:0", "rec": "MGEF", "form_id": "00061DDF", "edid": "FlamerBurnMagicEffect", "sub": "FULL", "idx": 0, "src": "Flamer Burn", "dst": "Опік від вогнемета"}
+{"id": "MGEF:00060C50:FULL:0", "rec": "MGEF", "form_id": "00060C50", "edid": "ChemIncENMorphine", "sub": "FULL", "idx": 0, "src": "Increase Endurance - Med-X", "dst": "Підвищення витривалості — Мед-Ікс"}
+{"id": "MGEF:00060C4F:FULL:0", "rec": "MGEF", "form_id": "00060C4F", "edid": "ChemIncSTMorphine", "sub": "FULL", "idx": 0, "src": "Increase Strength - Med-X", "dst": "Підвищення сили — Мед-Ікс"}
+{"id": "MGEF:00060C17:FULL:0", "rec": "MGEF", "form_id": "00060C17", "edid": "FlamerNormalMagicEffect", "sub": "FULL", "idx": 0, "src": "Flamer Burn", "dst": "Опік від вогнемета"}
+{"id": "MGEF:0000014B:FULL:0", "rec": "MGEF", "form_id": "0000014B", "edid": "FireDamage", "sub": "FULL", "idx": 0, "src": "Fire Damage", "dst": "Шкода від вогню"}
+{"id": "MGEF:0005C6C1:FULL:0", "rec": "MGEF", "form_id": "0005C6C1", "edid": "AlienDisintegrationEffect", "sub": "FULL", "idx": 0, "src": "AlienDisintegration", "dst": "Іншопланетна дезінтеграція"}
+{"id": "MGEF:0005B146:FULL:0", "rec": "MGEF", "form_id": "0005B146", "edid": "PulseDisableMagicEffect", "sub": "FULL", "idx": 0, "src": "Pulse Disable", "dst": "Імпульсне вимкнення"}
+{"id": "MGEF:0005B143:FULL:0", "rec": "MGEF", "form_id": "0005B143", "edid": "NukeCritMagicEffect", "sub": "FULL", "idx": 0, "src": "NukeCritMagicEffect", "dst": "Ядерний крит-ефект"}
+{"id": "MGEF:00044AF7:FULL:0", "rec": "MGEF", "form_id": "00044AF7", "edid": "FlamerMagicEffect", "sub": "FULL", "idx": 0, "src": "Flamer Burn", "dst": "Опік від вогнемета"}
+{"id": "MGEF:00043906:FULL:0", "rec": "MGEF", "form_id": "00043906", "edid": "ReduceHealth", "sub": "FULL", "idx": 0, "src": "Reduced Health", "dst": "Знижене здоров'я"}
+{"id": "MGEF:0002FDBD:FULL:0", "rec": "MGEF", "form_id": "0002FDBD", "edid": "LibertyPrimeBloodyMess", "sub": "FULL", "idx": 0, "src": "Liberty Prime Bloody Mess", "dst": "Кривава баня Ліберті Прайма"}
+{"id": "MGEF:0009ADE6:FULL:0", "rec": "MGEF", "form_id": "0009ADE6", "edid": "AddictRedRadResistQuantum", "sub": "FULL", "idx": 0, "src": "Reduce Radiation Resistance", "dst": "Зниження опору радіації"}
+{"id": "MGEF:0009ADE5:FULL:0", "rec": "MGEF", "form_id": "0009ADE5", "edid": "AddictRedCHQuantum", "sub": "FULL", "idx": 0, "src": "Reduce Charisma", "dst": "Зниження харизми"}
+{"id": "MGEF:000963D7:FULL:0", "rec": "MGEF", "form_id": "000963D7", "edid": "AddictionEFFECT", "sub": "FULL", "idx": 0, "src": "Addiction", "dst": "Залежність"}
+{"id": "MGEF:000963D2:FULL:0", "rec": "MGEF", "form_id": "000963D2", "edid": "CureAddiction", "sub": "FULL", "idx": 0, "src": "Cure Addiction", "dst": "Лікування залежності"}
+{"id": "MGEF:0008C031:FULL:0", "rec": "MGEF", "form_id": "0008C031", "edid": "GlowOneDamageRadiationLevel", "sub": "FULL", "idx": 0, "src": "Glowing One Rad Burst", "dst": "Рад-викид Сяйного"}
+{"id": "MGEF:0008AF5B:FULL:0", "rec": "MGEF", "form_id": "0008AF5B", "edid": "GlowingOneGlowEffect", "sub": "FULL", "idx": 0, "src": "Glowingness", "dst": "Сяйво"}
+{"id": "MGEF:00079AE4:FULL:0", "rec": "MGEF", "form_id": "00079AE4", "edid": "BloodyMessEffect", "sub": "FULL", "idx": 0, "src": "Bloody Mess", "dst": "Кривава баня"}
+{"id": "MGEF:00077788:FULL:0", "rec": "MGEF", "form_id": "00077788", "edid": "ReduceDamageResistance", "sub": "FULL", "idx": 0, "src": "Reduced Damage Resistance", "dst": "Знижений опір шкоді"}
+{"id": "MGEF:00077787:FULL:0", "rec": "MGEF", "form_id": "00077787", "edid": "ReducePoisonResistance", "sub": "FULL", "idx": 0, "src": "Reduced Poison Resistance", "dst": "Знижений опір отруті"}
+{"id": "MGEF:0006F5A8:FULL:0", "rec": "MGEF", "form_id": "0006F5A8", "edid": "RestoreLimbRightLeg", "sub": "FULL", "idx": 0, "src": "Restore Limb - Right Leg", "dst": "Лікування кінцівки: Права нога"}
+{"id": "MGEF:0006F5A7:FULL:0", "rec": "MGEF", "form_id": "0006F5A7", "edid": "RestoreLimbLeftLeg", "sub": "FULL", "idx": 0, "src": "Restore Limb - Left Leg", "dst": "Лікування кінцівки: Ліва нога"}
+{"id": "MGEF:0006F5A6:FULL:0", "rec": "MGEF", "form_id": "0006F5A6", "edid": "RestoreLimbRightArm", "sub": "FULL", "idx": 0, "src": "Restore Limb - Right Arm", "dst": "Лікування кінцівки: Права рука"}
+{"id": "MGEF:0006F5A5:FULL:0", "rec": "MGEF", "form_id": "0006F5A5", "edid": "RestoreLimbLeftArm", "sub": "FULL", "idx": 0, "src": "Restore Limb - Left Arm", "dst": "Лікування кінцівки: Ліва рука"}
+{"id": "MGEF:0006F5A4:FULL:0", "rec": "MGEF", "form_id": "0006F5A4", "edid": "RestoreLimbChest", "sub": "FULL", "idx": 0, "src": "Restore Limb - Chest", "dst": "Лікування кінцівки: Груди"}
+{"id": "MGEF:0006F5A3:FULL:0", "rec": "MGEF", "form_id": "0006F5A3", "edid": "RestoreLimbHead", "sub": "FULL", "idx": 0, "src": "Restore Limb - Head", "dst": "Лікування кінцівки: Голова"}
+{"id": "MGEF:0006E773:FULL:0", "rec": "MGEF", "form_id": "0006E773", "edid": "MS14SuitEffect", "sub": "FULL", "idx": 0, "src": "Power Armor Computer", "dst": "Комп'ютер силової броні"}
+{"id": "MGEF:0006B20C:FULL:0", "rec": "MGEF", "form_id": "0006B20C", "edid": "Paralysis", "sub": "FULL", "idx": 0, "src": "Paralysis", "dst": "Параліч"}
+{"id": "MGEF:0006AA5D:FULL:0", "rec": "MGEF", "form_id": "0006AA5D", "edid": "IncreaseCritChance", "sub": "FULL", "idx": 0, "src": "Increased Critical Chance", "dst": "Підвищений шанс крит. удару"}
+{"id": "MGEF:0006A80A:FULL:0", "rec": "MGEF", "form_id": "0006A80A", "edid": "SolarPoweredRegen", "sub": "FULL", "idx": 0, "src": "Regeneration", "dst": "Регенерація"}
+{"id": "MGEF:0006698A:FULL:0", "rec": "MGEF", "form_id": "0006698A", "edid": "AddictRedAGAlcohol", "sub": "FULL", "idx": 0, "src": "Reduce Agility", "dst": "Зниження спритності"}
+{"id": "MGEF:00066989:FULL:0", "rec": "MGEF", "form_id": "00066989", "edid": "ChemRedINAlcohol", "sub": "FULL", "idx": 0, "src": "Reduce Intelligence - Alcohol", "dst": "Зниження інтелекту — Алкоголь"}
+{"id": "MGEF:00066988:FULL:0", "rec": "MGEF", "form_id": "00066988", "edid": "ChemIncSTAlcohol", "sub": "FULL", "idx": 0, "src": "Increase Strength - Alcohol", "dst": "Підвищення сили — Алкоголь"}
+{"id": "MGEF:00066987:FULL:0", "rec": "MGEF", "form_id": "00066987", "edid": "AddictRedAGMorphine", "sub": "FULL", "idx": 0, "src": "Reduce Agility", "dst": "Зниження спритності"}
+{"id": "MGEF:00066986:FULL:0", "rec": "MGEF", "form_id": "00066986", "edid": "AddictRedINMorphine", "sub": "FULL", "idx": 0, "src": "Reduce Intelligence", "dst": "Зниження інтелекту"}
+{"id": "MGEF:00066985:FULL:0", "rec": "MGEF", "form_id": "00066985", "edid": "ChemIncDmgResistPsycho", "sub": "FULL", "idx": 0, "src": "Increase Damage Resistance - Psycho", "dst": "Підвищ. опору шкоді — Психо"}
+{"id": "MGEF:00066984:FULL:0", "rec": "MGEF", "form_id": "00066984", "edid": "ChemRedINPsycho", "sub": "FULL", "idx": 0, "src": "Reduce Intelligence - Psycho+", "dst": "Зниження інтелекту — Психо+"}
+{"id": "MGEF:00066983:FULL:0", "rec": "MGEF", "form_id": "00066983", "edid": "ChemIncAGPsycho", "sub": "FULL", "idx": 0, "src": "Increase Agility - Psycho", "dst": "Підвищення спритності — Психо"}
+{"id": "MGEF:00066982:FULL:0", "rec": "MGEF", "form_id": "00066982", "edid": "ChemIncCHMentats", "sub": "FULL", "idx": 0, "src": "Increase Charisma - Mentats", "dst": "Підвищення харизми — Ментати"}
+{"id": "MGEF:00066981:FULL:0", "rec": "MGEF", "form_id": "00066981", "edid": "ChemIncPEMentats", "sub": "FULL", "idx": 0, "src": "Increase Perception - Mentats", "dst": "Підвищення сприйняття — Ментати"}
+{"id": "MGEF:00066980:FULL:0", "rec": "MGEF", "form_id": "00066980", "edid": "ChemIncINMentats", "sub": "FULL", "idx": 0, "src": "Increase Intelligence - Mentats", "dst": "Підвищення інтелекту — Ментати"}
+{"id": "MGEF:0006697F:FULL:0", "rec": "MGEF", "form_id": "0006697F", "edid": "ChemIncPEJet", "sub": "FULL", "idx": 0, "src": "Increase Perception - Jet", "dst": "Підвищення сприйняття — Джет"}
+{"id": "MGEF:0006697E:FULL:0", "rec": "MGEF", "form_id": "0006697E", "edid": "ChemIncSTJet", "sub": "FULL", "idx": 0, "src": "Increase Strength - Jet", "dst": "Підвищення сили — Джет"}
+{"id": "MGEF:0006697D:FULL:0", "rec": "MGEF", "form_id": "0006697D", "edid": "ChemIncENBuffout", "sub": "FULL", "idx": 0, "src": "Increase Endurance - Buffout", "dst": "Підвищення витривалості — Бафаут"}
+{"id": "MGEF:0006697C:FULL:0", "rec": "MGEF", "form_id": "0006697C", "edid": "ChemIncSTBuffout", "sub": "FULL", "idx": 0, "src": "Increase Strength - Buffout", "dst": "Підвищення сили — Бафаут"}
+{"id": "MGEF:0006697B:FULL:0", "rec": "MGEF", "form_id": "0006697B", "edid": "ChemIncAGJet", "sub": "FULL", "idx": 0, "src": "Increase Agility - Jet", "dst": "Підвищення спритності — Джет"}
+{"id": "MGEF:00066979:FULL:0", "rec": "MGEF", "form_id": "00066979", "edid": "AddictRedINPsycho", "sub": "FULL", "idx": 0, "src": "Reduce Intelligence", "dst": "Зниження інтелекту"}
+{"id": "MGEF:00066978:FULL:0", "rec": "MGEF", "form_id": "00066978", "edid": "AddictRedAGPsycho", "sub": "FULL", "idx": 0, "src": "Reduce Agility", "dst": "Зниження спритності"}
+{"id": "MGEF:00066977:FULL:0", "rec": "MGEF", "form_id": "00066977", "edid": "AddictRedCHMentats", "sub": "FULL", "idx": 0, "src": "Reduce Charisma", "dst": "Зниження харизми"}
+{"id": "MGEF:00066976:FULL:0", "rec": "MGEF", "form_id": "00066976", "edid": "AddictRedINMentats", "sub": "FULL", "idx": 0, "src": "Reduce Intelligence", "dst": "Зниження інтелекту"}
+{"id": "MGEF:00066975:FULL:0", "rec": "MGEF", "form_id": "00066975", "edid": "AddictRedPEMentats", "sub": "FULL", "idx": 0, "src": "Reduce Perception", "dst": "Зниження сприйняття"}
+{"id": "MGEF:00066974:FULL:0", "rec": "MGEF", "form_id": "00066974", "edid": "AddictRedPEJet", "sub": "FULL", "idx": 0, "src": "Reduce Perception", "dst": "Зниження сприйняття"}
+{"id": "MGEF:00066973:FULL:0", "rec": "MGEF", "form_id": "00066973", "edid": "AddictRedSTJet", "sub": "FULL", "idx": 0, "src": "Reduce Strength", "dst": "Зниження сили"}
+{"id": "MGEF:00066972:FULL:0", "rec": "MGEF", "form_id": "00066972", "edid": "AddictRedENBuffout", "sub": "FULL", "idx": 0, "src": "Reduce Endurance", "dst": "Зниження витривалості"}
+{"id": "MGEF:00066971:FULL:0", "rec": "MGEF", "form_id": "00066971", "edid": "AddictRedSTBuffout", "sub": "FULL", "idx": 0, "src": "Reduce Strength", "dst": "Зниження сили"}
+{"id": "MGEF:00066970:FULL:0", "rec": "MGEF", "form_id": "00066970", "edid": "AddictRedAGJet", "sub": "FULL", "idx": 0, "src": "Reduce Agility", "dst": "Зниження спритності"}
+{"id": "MGEF:00065339:FULL:0", "rec": "MGEF", "form_id": "00065339", "edid": "Concussion", "sub": "FULL", "idx": 0, "src": "Concussion", "dst": "Струс мозку"}
+{"id": "MGEF:00062744:FULL:0", "rec": "MGEF", "form_id": "00062744", "edid": "WellRestedMessageEffect", "sub": "FULL", "idx": 0, "src": "+10% XP", "dst": "+10% до досвіду"}
+{"id": "MGEF:00062693:FULL:0", "rec": "MGEF", "form_id": "00062693", "edid": "GenericDebugEffect", "sub": "FULL", "idx": 0, "src": "Generic Debug Effect", "dst": "Загальний налагодж. ефект"}
+{"id": "MGEF:00062692:FULL:0", "rec": "MGEF", "form_id": "00062692", "edid": "WellRestedAbilityEffect", "sub": "FULL", "idx": 0, "src": "+10% XP", "dst": "+10% до досвіду"}
+{"id": "MGEF:0005876D:FULL:0", "rec": "MGEF", "form_id": "0005876D", "edid": "WaterBreathing", "sub": "FULL", "idx": 0, "src": "Water Breathing", "dst": "Дихання під водою"}
+{"id": "MGEF:0003E618:FULL:0", "rec": "MGEF", "form_id": "0003E618", "edid": "EnclaveBroadcastEffect", "sub": "FULL", "idx": 0, "src": "Enclave Broadcast Effect", "dst": "Ефект трансляції Анклаву"}
+{"id": "MGEF:0002ACE7:FULL:0", "rec": "MGEF", "form_id": "0002ACE7", "edid": "MorphineEffect", "sub": "FULL", "idx": 0, "src": "Med-X Effect", "dst": "Ефект Мед-Іксу"}
+{"id": "MGEF:00052117:FULL:0", "rec": "MGEF", "form_id": "00052117", "edid": "StealthField", "sub": "FULL", "idx": 0, "src": "Stealth Field Stop Combat", "dst": "Поле маскування (зупинка бою)"}
+{"id": "MGEF:0004E6A2:FULL:0", "rec": "MGEF", "form_id": "0004E6A2", "edid": "NukaColaAddCap", "sub": "FULL", "idx": 0, "src": "Nuka-Cola Add Cap Effect", "dst": "Додавання кришки Нюка-Коли"}
+{"id": "MGEF:0004DFDA:FULL:0", "rec": "MGEF", "form_id": "0004DFDA", "edid": "GooificationEffect", "sub": "FULL", "idx": 0, "src": "Gooification", "dst": "Розрідження"}
+{"id": "MGEF:000448DB:FULL:0", "rec": "MGEF", "form_id": "000448DB", "edid": "MS13MesmetronEffect", "sub": "FULL", "idx": 0, "src": "MS13MesmetronEffect", "dst": "Ефект месметрона (MS13)"}
+{"id": "MGEF:00043E95:FULL:0", "rec": "MGEF", "form_id": "00043E95", "edid": "StealthBoyInvis", "sub": "FULL", "idx": 0, "src": "Stealth Field", "dst": "Поле маскування"}
+{"id": "MGEF:000262C0:FULL:0", "rec": "MGEF", "form_id": "000262C0", "edid": "IncreaseMeleeDamage", "sub": "FULL", "idx": 0, "src": "Increased Melee Damage", "dst": "Підвищена шкода в ближн. бою"}
+{"id": "MGEF:0001DC43:FULL:0", "rec": "MGEF", "form_id": "0001DC43", "edid": "MS13CollarEffect", "sub": "FULL", "idx": 0, "src": "MS13CollarEffect", "dst": "Ефект нашийника (MS13)"}
+{"id": "MGEF:0003D335:FULL:0", "rec": "MGEF", "form_id": "0003D335", "edid": "IncreaseFireResistance", "sub": "FULL", "idx": 0, "src": "Increased Fire Resistance", "dst": "Підвищений опір вогню"}
+{"id": "MGEF:0003D1FA:FULL:0", "rec": "MGEF", "form_id": "0003D1FA", "edid": "MS13HeadExplode", "sub": "FULL", "idx": 0, "src": "MS13HeadExplode *", "dst": "Вибух голови (MS13) *"}
+{"id": "MGEF:0003D1F9:FULL:0", "rec": "MGEF", "form_id": "0003D1F9", "edid": "MS13Mezzed", "sub": "FULL", "idx": 0, "src": "MS13Mezzed *", "dst": "Під месметроном (MS13) *"}
+{"id": "MGEF:00037137:FULL:0", "rec": "MGEF", "form_id": "00037137", "edid": "FollowersCharonShotgunEFFECT", "sub": "FULL", "idx": 0, "src": "Charon's Shotgun Effect", "dst": "Ефект дробовика Харона"}
+{"id": "MGEF:00035F08:FULL:0", "rec": "MGEF", "form_id": "00035F08", "edid": "ReduceActionPoints", "sub": "FULL", "idx": 0, "src": "Reduced Action Points", "dst": "Знижені ОД"}
+{"id": "MGEF:00035F07:FULL:0", "rec": "MGEF", "form_id": "00035F07", "edid": "ReduceCarryWeight", "sub": "FULL", "idx": 0, "src": "Reduced Carry Weight", "dst": "Знижена вантажність"}
+{"id": "MGEF:0000014D:FULL:0", "rec": "MGEF", "form_id": "0000014D", "edid": "ShockDamage", "sub": "FULL", "idx": 0, "src": "Shock Damage", "dst": "Шкода струмом"}
+{"id": "MGEF:00034AA1:FULL:0", "rec": "MGEF", "form_id": "00034AA1", "edid": "ReduceRadiationResistance", "sub": "FULL", "idx": 0, "src": "Reduced Radiation Resistance", "dst": "Знижений опір радіації"}
+{"id": "MGEF:00033595:FULL:0", "rec": "MGEF", "form_id": "00033595", "edid": "DamageHealth", "sub": "FULL", "idx": 0, "src": "Damage Health", "dst": "Шкода здоров'ю"}
+{"id": "MGEF:00032DE7:FULL:0", "rec": "MGEF", "form_id": "00032DE7", "edid": "ReduceLuck", "sub": "FULL", "idx": 0, "src": "Reduced Luck", "dst": "Знижена удача"}
+{"id": "MGEF:00032DE6:FULL:0", "rec": "MGEF", "form_id": "00032DE6", "edid": "ReduceEndurance", "sub": "FULL", "idx": 0, "src": "Reduced Endurance", "dst": "Знижена витривалість"}
+{"id": "MGEF:00032DE5:FULL:0", "rec": "MGEF", "form_id": "00032DE5", "edid": "ReduceStrength", "sub": "FULL", "idx": 0, "src": "Reduced Strength", "dst": "Знижена сила"}
+{"id": "MGEF:00032DE4:FULL:0", "rec": "MGEF", "form_id": "00032DE4", "edid": "ReduceAgility", "sub": "FULL", "idx": 0, "src": "Reduced Agility", "dst": "Знижена спритність"}
+{"id": "MGEF:00032DE3:FULL:0", "rec": "MGEF", "form_id": "00032DE3", "edid": "ReducePerception", "sub": "FULL", "idx": 0, "src": "Reduced Perception", "dst": "Знижене сприйняття"}
+{"id": "MGEF:00032DE1:FULL:0", "rec": "MGEF", "form_id": "00032DE1", "edid": "ReduceIntelligence", "sub": "FULL", "idx": 0, "src": "Reduced Intelligence", "dst": "Знижений інтелект"}
+{"id": "MGEF:00032DE0:FULL:0", "rec": "MGEF", "form_id": "00032DE0", "edid": "ReduceSkillUnarmed", "sub": "FULL", "idx": 0, "src": "Reduced Unarmed", "dst": "Зниження: Без зброї"}
+{"id": "MGEF:00032DDF:FULL:0", "rec": "MGEF", "form_id": "00032DDF", "edid": "ReduceSkillMeleeWeapons", "sub": "FULL", "idx": 0, "src": "Reduced Melee Weapons", "dst": "Зниження: Холодна зброя"}
+{"id": "MGEF:00032DDD:FULL:0", "rec": "MGEF", "form_id": "00032DDD", "edid": "ReduceSkillEnergyWeapons", "sub": "FULL", "idx": 0, "src": "Reduced Energy Weapons", "dst": "Зниження: Енергозброя"}
+{"id": "MGEF:00032DDC:FULL:0", "rec": "MGEF", "form_id": "00032DDC", "edid": "ReduceCharisma", "sub": "FULL", "idx": 0, "src": "Reduced Charisma", "dst": "Знижена харизма"}
+{"id": "MGEF:00032DDB:FULL:0", "rec": "MGEF", "form_id": "00032DDB", "edid": "ReduceSkillSmallGuns", "sub": "FULL", "idx": 0, "src": "Reduced Small Guns", "dst": "Зниження: Легка зброя"}
+{"id": "MGEF:00032DDA:FULL:0", "rec": "MGEF", "form_id": "00032DDA", "edid": "ReduceSkillBigGuns", "sub": "FULL", "idx": 0, "src": "Reduced Big Guns", "dst": "Зниження: Важка зброя"}
+{"id": "MGEF:00031D7C:FULL:0", "rec": "MGEF", "form_id": "00031D7C", "edid": "IncreaseUnarmedDamage", "sub": "FULL", "idx": 0, "src": "Increased Unarmed Damage", "dst": "Підвищена шкода без зброї"}
+{"id": "MGEF:00031D7A:FULL:0", "rec": "MGEF", "form_id": "00031D7A", "edid": "IncreaseSpeedMult", "sub": "FULL", "idx": 0, "src": "Increased Speed Multiplier", "dst": "Підвищ. множник швидкості"}
+{"id": "MGEF:00031D79:FULL:0", "rec": "MGEF", "form_id": "00031D79", "edid": "IncreasePoisonResistance", "sub": "FULL", "idx": 0, "src": "Increased Poison Resistance", "dst": "Підвищений опір отруті"}
+{"id": "MGEF:00031D78:FULL:0", "rec": "MGEF", "form_id": "00031D78", "edid": "IncreaseHealth", "sub": "FULL", "idx": 0, "src": "Increased Health", "dst": "Підвищене здоров'я"}
+{"id": "MGEF:00031D77:FULL:0", "rec": "MGEF", "form_id": "00031D77", "edid": "IncreaseActionPoints", "sub": "FULL", "idx": 0, "src": "Increased Action Points", "dst": "Підвищені ОД"}
+{"id": "MGEF:00031D76:FULL:0", "rec": "MGEF", "form_id": "00031D76", "edid": "IncreaseSkillUnarmed", "sub": "FULL", "idx": 0, "src": "Increased Unarmed", "dst": "Підвищення: Без зброї"}
+{"id": "MGEF:00031D74:FULL:0", "rec": "MGEF", "form_id": "00031D74", "edid": "IncreaseSkillSpeech", "sub": "FULL", "idx": 0, "src": "Increased Speech", "dst": "Підвищення: Красномовство"}
+{"id": "MGEF:00031D73:FULL:0", "rec": "MGEF", "form_id": "00031D73", "edid": "IncreaseSkillSneak", "sub": "FULL", "idx": 0, "src": "Increased Sneak", "dst": "Підвищення: Непомітність"}
+{"id": "MGEF:00031D72:FULL:0", "rec": "MGEF", "form_id": "00031D72", "edid": "IncreaseSkillSmallGuns", "sub": "FULL", "idx": 0, "src": "Increased Small Guns", "dst": "Підвищення: Легка зброя"}
+{"id": "MGEF:00031D71:FULL:0", "rec": "MGEF", "form_id": "00031D71", "edid": "IncreaseSkillScience", "sub": "FULL", "idx": 0, "src": "Increased Science", "dst": "Підвищення: Наука"}
+{"id": "MGEF:00031D70:FULL:0", "rec": "MGEF", "form_id": "00031D70", "edid": "IncreaseSkillMeleeWeapons", "sub": "FULL", "idx": 0, "src": "Increased Melee Weapons", "dst": "Підвищення: Холодна зброя"}
+{"id": "MGEF:00031D6F:FULL:0", "rec": "MGEF", "form_id": "00031D6F", "edid": "IncreaseSkillMedicine", "sub": "FULL", "idx": 0, "src": "Increased Medicine", "dst": "Підвищення: Медицина"}
+{"id": "MGEF:00031D6E:FULL:0", "rec": "MGEF", "form_id": "00031D6E", "edid": "IncreaseSkillLockpick", "sub": "FULL", "idx": 0, "src": "Increased Lockpick", "dst": "Підвищення: Злом"}
+{"id": "MGEF:00031D6D:FULL:0", "rec": "MGEF", "form_id": "00031D6D", "edid": "IncreaseSkillExplosives", "sub": "FULL", "idx": 0, "src": "Increased Explosives", "dst": "Підвищення: Вибухівка"}
+{"id": "MGEF:00031D6C:FULL:0", "rec": "MGEF", "form_id": "00031D6C", "edid": "IncreaseSkillEnergyWeapons", "sub": "FULL", "idx": 0, "src": "Increased Energy Weapons", "dst": "Підвищення: Енергозброя"}
+{"id": "MGEF:00031D6B:FULL:0", "rec": "MGEF", "form_id": "00031D6B", "edid": "IncreaseSkillBigGuns", "sub": "FULL", "idx": 0, "src": "Increased Big Guns", "dst": "Підвищення: Важка зброя"}
+{"id": "MGEF:00031D6A:FULL:0", "rec": "MGEF", "form_id": "00031D6A", "edid": "IncreaseSkillBarter", "sub": "FULL", "idx": 0, "src": "Increased Barter", "dst": "Підвищення: Бартер"}
+{"id": "MGEF:00031D69:FULL:0", "rec": "MGEF", "form_id": "00031D69", "edid": "IncreaseSkillRepair", "sub": "FULL", "idx": 0, "src": "Increased Repair", "dst": "Підвищення: Ремонт"}
+{"id": "MGEF:00031851:FULL:0", "rec": "MGEF", "form_id": "00031851", "edid": "Poison", "sub": "FULL", "idx": 0, "src": "Poison", "dst": "Отрута"}
+{"id": "MGEF:00031034:FULL:0", "rec": "MGEF", "form_id": "00031034", "edid": "AntNectarEFFECT", "sub": "FULL", "idx": 0, "src": "Ant Vision", "dst": "Зір мурахи"}
+{"id": "MGEF:00031023:FULL:0", "rec": "MGEF", "form_id": "00031023", "edid": "IncreaseCarryWeight", "sub": "FULL", "idx": 0, "src": "Increased Carry Weight", "dst": "Підвищена вантажність"}
+{"id": "MGEF:0002EF51:FULL:0", "rec": "MGEF", "form_id": "0002EF51", "edid": "MS03MoleRatRepellantEnch", "sub": "FULL", "idx": 0, "src": "MS03MoleRatRepellant", "dst": "Відлякувач кротощурів (MS03)"}
+{"id": "MGEF:0002BFDD:FULL:0", "rec": "MGEF", "form_id": "0002BFDD", "edid": "DEMOCrippleBeGoneEffect", "sub": "FULL", "idx": 0, "src": "Cripple Be Gone Effect", "dst": "Ефект зцілення каліцтв"}
+{"id": "MGEF:00027059:FULL:0", "rec": "MGEF", "form_id": "00027059", "edid": "MQ01BehemothWeaponEffect", "sub": "FULL", "idx": 0, "src": "Behemoth weapon effect", "dst": "Ефект зброї бегемота"}
+{"id": "MGEF:00021EC4:FULL:0", "rec": "MGEF", "form_id": "00021EC4", "edid": "PipLight", "sub": "FULL", "idx": 0, "src": "Pipboy Light", "dst": "Ліхтарик Піп-Боя"}
+{"id": "MGEF:00020516:FULL:0", "rec": "MGEF", "form_id": "00020516", "edid": "DamageRadiationLevel", "sub": "FULL", "idx": 0, "src": "Damage Rads", "dst": "Опромінення"}
+{"id": "MGEF:0000014E:FULL:0", "rec": "MGEF", "form_id": "0000014E", "edid": "RestoreHealth", "sub": "FULL", "idx": 0, "src": "Restore Health", "dst": "Відновлення здоров'я"}
+{"id": "MGEF:0001517A:FULL:0", "rec": "MGEF", "form_id": "0001517A", "edid": "RestoreRadiationLevel", "sub": "FULL", "idx": 0, "src": "Restore Rads", "dst": "Виведення радіації"}
+{"id": "MGEF:00015179:FULL:0", "rec": "MGEF", "form_id": "00015179", "edid": "IncreaseRadiationResistance", "sub": "FULL", "idx": 0, "src": "Increased Radiation Resistance", "dst": "Підвищений опір радіації"}
+{"id": "MGEF:00015178:FULL:0", "rec": "MGEF", "form_id": "00015178", "edid": "DamageRadiationResistance", "sub": "FULL", "idx": 0, "src": "Damage Radiation Resistance", "dst": "Зниження опору радіації"}
+{"id": "MGEF:00015177:FULL:0", "rec": "MGEF", "form_id": "00015177", "edid": "DamageLeftLeg", "sub": "FULL", "idx": 0, "src": "Damage Left Leg", "dst": "Пошкодження лівої ноги"}
+{"id": "MGEF:00015176:FULL:0", "rec": "MGEF", "form_id": "00015176", "edid": "DamageChest", "sub": "FULL", "idx": 0, "src": "Damage Chest", "dst": "Пошкодження грудей"}
+{"id": "MGEF:00015175:FULL:0", "rec": "MGEF", "form_id": "00015175", "edid": "DamageRightLeg", "sub": "FULL", "idx": 0, "src": "Damage RightLeg", "dst": "Пошкодження правої ноги"}
+{"id": "MGEF:00015174:FULL:0", "rec": "MGEF", "form_id": "00015174", "edid": "DamageLeftArm", "sub": "FULL", "idx": 0, "src": "Damage Left Arm", "dst": "Пошкодження лівої руки"}
+{"id": "MGEF:00015173:FULL:0", "rec": "MGEF", "form_id": "00015173", "edid": "DamageHead", "sub": "FULL", "idx": 0, "src": "Damage Head", "dst": "Пошкодження голови"}
+{"id": "MGEF:00015171:FULL:0", "rec": "MGEF", "form_id": "00015171", "edid": "DamageRightArm", "sub": "FULL", "idx": 0, "src": "Damage Right Arm", "dst": "Пошкодження правої руки"}
+{"id": "MGEF:00015170:FULL:0", "rec": "MGEF", "form_id": "00015170", "edid": "IncreaseDamageResistance", "sub": "FULL", "idx": 0, "src": "Increased Damage Resistance", "dst": "Підвищений опір шкоді"}
+{"id": "MGEF:00015162:FULL:0", "rec": "MGEF", "form_id": "00015162", "edid": "IncreaseLuck", "sub": "FULL", "idx": 0, "src": "Increased Luck", "dst": "Підвищена удача"}
+{"id": "MGEF:00015161:FULL:0", "rec": "MGEF", "form_id": "00015161", "edid": "IncreaseAgility", "sub": "FULL", "idx": 0, "src": "Increased Agility", "dst": "Підвищена спритність"}
+{"id": "MGEF:00015160:FULL:0", "rec": "MGEF", "form_id": "00015160", "edid": "IncreaseIntelligence", "sub": "FULL", "idx": 0, "src": "Increased Intelligence", "dst": "Підвищений інтелект"}
+{"id": "MGEF:0001515F:FULL:0", "rec": "MGEF", "form_id": "0001515F", "edid": "IncreaseCharisma", "sub": "FULL", "idx": 0, "src": "Increased Charisma", "dst": "Підвищена харизма"}
+{"id": "MGEF:0001515E:FULL:0", "rec": "MGEF", "form_id": "0001515E", "edid": "IncreaseEndurance", "sub": "FULL", "idx": 0, "src": "Increased Endurance", "dst": "Підвищена витривалість"}
+{"id": "MGEF:0001515D:FULL:0", "rec": "MGEF", "form_id": "0001515D", "edid": "IncreasePerception", "sub": "FULL", "idx": 0, "src": "Increased Perception", "dst": "Підвищене сприйняття"}
+{"id": "MGEF:0001515C:FULL:0", "rec": "MGEF", "form_id": "0001515C", "edid": "IncreaseStrength", "sub": "FULL", "idx": 0, "src": "Increased Strength", "dst": "Підвищена сила"}
+{"id": "ENCH:0007E6D8:FULL:0", "rec": "ENCH", "form_id": "0007E6D8", "edid": "EnchTenpennySuit", "sub": "FULL", "idx": 0, "src": "Tenpenny's Suit", "dst": "Костюм Тенпенні"}
+{"id": "ENCH:0005AF90:FULL:0", "rec": "ENCH", "form_id": "0005AF90", "edid": "EnchEnvironmentSuit", "sub": "FULL", "idx": 0, "src": "Environment Suit", "dst": "Захисний костюм"}
+{"id": "ENCH:00079068:FULL:0", "rec": "ENCH", "form_id": "00079068", "edid": "EnchClothingLuckyShades", "sub": "FULL", "idx": 0, "src": "Lucky Shades", "dst": "Щасливі окуляри"}
+{"id": "ENCH:0007401E:FULL:0", "rec": "ENCH", "form_id": "0007401E", "edid": "MSMiniEnchLedouxHockeyMask", "sub": "FULL", "idx": 0, "src": "Ledoux's Hockey Mask", "dst": "Хокейна маска Леду"}
+{"id": "ENCH:00073FEE:FULL:0", "rec": "ENCH", "form_id": "00073FEE", "edid": "MQ02ThreeDogHeadWrapEnch", "sub": "FULL", "idx": 0, "src": "Three Dog's Head Wrap", "dst": "Пов'язка Тридоґа"}
+{"id": "ENCH:00070878:FULL:0", "rec": "ENCH", "form_id": "00070878", "edid": "MS10EnchLindenPowerArmor", "sub": "FULL", "idx": 0, "src": "Linden's Power Armor", "dst": "Силова броня Ліндена"}
+{"id": "ENCH:00052393:FULL:0", "rec": "ENCH", "form_id": "00052393", "edid": "EnchClothingVaultSuit77", "sub": "FULL", "idx": 0, "src": "Vault Jumpsuit", "dst": "Комбінезон Сховища"}
+{"id": "ENCH:000CC83D:FULL:0", "rec": "ENCH", "form_id": "000CC83D", "edid": "EnchAntSting", "sub": "FULL", "idx": 0, "src": "Poison Dart", "dst": "Отруйний дротик"}
+{"id": "ENCH:000C8E0A:FULL:0", "rec": "ENCH", "form_id": "000C8E0A", "edid": "MS15EnchClothingButtonsWig", "sub": "FULL", "idx": 0, "src": "Gentleman's Demeanor", "dst": "Манери джентльмена"}
+{"id": "ENCH:000C8E09:FULL:0", "rec": "ENCH", "form_id": "000C8E09", "edid": "MS04EnchClothingAAttire", "sub": "FULL", "idx": 0, "src": "Naughty Nightspeech", "dst": "Грайливе красномовство"}
+{"id": "ENCH:000C7C55:FULL:0", "rec": "ENCH", "form_id": "000C7C55", "edid": "EnchWanderersArmor", "sub": "FULL", "idx": 0, "src": "Wand. Leather Arm.", "dst": "Шкір. броня мандр."}
+{"id": "ENCH:000C7C4F:FULL:0", "rec": "ENCH", "form_id": "000C7C4F", "edid": "EnchTorchersMask", "sub": "FULL", "idx": 0, "src": "Blast-Proof Headgear", "dst": "Вибухостійкий шолом"}
+{"id": "ENCH:000C7C4C:FULL:0", "rec": "ENCH", "form_id": "000C7C4C", "edid": "EnchSilencedMetalArmor", "sub": "FULL", "idx": 0, "src": "Metal Armor", "dst": "Металева броня"}
+{"id": "ENCH:000C71E0:FULL:0", "rec": "ENCH", "form_id": "000C71E0", "edid": "EnchRedRacerLabCoat", "sub": "FULL", "idx": 0, "src": "Lab Coat", "dst": "Лабораторний халат"}
+{"id": "ENCH:000C2522:FULL:0", "rec": "ENCH", "form_id": "000C2522", "edid": "EnchClothingVault106GasMask", "sub": "FULL", "idx": 0, "src": "Jumpsuit", "dst": "Комбінезон"}
+{"id": "ENCH:000C24FA:FULL:0", "rec": "ENCH", "form_id": "000C24FA", "edid": "MS04EnchClothingLeskosLabCoat", "sub": "FULL", "idx": 0, "src": "Lab Coat", "dst": "Лабораторний халат"}
+{"id": "ENCH:000C1938:FULL:0", "rec": "ENCH", "form_id": "000C1938", "edid": "EnchGlowingOneAttack", "sub": "FULL", "idx": 0, "src": "Radiation Burst", "dst": "Викид радіації"}
+{"id": "ENCH:000C051B:FULL:0", "rec": "ENCH", "form_id": "000C051B", "edid": "EnchRobobrainAttack", "sub": "FULL", "idx": 0, "src": "Mental Attack", "dst": "Ментальна атака"}
+{"id": "ENCH:000BFF63:FULL:0", "rec": "ENCH", "form_id": "000BFF63", "edid": "EnchShocker", "sub": "FULL", "idx": 0, "src": "Shocked", "dst": "Ураження струмом"}
+{"id": "ENCH:000BE4F3:FULL:0", "rec": "ENCH", "form_id": "000BE4F3", "edid": "MS09EnchClothingVancesCoat", "sub": "FULL", "idx": 0, "src": "Covenleader's Aid", "dst": "Допомога ватажка ковену"}
+{"id": "ENCH:000B179F:FULL:0", "rec": "ENCH", "form_id": "000B179F", "edid": "EnchCaravanEyebotHelmet", "sub": "FULL", "idx": 0, "src": "Crow's Eyebot Helmet", "dst": "Шолом окобота Ворона"}
+{"id": "ENCH:00061544:FULL:0", "rec": "ENCH", "form_id": "00061544", "edid": "EnchT51bArmor", "sub": "FULL", "idx": 0, "src": "T-51b Armor", "dst": "Броня T-51b"}
+{"id": "ENCH:00061542:FULL:0", "rec": "ENCH", "form_id": "00061542", "edid": "EnchT51bArmorHelmet", "sub": "FULL", "idx": 0, "src": "T-51b Armor Helmet", "dst": "Шолом броні T-51b"}
+{"id": "ENCH:000603A5:FULL:0", "rec": "ENCH", "form_id": "000603A5", "edid": "MS10EnchClothingOasisHood", "sub": "FULL", "idx": 0, "src": "Minderlithe", "dst": "Чуттєвість хранителя"}
+{"id": "ENCH:0003E58D:FULL:0", "rec": "ENCH", "form_id": "0003E58D", "edid": "MS03ClothingSurgicalMask", "sub": "FULL", "idx": 0, "src": "Surgical Mask", "dst": "Хірургічна маска"}
+{"id": "ENCH:00018E57:FULL:0", "rec": "ENCH", "form_id": "00018E57", "edid": "MS18EnchRangerArmor", "sub": "FULL", "idx": 0, "src": "Ranger Battlearmor", "dst": "Бойова броня рейнджерів"}
+{"id": "ENCH:00000A7B:FULL:0", "rec": "ENCH", "form_id": "00000A7B", "edid": "EnchDartGun", "sub": "FULL", "idx": 0, "src": "Poison Dart", "dst": "Отруйний дротик"}
+{"id": "ENCH:000A874C:FULL:0", "rec": "ENCH", "form_id": "000A874C", "edid": "EnchWeapUniqueTenderizer", "sub": "FULL", "idx": 0, "src": "Armor Damage", "dst": "Шкода броні"}
+{"id": "ENCH:000A67A7:FULL:0", "rec": "ENCH", "form_id": "000A67A7", "edid": "ForgeEMP", "sub": "FULL", "idx": 0, "src": "Electromagnetic Pulse", "dst": "Електромагнітний імпульс"}
+{"id": "ENCH:0006217A:FULL:0", "rec": "ENCH", "form_id": "0006217A", "edid": "EnchSuitMechanist", "sub": "FULL", "idx": 0, "src": "Mechanist Costume", "dst": "Костюм Механіста"}
+{"id": "ENCH:00062179:FULL:0", "rec": "ENCH", "form_id": "00062179", "edid": "EnchSuitAntAgonizer", "sub": "FULL", "idx": 0, "src": "AntAgonizer Costume", "dst": "Костюм Антагоністки"}
+{"id": "ENCH:00044B30:FULL:0", "rec": "ENCH", "form_id": "00044B30", "edid": "EnchFlamerEffect", "sub": "FULL", "idx": 0, "src": "Burning", "dst": "Горіння"}
+{"id": "ENCH:0002FDBF:FULL:0", "rec": "ENCH", "form_id": "0002FDBF", "edid": "LiberyPrimeMess", "sub": "FULL", "idx": 0, "src": "Liberty Prime mess", "dst": "Кривава баня Ліберті Прайма"}
+{"id": "ENCH:0008B608:FULL:0", "rec": "ENCH", "form_id": "0008B608", "edid": "EnchClothingDuster", "sub": "FULL", "idx": 0, "src": "Duster", "dst": "Плащ"}
+{"id": "ENCH:0007F599:FULL:0", "rec": "ENCH", "form_id": "0007F599", "edid": "MirelurkShriek", "sub": "FULL", "idx": 0, "src": "Mirelurk Shriek", "dst": "Вереск болотника"}
+{"id": "ENCH:0007C17B:FULL:0", "rec": "ENCH", "form_id": "0007C17B", "edid": "MS16EnchVaultSuitUtility", "sub": "FULL", "idx": 0, "src": "Vault Utility Suit", "dst": "Робочий комбінезон Сховища"}
+{"id": "ENCH:0007C17A:FULL:0", "rec": "ENCH", "form_id": "0007C17A", "edid": "EnchClothingShadySunGuard", "sub": "FULL", "idx": 0, "src": "Head gear", "dst": "Головний убір"}
+{"id": "ENCH:00072E32:FULL:0", "rec": "ENCH", "form_id": "00072E32", "edid": "EnchReconArmor", "sub": "FULL", "idx": 0, "src": "Initiate Armor", "dst": "Броня послушника"}
+{"id": "ENCH:00072E30:FULL:0", "rec": "ENCH", "form_id": "00072E30", "edid": "EnchClothingVaultSuitNormal", "sub": "FULL", "idx": 0, "src": "Vault Jumpsuit", "dst": "Комбінезон Сховища"}
+{"id": "ENCH:00072E2F:FULL:0", "rec": "ENCH", "form_id": "00072E2F", "edid": "EnchClothingAdventurerWear", "sub": "FULL", "idx": 0, "src": "Merc Outfit", "dst": "Спорядження найманця"}
+{"id": "ENCH:00072E2E:FULL:0", "rec": "ENCH", "form_id": "00072E2E", "edid": "EnchClothingRaider", "sub": "FULL", "idx": 0, "src": "Tunnel Snake Jacket", "dst": "Куртка Тунельних Змій"}
+{"id": "ENCH:00072E2D:FULL:0", "rec": "ENCH", "form_id": "00072E2D", "edid": "EnchClothingWastelandWear", "sub": "FULL", "idx": 0, "src": "Wasteland Outfit", "dst": "Одяг мешканця Пустки"}
+{"id": "ENCH:00072E2C:FULL:0", "rec": "ENCH", "form_id": "00072E2C", "edid": "EnchClothingSimmsOutfit", "sub": "FULL", "idx": 0, "src": "Duster", "dst": "Плащ"}
+{"id": "ENCH:00072E2B:FULL:0", "rec": "ENCH", "form_id": "00072E2B", "edid": "EnchClothingLincolnsHat", "sub": "FULL", "idx": 0, "src": "Lincoln's Hat", "dst": "Капелюх Лінкольна"}
+{"id": "ENCH:00072C26:FULL:0", "rec": "ENCH", "form_id": "00072C26", "edid": "EnchClothingRepair", "sub": "FULL", "idx": 0, "src": "Jumpsuit", "dst": "Комбінезон"}
+{"id": "ENCH:00071B90:FULL:0", "rec": "ENCH", "form_id": "00071B90", "edid": "EnchClothingEulogySuit", "sub": "FULL", "idx": 0, "src": "Eulogy's Suit", "dst": "Костюм Еулоджі"}
+{"id": "ENCH:00071B8F:FULL:0", "rec": "ENCH", "form_id": "00071B8F", "edid": "EnchClothingEulogyHat", "sub": "FULL", "idx": 0, "src": "Eulogy's Hat", "dst": "Капелюх Еулоджі"}
+{"id": "ENCH:00071B8E:FULL:0", "rec": "ENCH", "form_id": "00071B8E", "edid": "EnchClothingAutumnOutfit", "sub": "FULL", "idx": 0, "src": "Col. Autumn's Uniform", "dst": "Форма полк. Отема"}
+{"id": "ENCH:00071B8D:FULL:0", "rec": "ENCH", "form_id": "00071B8D", "edid": "EnchClothingClownMask", "sub": "FULL", "idx": 0, "src": "Slasher Mask", "dst": "Маска різника"}
+{"id": "ENCH:00071B8C:FULL:0", "rec": "ENCH", "form_id": "00071B8C", "edid": "EnchClothingChinOffUniform", "sub": "FULL", "idx": 0, "src": "Officer's Uniform", "dst": "Офіцерська форма"}
+{"id": "ENCH:00071B8B:FULL:0", "rec": "ENCH", "form_id": "00071B8B", "edid": "EnchClothingChinComSuit", "sub": "FULL", "idx": 0, "src": "Combat Jumpsuit", "dst": "Бойовий комбінезон"}
+{"id": "ENCH:00071B8A:FULL:0", "rec": "ENCH", "form_id": "00071B8A", "edid": "EnchClothingBarter", "sub": "FULL", "idx": 0, "src": "Barter Outfit", "dst": "Одяг для торгівлі"}
+{"id": "ENCH:00071B89:FULL:0", "rec": "ENCH", "form_id": "00071B89", "edid": "EnchClothingSpeech", "sub": "FULL", "idx": 0, "src": "Merchant Clothing", "dst": "Одяг торговця"}
+{"id": "ENCH:00071B88:FULL:0", "rec": "ENCH", "form_id": "00071B88", "edid": "EnchClothingHeadSunGuard", "sub": "FULL", "idx": 0, "src": "Head Gear", "dst": "Головний убір"}
+{"id": "ENCH:00071B87:FULL:0", "rec": "ENCH", "form_id": "00071B87", "edid": "EnchClothingComfortable", "sub": "FULL", "idx": 0, "src": "Casual Clothing", "dst": "Повсякденний одяг"}
+{"id": "ENCH:0006E772:FULL:0", "rec": "ENCH", "form_id": "0006E772", "edid": "MS14EnchPowerArmor", "sub": "FULL", "idx": 0, "src": "Power Armor", "dst": "Силова броня"}
+{"id": "ENCH:0005F707:FULL:0", "rec": "ENCH", "form_id": "0005F707", "edid": "CentaurRadiationPoison", "sub": "FULL", "idx": 0, "src": "Centaur Spit", "dst": "Плювок кентавра"}
+{"id": "ENCH:000448DF:FULL:0", "rec": "ENCH", "form_id": "000448DF", "edid": "MS13MesmetronEnch", "sub": "FULL", "idx": 0, "src": "Mesmetron", "dst": "Месметрон"}
+{"id": "ENCH:0004443D:FULL:0", "rec": "ENCH", "form_id": "0004443D", "edid": "EnchEnclaveArmorHelmet", "sub": "FULL", "idx": 0, "src": "Enclave Helm", "dst": "Шолом Анклаву"}
+{"id": "ENCH:0004443C:FULL:0", "rec": "ENCH", "form_id": "0004443C", "edid": "EnchEnclaveArmor", "sub": "FULL", "idx": 0, "src": "Enclave Armor", "dst": "Броня Анклаву"}
+{"id": "ENCH:0001DCB2:FULL:0", "rec": "ENCH", "form_id": "0001DCB2", "edid": "MS13CollarEnchantment", "sub": "FULL", "idx": 0, "src": "Slave Collar", "dst": "Нашийник раба"}
+{"id": "ENCH:0003D33A:FULL:0", "rec": "ENCH", "form_id": "0003D33A", "edid": "EnchClothingLingerie", "sub": "FULL", "idx": 0, "src": "Nightwear", "dst": "Нічна сорочка"}
+{"id": "ENCH:0003D339:FULL:0", "rec": "ENCH", "form_id": "0003D339", "edid": "EnchClothingDunceCap", "sub": "FULL", "idx": 0, "src": "Dunce Cap", "dst": "Ковпак дурня"}
+{"id": "ENCH:0003D338:FULL:0", "rec": "ENCH", "form_id": "0003D338", "edid": "EnchHockeyMask", "sub": "FULL", "idx": 0, "src": "Hockey Mask", "dst": "Хокейна маска"}
+{"id": "ENCH:0003D337:FULL:0", "rec": "ENCH", "form_id": "0003D337", "edid": "EnchFootballHelmet", "sub": "FULL", "idx": 0, "src": "Football Helmet", "dst": "Футбольний шолом"}
+{"id": "ENCH:0003D334:FULL:0", "rec": "ENCH", "form_id": "0003D334", "edid": "EnchClothingBaseballCap", "sub": "FULL", "idx": 0, "src": "Baseball Cap", "dst": "Бейсболка"}
+{"id": "ENCH:0003D333:FULL:0", "rec": "ENCH", "form_id": "0003D333", "edid": "EnchTeslaArmorHelmet", "sub": "FULL", "idx": 0, "src": "Tesla Armor Helmet", "dst": "Шолом броні Тесла"}
+{"id": "ENCH:0003D332:FULL:0", "rec": "ENCH", "form_id": "0003D332", "edid": "EnchTeslaArmor", "sub": "FULL", "idx": 0, "src": "Tesla Armor", "dst": "Броня Тесла"}
+{"id": "ENCH:0003D331:FULL:0", "rec": "ENCH", "form_id": "0003D331", "edid": "EnchPowerArmorHelmet", "sub": "FULL", "idx": 0, "src": "Power Armor Helmet", "dst": "Шолом силової броні"}
+{"id": "ENCH:0003D330:FULL:0", "rec": "ENCH", "form_id": "0003D330", "edid": "EnchPowerArmor", "sub": "FULL", "idx": 0, "src": "Power Armor", "dst": "Силова броня"}
+{"id": "ENCH:0003D32E:FULL:0", "rec": "ENCH", "form_id": "0003D32E", "edid": "EnchMetalArmor", "sub": "FULL", "idx": 0, "src": "Metal Armor", "dst": "Металева броня"}
+{"id": "ENCH:0003D32C:FULL:0", "rec": "ENCH", "form_id": "0003D32C", "edid": "EnchRadiationAdvSuit", "sub": "FULL", "idx": 0, "src": "Adv. Rad Suit", "dst": "Покращ. рад-костюм"}
+{"id": "ENCH:0003D32A:FULL:0", "rec": "ENCH", "form_id": "0003D32A", "edid": "EnchRadiationSuit", "sub": "FULL", "idx": 0, "src": "Radiation Suit", "dst": "Протирадіаційний костюм"}
+{"id": "ENCH:0003D329:FULL:0", "rec": "ENCH", "form_id": "0003D329", "edid": "EnchClothingWastelandMerchant", "sub": "FULL", "idx": 0, "src": "Merchant Outfit", "dst": "Спорядження торговця"}
+{"id": "ENCH:0003D328:FULL:0", "rec": "ENCH", "form_id": "0003D328", "edid": "EnchClothingDoctorsLabCoat", "sub": "FULL", "idx": 0, "src": "Dr. Barrow's Lab Coat", "dst": "Халат д-ра Берроуза"}
+{"id": "ENCH:0003D327:FULL:0", "rec": "ENCH", "form_id": "0003D327", "edid": "EnchClothingVaultSuitUtility", "sub": "FULL", "idx": 0, "src": "Vault Utility Suit", "dst": "Робочий комбінезон Сховища"}
+{"id": "ENCH:0003D326:FULL:0", "rec": "ENCH", "form_id": "0003D326", "edid": "EnchClothingVaultSuitSecurity", "sub": "FULL", "idx": 0, "src": "Security Suit", "dst": "Форма охорони"}
+{"id": "ENCH:0003D325:FULL:0", "rec": "ENCH", "form_id": "0003D325", "edid": "MS03ClothingVaultSuitCombat", "sub": "FULL", "idx": 0, "src": "Vault Combat Suit", "dst": "Бойовий комбінезон Сховища"}
+{"id": "ENCH:0003D324:FULL:0", "rec": "ENCH", "form_id": "0003D324", "edid": "MS10EnchClothingOasisGarb", "sub": "FULL", "idx": 0, "src": "Mindersight", "dst": "Зір хранителя"}
+{"id": "ENCH:0003D323:FULL:0", "rec": "ENCH", "form_id": "0003D323", "edid": "EnchClothingOfficersUniform", "sub": "FULL", "idx": 0, "src": "Enclave Off. Uniform", "dst": "Офіц. форма Анклаву"}
+{"id": "ENCH:0003D322:FULL:0", "rec": "ENCH", "form_id": "0003D322", "edid": "EnchClothingScienceLabCoat", "sub": "FULL", "idx": 0, "src": "Lab Coat", "dst": "Лабораторний халат"}
+{"id": "ENCH:0003D321:FULL:0", "rec": "ENCH", "form_id": "0003D321", "edid": "EnchClothingCommandoJumpsuit", "sub": "FULL", "idx": 0, "src": "Military Outfit", "dst": "Військове спорядження"}
+{"id": "ENCH:0003D320:FULL:0", "rec": "ENCH", "form_id": "0003D320", "edid": "EnchClothingBusinessSuit", "sub": "FULL", "idx": 0, "src": "Buisiness Suit", "dst": "Діловий костюм"}
+{"id": "ENCH:0003A36B:FULL:0", "rec": "ENCH", "form_id": "0003A36B", "edid": "EMP", "sub": "FULL", "idx": 0, "src": "Electromagnetic Pulse", "dst": "Електромагнітний імпульс"}
+{"id": "ENCH:0003713B:FULL:0", "rec": "ENCH", "form_id": "0003713B", "edid": "FollowersCharonShotgunENCH", "sub": "FULL", "idx": 0, "src": "Charon's Shotgun", "dst": "Дробовик Харона"}
+{"id": "ENCH:0002EF52:FULL:0", "rec": "ENCH", "form_id": "0002EF52", "edid": "MS03MoleRatRepellantEnchantment", "sub": "FULL", "idx": 0, "src": "Rat Repellent", "dst": "Відлякувач щурів"}
+{"id": "ENCH:0002705A:FULL:0", "rec": "ENCH", "form_id": "0002705A", "edid": "EnchBehemothWeapon", "sub": "FULL", "idx": 0, "src": "Fire Hydrant", "dst": "Пожежний гідрант"}
+{"id": "SPEL:0007E474:FULL:0", "rec": "SPEL", "form_id": "0007E474", "edid": "StealthBoyInvisibilitySpell", "sub": "FULL", "idx": 0, "src": "Stealth Boy Invis Spell", "dst": "Невидимість Стелс-Боя"}
+{"id": "SPEL:0007D4F3:FULL:0", "rec": "SPEL", "form_id": "0007D4F3", "edid": "PoisonImmunity", "sub": "FULL", "idx": 0, "src": "Poison Immunity", "dst": "Імунітет до отрути"}
+{"id": "SPEL:0007D4F2:FULL:0", "rec": "SPEL", "form_id": "0007D4F2", "edid": "RL3Survive", "sub": "FULL", "idx": 0, "src": "RL3 Survive", "dst": "Виживання RL-3"}
+{"id": "SPEL:0006DC6E:FULL:0", "rec": "SPEL", "form_id": "0006DC6E", "edid": "WithdrawalAntNectar", "sub": "FULL", "idx": 0, "src": "Nectar Withdrawal", "dst": "Ломка від нектару"}
+{"id": "SPEL:00067572:FULL:0", "rec": "SPEL", "form_id": "00067572", "edid": "HeadCrippleEffect", "sub": "FULL", "idx": 0, "src": "Head Crippled", "dst": "Травма голови"}
+{"id": "SPEL:00063100:FULL:0", "rec": "SPEL", "form_id": "00063100", "edid": "BobbleUnarmed", "sub": "FULL", "idx": 0, "src": "Unarmed Boost", "dst": "Бонус: Без зброї"}
+{"id": "SPEL:000630FF:FULL:0", "rec": "SPEL", "form_id": "000630FF", "edid": "BobbleSpeech", "sub": "FULL", "idx": 0, "src": "Speech Boost", "dst": "Бонус: Красномовство"}
+{"id": "SPEL:000630FE:FULL:0", "rec": "SPEL", "form_id": "000630FE", "edid": "BobbleSneak", "sub": "FULL", "idx": 0, "src": "Sneak Boost", "dst": "Бонус: Непомітність"}
+{"id": "SPEL:000630FD:FULL:0", "rec": "SPEL", "form_id": "000630FD", "edid": "BobbleSmallGuns", "sub": "FULL", "idx": 0, "src": "Small Guns Boost", "dst": "Бонус: Легка зброя"}
+{"id": "SPEL:000630FC:FULL:0", "rec": "SPEL", "form_id": "000630FC", "edid": "BobbleScience", "sub": "FULL", "idx": 0, "src": "Science Boost", "dst": "Бонус: Наука"}
+{"id": "SPEL:000630FB:FULL:0", "rec": "SPEL", "form_id": "000630FB", "edid": "BobbleRepair", "sub": "FULL", "idx": 0, "src": "Repair Boost", "dst": "Бонус: Ремонт"}
+{"id": "SPEL:000630FA:FULL:0", "rec": "SPEL", "form_id": "000630FA", "edid": "BobbleMeleeWeapons", "sub": "FULL", "idx": 0, "src": "Melee Weapons Boost", "dst": "Бонус: Холодна зброя"}
+{"id": "SPEL:000630F9:FULL:0", "rec": "SPEL", "form_id": "000630F9", "edid": "BobbleMedicine", "sub": "FULL", "idx": 0, "src": "Medicine Boost", "dst": "Бонус: Медицина"}
+{"id": "SPEL:000630F8:FULL:0", "rec": "SPEL", "form_id": "000630F8", "edid": "BobbleLockpick", "sub": "FULL", "idx": 0, "src": "Lockpick Boost", "dst": "Бонус: Злом"}
+{"id": "SPEL:000630F6:FULL:0", "rec": "SPEL", "form_id": "000630F6", "edid": "BobbleExplosives", "sub": "FULL", "idx": 0, "src": "Explosives Boost", "dst": "Бонус: Вибухівка"}
+{"id": "SPEL:000630F5:FULL:0", "rec": "SPEL", "form_id": "000630F5", "edid": "BobbleEnergyWeapons", "sub": "FULL", "idx": 0, "src": "Energy Weapons Boost", "dst": "Бонус: Енергозброя"}
+{"id": "SPEL:000630F4:FULL:0", "rec": "SPEL", "form_id": "000630F4", "edid": "BobbleBigGuns", "sub": "FULL", "idx": 0, "src": "Big Guns Boost", "dst": "Бонус: Важка зброя"}
+{"id": "SPEL:000630F3:FULL:0", "rec": "SPEL", "form_id": "000630F3", "edid": "BobbleBarter", "sub": "FULL", "idx": 0, "src": "Barter Boost", "dst": "Бонус: Бартер"}
+{"id": "SPEL:000630F2:FULL:0", "rec": "SPEL", "form_id": "000630F2", "edid": "BobbleLuck", "sub": "FULL", "idx": 0, "src": "Luck Boost", "dst": "Бонус: Удача"}
+{"id": "SPEL:000630F1:FULL:0", "rec": "SPEL", "form_id": "000630F1", "edid": "BobbleAgility", "sub": "FULL", "idx": 0, "src": "Agility Boost", "dst": "Бонус: Спритність"}
+{"id": "SPEL:000630F0:FULL:0", "rec": "SPEL", "form_id": "000630F0", "edid": "BobbleIntelligence", "sub": "FULL", "idx": 0, "src": "Intelligence Boost", "dst": "Бонус: Інтелект"}
+{"id": "SPEL:000630E8:FULL:0", "rec": "SPEL", "form_id": "000630E8", "edid": "BobbleCharisma", "sub": "FULL", "idx": 0, "src": "Charisma Boost", "dst": "Бонус: Харизма"}
+{"id": "SPEL:000630E7:FULL:0", "rec": "SPEL", "form_id": "000630E7", "edid": "BobbleEndurance", "sub": "FULL", "idx": 0, "src": "Endurance Boost", "dst": "Бонус: Витривалість"}
+{"id": "SPEL:000630E6:FULL:0", "rec": "SPEL", "form_id": "000630E6", "edid": "BobblePerception", "sub": "FULL", "idx": 0, "src": "Perception Boost", "dst": "Бонус: Сприйняття"}
+{"id": "SPEL:000630E5:FULL:0", "rec": "SPEL", "form_id": "000630E5", "edid": "BobbleStrength", "sub": "FULL", "idx": 0, "src": "Strength Boost", "dst": "Бонус: Сила"}
+{"id": "SPEL:000CAA36:FULL:0", "rec": "SPEL", "form_id": "000CAA36", "edid": "SpellFlamerEffect", "sub": "FULL", "idx": 0, "src": "More Burning", "dst": "Сильніше горіння"}
+{"id": "SPEL:000C9CF5:FULL:0", "rec": "SPEL", "form_id": "000C9CF5", "edid": "MS09WithdrawalUltrajet", "sub": "FULL", "idx": 0, "src": "Ultrajet Withdrawal", "dst": "Ломка від Ультраджету"}
+{"id": "SPEL:000C34D1:FULL:0", "rec": "SPEL", "form_id": "000C34D1", "edid": "MS01Lucky8BallAbility", "sub": "FULL", "idx": 0, "src": "Good Luck", "dst": "Добра удача"}
+{"id": "SPEL:000C2527:FULL:0", "rec": "SPEL", "form_id": "000C2527", "edid": "MS04PerceptionBoost", "sub": "FULL", "idx": 0, "src": "Ant Senses", "dst": "Чуття мурахи"}
+{"id": "SPEL:000C2526:FULL:0", "rec": "SPEL", "form_id": "000C2526", "edid": "MS04StrengthBoost", "sub": "FULL", "idx": 0, "src": "Ant Strength", "dst": "Сила мурахи"}
+{"id": "SPEL:000C0548:FULL:0", "rec": "SPEL", "form_id": "000C0548", "edid": "MS15GNRBroadcast", "sub": "FULL", "idx": 0, "src": "Galaxy News Broadcast Effect", "dst": "Ефект трансляції Новин Галактики"}
+{"id": "SPEL:000BDA30:FULL:0", "rec": "SPEL", "form_id": "000BDA30", "edid": "LaserDisintegrationFXSpell", "sub": "FULL", "idx": 0, "src": "Disintegration", "dst": "Дезінтеграція"}
+{"id": "SPEL:00077641:FULL:0", "rec": "SPEL", "form_id": "00077641", "edid": "PerkMS03DreamCrusher", "sub": "FULL", "idx": 0, "src": "Bloody Mess", "dst": "Кривава баня"}
+{"id": "SPEL:0001E004:FULL:0", "rec": "SPEL", "form_id": "0001E004", "edid": "MS13HeadExplodeSpell", "sub": "FULL", "idx": 0, "src": "Mesmetron Migraine", "dst": "Месметронова мігрень"}
+{"id": "SPEL:000BD074:FULL:0", "rec": "SPEL", "form_id": "000BD074", "edid": "FFSawbonesHealEffect", "sub": "FULL", "idx": 0, "src": "Sawbones' Precision", "dst": "Точність Костоправа"}
+{"id": "SPEL:000B878F:FULL:0", "rec": "SPEL", "form_id": "000B878F", "edid": "WaterHeal1Purified", "sub": "FULL", "idx": 0, "src": "Purified Water", "dst": "Очищена вода"}
+{"id": "SPEL:000B7CC9:FULL:0", "rec": "SPEL", "form_id": "000B7CC9", "edid": "FireImmunity", "sub": "FULL", "idx": 0, "src": "Immune to Fire", "dst": "Імунітет до вогню"}
+{"id": "SPEL:000A73D7:FULL:0", "rec": "SPEL", "form_id": "000A73D7", "edid": "FlamerCritEffect02", "sub": "FULL", "idx": 0, "src": "Burning Explosion", "dst": "Вогняний вибух"}
+{"id": "SPEL:000A5F27:FULL:0", "rec": "SPEL", "form_id": "000A5F27", "edid": "TrainingSpeechHigh", "sub": "FULL", "idx": 0, "src": "Improved Speech", "dst": "Покращене красномовство"}
+{"id": "SPEL:000A5F26:FULL:0", "rec": "SPEL", "form_id": "000A5F26", "edid": "TrainingScienceHigh", "sub": "FULL", "idx": 0, "src": "Improved Science", "dst": "Покращена наука"}
+{"id": "SPEL:000A5F25:FULL:0", "rec": "SPEL", "form_id": "000A5F25", "edid": "TrainingRepairHigh", "sub": "FULL", "idx": 0, "src": "Improved Repair", "dst": "Покращений ремонт"}
+{"id": "SPEL:000A5F24:FULL:0", "rec": "SPEL", "form_id": "000A5F24", "edid": "TrainingMedicineHigh", "sub": "FULL", "idx": 0, "src": "Improved Medicine", "dst": "Покращена медицина"}
+{"id": "SPEL:000A5F23:FULL:0", "rec": "SPEL", "form_id": "000A5F23", "edid": "TrainingBarterHigh", "sub": "FULL", "idx": 0, "src": "Improved Barter", "dst": "Покращений бартер"}
+{"id": "SPEL:000A5F22:FULL:0", "rec": "SPEL", "form_id": "000A5F22", "edid": "TrainingSpeech", "sub": "FULL", "idx": 0, "src": "Improved Speech", "dst": "Покращене красномовство"}
+{"id": "SPEL:000A5F21:FULL:0", "rec": "SPEL", "form_id": "000A5F21", "edid": "TrainingBarter", "sub": "FULL", "idx": 0, "src": "Improved Barter", "dst": "Покращений бартер"}
+{"id": "SPEL:000A5F20:FULL:0", "rec": "SPEL", "form_id": "000A5F20", "edid": "TrainingRepair", "sub": "FULL", "idx": 0, "src": "Improved Repair", "dst": "Покращений ремонт"}
+{"id": "SPEL:000A5F1F:FULL:0", "rec": "SPEL", "form_id": "000A5F1F", "edid": "TrainingScience", "sub": "FULL", "idx": 0, "src": "Improved Science", "dst": "Покращена наука"}
+{"id": "SPEL:000A5F1E:FULL:0", "rec": "SPEL", "form_id": "000A5F1E", "edid": "TrainingMedicine", "sub": "FULL", "idx": 0, "src": "Improved Medicine", "dst": "Покращена медицина"}
+{"id": "SPEL:00061DE1:FULL:0", "rec": "SPEL", "form_id": "00061DE1", "edid": "FlamerBurnEffectSpell", "sub": "FULL", "idx": 0, "src": "BurningNormalSkin", "dst": "Звичайне горіння (шкіра)"}
+{"id": "SPEL:00060C12:FULL:0", "rec": "SPEL", "form_id": "00060C12", "edid": "FlamerNormalEffect", "sub": "FULL", "idx": 0, "src": "BurningNormal", "dst": "Звичайне горіння"}
+{"id": "SPEL:0005C6C3:FULL:0", "rec": "SPEL", "form_id": "0005C6C3", "edid": "AlienDisintegrationFXSpell", "sub": "FULL", "idx": 0, "src": "Disintegration", "dst": "Дезінтеграція"}
+{"id": "SPEL:0005C6B9:FULL:0", "rec": "SPEL", "form_id": "0005C6B9", "edid": "DukovSharpshooter", "sub": "FULL", "idx": 0, "src": "Sharpshooter", "dst": "Влучний стрілець"}
+{"id": "SPEL:0005B148:FULL:0", "rec": "SPEL", "form_id": "0005B148", "edid": "PulseDisableSpell", "sub": "FULL", "idx": 0, "src": "EMP Disable", "dst": "ЕМІ-вимкнення"}
+{"id": "SPEL:0005B141:FULL:0", "rec": "SPEL", "form_id": "0005B141", "edid": "NukeCritEffect", "sub": "FULL", "idx": 0, "src": "Atomization", "dst": "Атомізація"}
+{"id": "SPEL:00045656:FULL:0", "rec": "SPEL", "form_id": "00045656", "edid": "WaterHeal4Bad", "sub": "FULL", "idx": 0, "src": "Bad Water", "dst": "Погана вода"}
+{"id": "SPEL:00044AF6:FULL:0", "rec": "SPEL", "form_id": "00044AF6", "edid": "FlamerCritEffect", "sub": "FULL", "idx": 0, "src": "Imolation", "dst": "Спопеління"}
+{"id": "SPEL:0009ADE8:FULL:0", "rec": "SPEL", "form_id": "0009ADE8", "edid": "NukalurkAttack", "sub": "FULL", "idx": 0, "src": "Rad Poisoning", "dst": "Променева хвороба"}
+{"id": "SPEL:0009ADE7:FULL:0", "rec": "SPEL", "form_id": "0009ADE7", "edid": "WithdrawalQuantumNukacola", "sub": "FULL", "idx": 0, "src": "Qtm. Cola Withdrawal", "dst": "Ломка від Квант-Коли"}
+{"id": "SPEL:00099831:FULL:0", "rec": "SPEL", "form_id": "00099831", "edid": "PerkSizeMatters3", "sub": "FULL", "idx": 0, "src": "Size Matters (3)", "dst": "Розмір має значення (3)"}
+{"id": "SPEL:00099830:FULL:0", "rec": "SPEL", "form_id": "00099830", "edid": "PerkSizeMatters2", "sub": "FULL", "idx": 0, "src": "Size Matters (2)", "dst": "Розмір має значення (2)"}
+{"id": "SPEL:0009982F:FULL:0", "rec": "SPEL", "form_id": "0009982F", "edid": "PerkSizeMatters1", "sub": "FULL", "idx": 0, "src": "Size Matters (1)", "dst": "Розмір має значення (1)"}
+{"id": "SPEL:00094EC3:FULL:0", "rec": "SPEL", "form_id": "00094EC3", "edid": "PerkKamikaze", "sub": "FULL", "idx": 0, "src": "Kamikaze", "dst": "Камікадзе"}
+{"id": "SPEL:00094EC0:FULL:0", "rec": "SPEL", "form_id": "00094EC0", "edid": "PerkFinesse", "sub": "FULL", "idx": 0, "src": "Finesse (1)", "dst": "Витонченість (1)"}
+{"id": "SPEL:00094EBE:FULL:0", "rec": "SPEL", "form_id": "00094EBE", "edid": "PerkNightPerson", "sub": "FULL", "idx": 0, "src": "Night Person", "dst": "Нічна істота"}
+{"id": "SPEL:00092C48:FULL:0", "rec": "SPEL", "form_id": "00092C48", "edid": "PlasmaEffect", "sub": "FULL", "idx": 0, "src": "Gooification", "dst": "Розрідження"}
+{"id": "SPEL:0007D412:FULL:0", "rec": "SPEL", "form_id": "0007D412", "edid": "EnclaveInfiltratorStealth", "sub": "FULL", "idx": 0, "src": "Stealth Shield", "dst": "Щит маскування"}
+{"id": "SPEL:0007B201:FULL:0", "rec": "SPEL", "form_id": "0007B201", "edid": "PerkNinja", "sub": "FULL", "idx": 0, "src": "Ninja", "dst": "Ніндзя"}
+{"id": "SPEL:0007B200:FULL:0", "rec": "SPEL", "form_id": "0007B200", "edid": "PerkActionGirl", "sub": "FULL", "idx": 0, "src": "Action Girl", "dst": "Дівчина дії"}
+{"id": "SPEL:00079AE3:FULL:0", "rec": "SPEL", "form_id": "00079AE3", "edid": "PerkBloodyMess", "sub": "FULL", "idx": 0, "src": "Bloody Mess", "dst": "Кривава баня"}
+{"id": "SPEL:0007778B:FULL:0", "rec": "SPEL", "form_id": "0007778B", "edid": "PerkDaddysGirl3", "sub": "FULL", "idx": 0, "src": "Daddy's Girl (3)", "dst": "Татусева донька (3)"}
+{"id": "SPEL:0007778A:FULL:0", "rec": "SPEL", "form_id": "0007778A", "edid": "PerkDaddysGirl2", "sub": "FULL", "idx": 0, "src": "Daddy's Girl (2)", "dst": "Татусева донька (2)"}
+{"id": "SPEL:00077789:FULL:0", "rec": "SPEL", "form_id": "00077789", "edid": "PerkDaddysGirl1", "sub": "FULL", "idx": 0, "src": "Daddy's Girl (1)", "dst": "Татусева донька (1)"}
+{"id": "SPEL:0006F5A2:FULL:0", "rec": "SPEL", "form_id": "0006F5A2", "edid": "MS03PerkMutation", "sub": "FULL", "idx": 0, "src": "Rad. Limb Healing", "dst": "Рад-лікування кінцівок"}
+{"id": "SPEL:0006F5A1:FULL:0", "rec": "SPEL", "form_id": "0006F5A1", "edid": "MS03PerkSurvivalAssistant", "sub": "FULL", "idx": 0, "src": "Wasteland Survival Assistant", "dst": "Помічник з виживання в Пустці"}
+{"id": "SPEL:0006F5A0:FULL:0", "rec": "SPEL", "form_id": "0006F5A0", "edid": "MS03PerkSmartSurvivalAssistant", "sub": "FULL", "idx": 0, "src": "Smart Wasteland Survival Assistant", "dst": "Кмітливий помічник з виживання в Пустці"}
+{"id": "SPEL:0006F59F:FULL:0", "rec": "SPEL", "form_id": "0006F59F", "edid": "MS03PerkToughSurvivalAssistant", "sub": "FULL", "idx": 0, "src": "Tough Wasteland Survival Assistant", "dst": "Міцний помічник з виживання в Пустці"}
+{"id": "SPEL:0006F59E:FULL:0", "rec": "SPEL", "form_id": "0006F59E", "edid": "MS03PerkSlySurvivalAssistant", "sub": "FULL", "idx": 0, "src": "Sly Wasteland Survival Assistant", "dst": "Хитрий помічник з виживання в Пустці"}
+{"id": "SPEL:0006F59D:FULL:0", "rec": "SPEL", "form_id": "0006F59D", "edid": "MS03PerkSnideSurvivalAssistant", "sub": "FULL", "idx": 0, "src": "Snide Wasteland Survival Assistant", "dst": "Уїдливий помічник з виживання в Пустці"}
+{"id": "SPEL:0006F59C:FULL:0", "rec": "SPEL", "form_id": "0006F59C", "edid": "MS03PerkSurvivalExpert", "sub": "FULL", "idx": 0, "src": "Wasteland Survival Expert", "dst": "Експерт з виживання в Пустці"}
+{"id": "SPEL:0006F59B:FULL:0", "rec": "SPEL", "form_id": "0006F59B", "edid": "MS03PerkSmartSurvivalExpert", "sub": "FULL", "idx": 0, "src": "Smart Wasteland Survival Expert", "dst": "Кмітливий експерт з виживання в Пустці"}
+{"id": "SPEL:0006F59A:FULL:0", "rec": "SPEL", "form_id": "0006F59A", "edid": "MS03PerkToughSurvivalExpert", "sub": "FULL", "idx": 0, "src": "Tough Wasteland Survival Expert", "dst": "Міцний експерт з виживання в Пустці"}
+{"id": "SPEL:0006F599:FULL:0", "rec": "SPEL", "form_id": "0006F599", "edid": "MS03PerkSlySurvivalExpert", "sub": "FULL", "idx": 0, "src": "Sly Wasteland Survival Expert", "dst": "Хитрий експерт з виживання в Пустці"}
+{"id": "SPEL:0006F598:FULL:0", "rec": "SPEL", "form_id": "0006F598", "edid": "MS03PerkSnideSurvivalExpert", "sub": "FULL", "idx": 0, "src": "Snide Wasteland Survival Expert", "dst": "Уїдливий експерт з виживання в Пустці"}
+{"id": "SPEL:0006F597:FULL:0", "rec": "SPEL", "form_id": "0006F597", "edid": "MS03PerkSurvivalGuru", "sub": "FULL", "idx": 0, "src": "Wasteland Survival Guru", "dst": "Гуру виживання в Пустці"}
+{"id": "SPEL:0006F596:FULL:0", "rec": "SPEL", "form_id": "0006F596", "edid": "MS03PerkSmartSurvivalGuru", "sub": "FULL", "idx": 0, "src": "Smart Wasteland Survival Guru", "dst": "Кмітливий гуру виживання в Пустці"}
+{"id": "SPEL:0006F595:FULL:0", "rec": "SPEL", "form_id": "0006F595", "edid": "MS03PerkToughSurvivalGuru", "sub": "FULL", "idx": 0, "src": "Tough Wasteland Survival Guru", "dst": "Міцний гуру виживання в Пустці"}
+{"id": "SPEL:0006F594:FULL:0", "rec": "SPEL", "form_id": "0006F594", "edid": "MS03PerkSlySurvivalGuru", "sub": "FULL", "idx": 0, "src": "Sly Wasteland Survival Guru", "dst": "Хитрий гуру виживання в Пустці"}
+{"id": "SPEL:0006F593:FULL:0", "rec": "SPEL", "form_id": "0006F593", "edid": "MS03PerkSnideSurvivalGuru", "sub": "FULL", "idx": 0, "src": "Snide Wasteland Survival Guru", "dst": "Уїдливий гуру виживання в Пустці"}
+{"id": "SPEL:0006F592:FULL:0", "rec": "SPEL", "form_id": "0006F592", "edid": "MS03PerkRCBargain", "sub": "FULL", "idx": 0, "src": "Better Rivet City Prices", "dst": "Кращі ціни в Рівет-Сіті"}
+{"id": "SPEL:0006F590:FULL:0", "rec": "SPEL", "form_id": "0006F590", "edid": "MS10BarkskinSpell", "sub": "FULL", "idx": 0, "src": "Barkskin", "dst": "Шкіра-кора"}
+{"id": "SPEL:0006E770:FULL:0", "rec": "SPEL", "form_id": "0006E770", "edid": "RadResistGlowingOne", "sub": "FULL", "idx": 0, "src": "Radiation Resistance", "dst": "Опір радіації"}
+{"id": "SPEL:0006CABE:FULL:0", "rec": "SPEL", "form_id": "0006CABE", "edid": "MS14Morphine", "sub": "FULL", "idx": 0, "src": "Suit Med-X", "dst": "Мед-Ікс костюма"}
+{"id": "SPEL:0006B20E:FULL:0", "rec": "SPEL", "form_id": "0006B20E", "edid": "DeathClawPoison", "sub": "FULL", "idx": 0, "src": "Poison", "dst": "Отрута"}
+{"id": "SPEL:0006B20B:FULL:0", "rec": "SPEL", "form_id": "0006B20B", "edid": "PerkParalyzingPalm", "sub": "FULL", "idx": 0, "src": "Paralyzing Palm", "dst": "Паралізуюча долоня"}
+{"id": "SPEL:0006698C:FULL:0", "rec": "SPEL", "form_id": "0006698C", "edid": "WithdrawalAlcohol", "sub": "FULL", "idx": 0, "src": "Alcohol Withdrawal", "dst": "Алкогольна ломка"}
+{"id": "SPEL:0006533A:FULL:0", "rec": "SPEL", "form_id": "0006533A", "edid": "PlayerConcussed", "sub": "FULL", "idx": 0, "src": "Concussion", "dst": "Струс мозку"}
+{"id": "SPEL:00062697:FULL:0", "rec": "SPEL", "form_id": "00062697", "edid": "WellRestedSpell", "sub": "FULL", "idx": 0, "src": "Well Rested", "dst": "Повний сил"}
+{"id": "SPEL:00062696:FULL:0", "rec": "SPEL", "form_id": "00062696", "edid": "PlayerWellRested", "sub": "FULL", "idx": 0, "src": "Well Rested", "dst": "Повний сил"}
+{"id": "SPEL:0006191A:FULL:0", "rec": "SPEL", "form_id": "0006191A", "edid": "GlowingOneAttack", "sub": "FULL", "idx": 0, "src": "Radiation Burst", "dst": "Викид радіації"}
+{"id": "SPEL:000617BE:FULL:0", "rec": "SPEL", "form_id": "000617BE", "edid": "GhoulRadHeal", "sub": "FULL", "idx": 0, "src": "Radiation Healing", "dst": "Лікування радіацією"}
+{"id": "SPEL:000617BD:FULL:0", "rec": "SPEL", "form_id": "000617BD", "edid": "RadResistGhoul", "sub": "FULL", "idx": 0, "src": "Radiation Resistance", "dst": "Опір радіації"}
+{"id": "SPEL:00060C16:FULL:0", "rec": "SPEL", "form_id": "00060C16", "edid": "RadImmunity", "sub": "FULL", "idx": 0, "src": "Immune to Radiation", "dst": "Імунітет до радіації"}
+{"id": "SPEL:0005876C:FULL:0", "rec": "SPEL", "form_id": "0005876C", "edid": "MirklurkWaterBreathing", "sub": "FULL", "idx": 0, "src": "WaterBreathing", "dst": "Дихання під водою"}
+{"id": "SPEL:0003E616:FULL:0", "rec": "SPEL", "form_id": "0003E616", "edid": "EyebotEnclaveBroadcast", "sub": "FULL", "idx": 0, "src": "Enclave Eyebot Broadcast", "dst": "Трансляція окобота Анклаву"}
+{"id": "SPEL:0002AE29:FULL:0", "rec": "SPEL", "form_id": "0002AE29", "edid": "WithdrawalMorphine", "sub": "FULL", "idx": 0, "src": "Med-X Withdrawal", "dst": "Ломка від Мед-Іксу"}
+{"id": "SPEL:0004D844:FULL:0", "rec": "SPEL", "form_id": "0004D844", "edid": "RadScorpion2Poison", "sub": "FULL", "idx": 0, "src": "Poison", "dst": "Отрута"}
+{"id": "SPEL:0004D843:FULL:0", "rec": "SPEL", "form_id": "0004D843", "edid": "RadScorpion1Poison", "sub": "FULL", "idx": 0, "src": "Poison", "dst": "Отрута"}
+{"id": "SPEL:00044CA5:FULL:0", "rec": "SPEL", "form_id": "00044CA5", "edid": "PerkScoundrel1", "sub": "FULL", "idx": 0, "src": "Scoundrel (1)", "dst": "Пройдисвіт (1)"}
+{"id": "SPEL:00044CA4:FULL:0", "rec": "SPEL", "form_id": "00044CA4", "edid": "PerkNerdRage", "sub": "FULL", "idx": 0, "src": "Nerd Rage!", "dst": "Лють ботана!"}
+{"id": "SPEL:00044CA3:FULL:0", "rec": "SPEL", "form_id": "00044CA3", "edid": "PerkImpartialMediation", "sub": "FULL", "idx": 0, "src": "Impartial Mediation", "dst": "Неупереджене посередництво"}
+{"id": "SPEL:00044CA2:FULL:0", "rec": "SPEL", "form_id": "00044CA2", "edid": "PerkScoundrel3", "sub": "FULL", "idx": 0, "src": "Scoundrel (3)", "dst": "Пройдисвіт (3)"}
+{"id": "SPEL:00044CA1:FULL:0", "rec": "SPEL", "form_id": "00044CA1", "edid": "PerkScoundrel2", "sub": "FULL", "idx": 0, "src": "Scoundrel (2)", "dst": "Пройдисвіт (2)"}
+{"id": "SPEL:00044951:FULL:0", "rec": "SPEL", "form_id": "00044951", "edid": "PerkGunNut3", "sub": "FULL", "idx": 0, "src": "Gun Nut (3)", "dst": "Фанат зброї (3)"}
+{"id": "SPEL:00044950:FULL:0", "rec": "SPEL", "form_id": "00044950", "edid": "PerkGunNut2", "sub": "FULL", "idx": 0, "src": "Gun Nut (2)", "dst": "Фанат зброї (2)"}
+{"id": "SPEL:0004494F:FULL:0", "rec": "SPEL", "form_id": "0004494F", "edid": "PerkGunNut1", "sub": "FULL", "idx": 0, "src": "Gun Nut (1)", "dst": "Фанат зброї (1)"}
+{"id": "SPEL:0004494D:FULL:0", "rec": "SPEL", "form_id": "0004494D", "edid": "PerkDaddysBoy3", "sub": "FULL", "idx": 0, "src": "Daddy's Boy (3)", "dst": "Татусів синок (3)"}
+{"id": "SPEL:0004494C:FULL:0", "rec": "SPEL", "form_id": "0004494C", "edid": "PerkDaddysBoy2", "sub": "FULL", "idx": 0, "src": "Daddy's Boy (2)", "dst": "Татусів синок (2)"}
+{"id": "SPEL:0004494B:FULL:0", "rec": "SPEL", "form_id": "0004494B", "edid": "PerkDaddysBoy1", "sub": "FULL", "idx": 0, "src": "Daddy's Boy (1)", "dst": "Татусів синок (1)"}
+{"id": "SPEL:0004494A:FULL:0", "rec": "SPEL", "form_id": "0004494A", "edid": "PerkLittleLeaguer3", "sub": "FULL", "idx": 0, "src": "Little Leaguer (3)", "dst": "Юний бейсболіст (3)"}
+{"id": "SPEL:00044949:FULL:0", "rec": "SPEL", "form_id": "00044949", "edid": "PerkLittleLeaguer2", "sub": "FULL", "idx": 0, "src": "Little Leaguer (2)", "dst": "Юний бейсболіст (2)"}
+{"id": "SPEL:00033597:FULL:0", "rec": "SPEL", "form_id": "00033597", "edid": "Radiation1000", "sub": "FULL", "idx": 0, "src": "Fatal Rad Poison.", "dst": "Смертельне опромінення"}
+{"id": "SPEL:00033067:FULL:0", "rec": "SPEL", "form_id": "00033067", "edid": "WithdrawalJet", "sub": "FULL", "idx": 0, "src": "Jet Withdrawal", "dst": "Ломка від Джету"}
+{"id": "SPEL:00033066:FULL:0", "rec": "SPEL", "form_id": "00033066", "edid": "WithdrawalBuffout", "sub": "FULL", "idx": 0, "src": "Buffout Withdrawal", "dst": "Ломка від Бафауту"}
+{"id": "SPEL:00033064:FULL:0", "rec": "SPEL", "form_id": "00033064", "edid": "WithdrawalPsycho", "sub": "FULL", "idx": 0, "src": "Psycho Withdrawal", "dst": "Ломка від Психо"}
+{"id": "SPEL:00033063:FULL:0", "rec": "SPEL", "form_id": "00033063", "edid": "WithdrawalMentats", "sub": "FULL", "idx": 0, "src": "Mentats Withdrawal", "dst": "Ломка від Ментатів"}
+{"id": "SPEL:00032DF0:FULL:0", "rec": "SPEL", "form_id": "00032DF0", "edid": "Radiation800", "sub": "FULL", "idx": 0, "src": "Deadly Rad Poison.", "dst": "Тяжке опромінення"}
+{"id": "SPEL:00032DEF:FULL:0", "rec": "SPEL", "form_id": "00032DEF", "edid": "Radiation400", "sub": "FULL", "idx": 0, "src": "Adv. Rad Poison.", "dst": "Сильне опромінення"}
+{"id": "SPEL:00032DEE:FULL:0", "rec": "SPEL", "form_id": "00032DEE", "edid": "Radiation200", "sub": "FULL", "idx": 0, "src": "Minor Rad Poison.", "dst": "Легке опромінення"}
+{"id": "SPEL:00032DED:FULL:0", "rec": "SPEL", "form_id": "00032DED", "edid": "Radiation600", "sub": "FULL", "idx": 0, "src": "Crit. Rad Poison.", "dst": "Критичне опромінення"}
+{"id": "SPEL:00031DA2:FULL:0", "rec": "SPEL", "form_id": "00031DA2", "edid": "PerkIronFist3", "sub": "FULL", "idx": 0, "src": "Iron Fist (3)", "dst": "Залізний кулак (3)"}
+{"id": "SPEL:00031DA1:FULL:0", "rec": "SPEL", "form_id": "00031DA1", "edid": "PerkIronFist2", "sub": "FULL", "idx": 0, "src": "Iron Fist (2)", "dst": "Залізний кулак (2)"}
+{"id": "SPEL:00031DA0:FULL:0", "rec": "SPEL", "form_id": "00031DA0", "edid": "PerkIronFist1", "sub": "FULL", "idx": 0, "src": "Iron Fist (1)", "dst": "Залізний кулак (1)"}
+{"id": "SPEL:00031D9F:FULL:0", "rec": "SPEL", "form_id": "00031D9F", "edid": "PerkLittleLeaguer1", "sub": "FULL", "idx": 0, "src": "Little Leaguer (1)", "dst": "Юний бейсболіст (1)"}
+{"id": "SPEL:00031D9B:FULL:0", "rec": "SPEL", "form_id": "00031D9B", "edid": "PerkThief3", "sub": "FULL", "idx": 0, "src": "Thief (3)", "dst": "Злодій (3)"}
+{"id": "SPEL:00031D95:FULL:0", "rec": "SPEL", "form_id": "00031D95", "edid": "PerkThief2", "sub": "FULL", "idx": 0, "src": "Thief (2)", "dst": "Злодій (2)"}
+{"id": "SPEL:00031D94:FULL:0", "rec": "SPEL", "form_id": "00031D94", "edid": "PerkSolarPowered", "sub": "FULL", "idx": 0, "src": "Solar Powered", "dst": "Сонячна батарейка"}
+{"id": "SPEL:00031D92:FULL:0", "rec": "SPEL", "form_id": "00031D92", "edid": "PerkThief1", "sub": "FULL", "idx": 0, "src": "Thief (1)", "dst": "Злодій (1)"}
+{"id": "SPEL:00031D90:FULL:0", "rec": "SPEL", "form_id": "00031D90", "edid": "PerkActionBoy", "sub": "FULL", "idx": 0, "src": "Action Boy", "dst": "Хлопець дії"}
+{"id": "SPEL:00031D8D:FULL:0", "rec": "SPEL", "form_id": "00031D8D", "edid": "PerkCyborg", "sub": "FULL", "idx": 0, "src": "Cyborg", "dst": "Кіборг"}
+{"id": "SPEL:00031D8C:FULL:0", "rec": "SPEL", "form_id": "00031D8C", "edid": "PerkSilentRunning", "sub": "FULL", "idx": 0, "src": "Silent Running", "dst": "Тихий біг"}
+{"id": "SPEL:00031D8B:FULL:0", "rec": "SPEL", "form_id": "00031D8B", "edid": "PerkLifeGiver3", "sub": "FULL", "idx": 0, "src": "Life Giver (3)", "dst": "Живучість (3)"}
+{"id": "SPEL:00031D8A:FULL:0", "rec": "SPEL", "form_id": "00031D8A", "edid": "PerkLifeGiver2", "sub": "FULL", "idx": 0, "src": "Life Giver (2)", "dst": "Живучість (2)"}
+{"id": "SPEL:00031D88:FULL:0", "rec": "SPEL", "form_id": "00031D88", "edid": "PerkLifeGiver1", "sub": "FULL", "idx": 0, "src": "Life Giver (1)", "dst": "Живучість (1)"}
+{"id": "SPEL:00031D85:FULL:0", "rec": "SPEL", "form_id": "00031D85", "edid": "PerkRadResistance", "sub": "FULL", "idx": 0, "src": "Rad Resistance", "dst": "Опір радіації"}
+{"id": "SPEL:00031D7D:FULL:0", "rec": "SPEL", "form_id": "00031D7D", "edid": "PerkToughness", "sub": "FULL", "idx": 0, "src": "Toughness", "dst": "Стійкість"}
+{"id": "SPEL:00020D78:FULL:0", "rec": "SPEL", "form_id": "00020D78", "edid": "WaterHeal3Average", "sub": "FULL", "idx": 0, "src": "Average Water", "dst": "Звичайна вода"}
+{"id": "SPEL:00020D77:FULL:0", "rec": "SPEL", "form_id": "00020D77", "edid": "WaterHeal5Terrible", "sub": "FULL", "idx": 0, "src": "Terrible Water", "dst": "Огидна вода"}
+{"id": "SPEL:00020D76:FULL:0", "rec": "SPEL", "form_id": "00020D76", "edid": "WaterHeal1Rads500", "sub": "FULL", "idx": 0, "src": "Lethal Water", "dst": "Смертельна вода"}
+{"id": "SPEL:00020517:FULL:0", "rec": "SPEL", "form_id": "00020517", "edid": "WaterHeal2Good", "sub": "FULL", "idx": 0, "src": "Good Water", "dst": "Чиста вода"}
+{"id": "BOOK:000C5634:FULL:0", "rec": "BOOK", "form_id": "000C5634", "edid": "MS03SurvivalGuideBookItem", "sub": "FULL", "idx": 0, "src": "Wasteland Survival Guide", "dst": "Посібник із виживання в Пустці"}
+{"id": "BOOK:000C5634:DESC:0", "rec": "BOOK", "form_id": "000C5634", "edid": "MS03SurvivalGuideBookItem", "sub": "DESC", "idx": 0, "src": "Wasteland Survival Guide", "dst": "Посібник із виживання в Пустці"}
+{"id": "BOOK:000BACFE:FULL:0", "rec": "BOOK", "form_id": "000BACFE", "edid": "FFUndeworldParadiseLostBook", "sub": "FULL", "idx": 0, "src": "Paradise Lost", "dst": "Втрачений рай"}
+{"id": "BOOK:000BACFE:DESC:0", "rec": "BOOK", "form_id": "000BACFE", "edid": "FFUndeworldParadiseLostBook", "sub": "DESC", "idx": 0, "src": "Paradise Lost", "dst": "Втрачений рай"}
+{"id": "BOOK:000AB2EF:FULL:0", "rec": "BOOK", "form_id": "000AB2EF", "edid": "BabyBookStatic", "sub": "FULL", "idx": 0, "src": "You're SPECIAL!", "dst": "Ти — S.P.E.C.I.A.L.!"}
+{"id": "BOOK:0006A80C:FULL:0", "rec": "BOOK", "form_id": "0006A80C", "edid": "BookSkillExplosives", "sub": "FULL", "idx": 0, "src": "Duck and Cover!", "dst": "Пригнись і прикрийся!"}
+{"id": "BOOK:0006A80C:DESC:0", "rec": "BOOK", "form_id": "0006A80C", "edid": "BookSkillExplosives", "sub": "DESC", "idx": 0, "src": "Duck and Cover!", "dst": "Пригнись і прикрийся!"}
+{"id": "BOOK:00034048:FULL:0", "rec": "BOOK", "form_id": "00034048", "edid": "BookSkillBigGuns", "sub": "FULL", "idx": 0, "src": "U.S. Army: 30 Handy Flamethrower Recipes", "dst": "Армія США: 30 рецептів для вогнемета"}
+{"id": "BOOK:00034048:DESC:0", "rec": "BOOK", "form_id": "00034048", "edid": "BookSkillBigGuns", "sub": "DESC", "idx": 0, "src": "U.S. Army: 30 Handy Flamethrower Recipes", "dst": "Армія США: 30 рецептів для вогнемета"}
+{"id": "BOOK:00034046:FULL:0", "rec": "BOOK", "form_id": "00034046", "edid": "BookSkillLockpicking", "sub": "FULL", "idx": 0, "src": "Tumblers Today", "dst": "Замки сьогодні"}
+{"id": "BOOK:00034046:DESC:0", "rec": "BOOK", "form_id": "00034046", "edid": "BookSkillLockpicking", "sub": "DESC", "idx": 0, "src": "Tumblers Today", "dst": "Замки сьогодні"}
+{"id": "BOOK:00034045:FULL:0", "rec": "BOOK", "form_id": "00034045", "edid": "BookSkillSneak", "sub": "FULL", "idx": 0, "src": "Chinese Army: Spec. Ops. Training Manual", "dst": "Армія Китаю: Посібник спецпризначенця"}
+{"id": "BOOK:00034045:DESC:0", "rec": "BOOK", "form_id": "00034045", "edid": "BookSkillSneak", "sub": "DESC", "idx": 0, "src": "Chinese Army: Spec. Ops. Training Manual", "dst": "Армія Китаю: Посібник спецпризначенця"}
+{"id": "BOOK:00034044:FULL:0", "rec": "BOOK", "form_id": "00034044", "edid": "BookSkillSpeech", "sub": "FULL", "idx": 0, "src": "Lying, Congressional Style", "dst": "Брехня по-конгресменськи"}
+{"id": "BOOK:00034044:DESC:0", "rec": "BOOK", "form_id": "00034044", "edid": "BookSkillSpeech", "sub": "DESC", "idx": 0, "src": "Lying, Congressional Style", "dst": "Брехня по-конгресменськи"}
+{"id": "BOOK:00034043:FULL:0", "rec": "BOOK", "form_id": "00034043", "edid": "BookSkillMedicine", "sub": "FULL", "idx": 0, "src": "D.C. Journal of Internal Medicine", "dst": "Журнал внутрішньої медицини окр. Колумбія"}
+{"id": "BOOK:00034043:DESC:0", "rec": "BOOK", "form_id": "00034043", "edid": "BookSkillMedicine", "sub": "DESC", "idx": 0, "src": "D.C. Journal of Internal Medicine", "dst": "Журнал внутрішньої медицини окр. Колумбія"}
+{"id": "BOOK:00034042:FULL:0", "rec": "BOOK", "form_id": "00034042", "edid": "BookSkillBarter", "sub": "FULL", "idx": 0, "src": "Tales of a Junktown Jerky Vendor", "dst": "Байки торговця в'яленим м'ясом із Джанктауна"}
+{"id": "BOOK:00034042:DESC:0", "rec": "BOOK", "form_id": "00034042", "edid": "BookSkillBarter", "sub": "DESC", "idx": 0, "src": "Tales of a Junktown Jerky Vendor", "dst": "Байки торговця в'яленим м'ясом із Джанктауна"}
+{"id": "BOOK:00034041:FULL:0", "rec": "BOOK", "form_id": "00034041", "edid": "BookSkillEnergyWeapons", "sub": "FULL", "idx": 0, "src": "Nikola Tesla and You", "dst": "Нікола Тесла і ви"}
+{"id": "BOOK:00034041:DESC:0", "rec": "BOOK", "form_id": "00034041", "edid": "BookSkillEnergyWeapons", "sub": "DESC", "idx": 0, "src": "Nikola Tesla and You", "dst": "Нікола Тесла і ви"}
+{"id": "BOOK:00034040:FULL:0", "rec": "BOOK", "form_id": "00034040", "edid": "BookSkillMelee", "sub": "FULL", "idx": 0, "src": "Grognak the Barbarian", "dst": "Грогнак-варвар"}
+{"id": "BOOK:00034040:DESC:0", "rec": "BOOK", "form_id": "00034040", "edid": "BookSkillMelee", "sub": "DESC", "idx": 0, "src": "Grognak the Barbarian", "dst": "Грогнак-варвар"}
+{"id": "BOOK:0003403F:FULL:0", "rec": "BOOK", "form_id": "0003403F", "edid": "BookSkillUnarmed", "sub": "FULL", "idx": 0, "src": "Pugilism Illustrated", "dst": "Ілюстрований кулачний бій"}
+{"id": "BOOK:0003403F:DESC:0", "rec": "BOOK", "form_id": "0003403F", "edid": "BookSkillUnarmed", "sub": "DESC", "idx": 0, "src": "Pugilism Illustrated", "dst": "Ілюстрований кулачний бій"}
+{"id": "BOOK:0003403E:FULL:0", "rec": "BOOK", "form_id": "0003403E", "edid": "BookSkillSmallGuns", "sub": "FULL", "idx": 0, "src": "Guns and Bullets", "dst": "Зброя і кулі"}
+{"id": "BOOK:0003403E:DESC:0", "rec": "BOOK", "form_id": "0003403E", "edid": "BookSkillSmallGuns", "sub": "DESC", "idx": 0, "src": "Guns and Bullets", "dst": "Зброя і кулі"}
+{"id": "BOOK:0003403D:FULL:0", "rec": "BOOK", "form_id": "0003403D", "edid": "BookSkillRepair", "sub": "FULL", "idx": 0, "src": "Dean's Electronics", "dst": "Електроніка Діна"}
+{"id": "BOOK:0003403D:DESC:0", "rec": "BOOK", "form_id": "0003403D", "edid": "BookSkillRepair", "sub": "DESC", "idx": 0, "src": "Dean's Electronics", "dst": "Електроніка Діна"}
+{"id": "BOOK:0003403C:FULL:0", "rec": "BOOK", "form_id": "0003403C", "edid": "BookSkillScience", "sub": "FULL", "idx": 0, "src": "Big Book of Science", "dst": "Велика книга науки"}
+{"id": "BOOK:0003403C:DESC:0", "rec": "BOOK", "form_id": "0003403C", "edid": "BookSkillScience", "sub": "DESC", "idx": 0, "src": "Big Book of Science", "dst": "Велика книга науки"}
+{"id": "BOOK:0002D3B2:FULL:0", "rec": "BOOK", "form_id": "0002D3B2", "edid": "MS03GuideManuscript", "sub": "FULL", "idx": 0, "src": "Survival Guide Manuscript", "dst": "Рукопис «Посібника з виживання»"}
+{"id": "BOOK:0002D3B2:DESC:0", "rec": "BOOK", "form_id": "0002D3B2", "edid": "MS03GuideManuscript", "sub": "DESC", "idx": 0, "src": "I am the schematics for the Bottlecap Mine.", "dst": "Я — креслення кришкової міни."}
+{"id": "BOOK:0002D3A4:FULL:0", "rec": "BOOK", "form_id": "0002D3A4", "edid": "MS03ScienceBook", "sub": "FULL", "idx": 0, "src": "Big Book of Science", "dst": "Велика книга науки"}
+{"id": "BOOK:0002D3A4:DESC:0", "rec": "BOOK", "form_id": "0002D3A4", "edid": "MS03ScienceBook", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:0002D3A3:FULL:0", "rec": "BOOK", "form_id": "0002D3A3", "edid": "MS03MotivationalBook", "sub": "FULL", "idx": 0, "src": "Motivational Secrets of the Stars", "dst": "Мотиваційні секрети зірок"}
+{"id": "BOOK:0002D3A3:DESC:0", "rec": "BOOK", "form_id": "0002D3A3", "edid": "MS03MotivationalBook", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199C2:DESC:0", "rec": "BOOK", "form_id": "000199C2", "edid": "BookGeneric08", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199BB:DESC:0", "rec": "BOOK", "form_id": "000199BB", "edid": "BookGeneric07", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199BA:DESC:0", "rec": "BOOK", "form_id": "000199BA", "edid": "BookGeneric06", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199B9:DESC:0", "rec": "BOOK", "form_id": "000199B9", "edid": "BookGeneric05", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199B5:DESC:0", "rec": "BOOK", "form_id": "000199B5", "edid": "BookGeneric04", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199B4:DESC:0", "rec": "BOOK", "form_id": "000199B4", "edid": "BookGeneric03", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "BOOK:000199B3:DESC:0", "rec": "BOOK", "form_id": "000199B3", "edid": "BookGeneric02", "sub": "DESC", "idx": 0, "src": "This is a book.", "dst": "Це книга."}
+{"id": "MISC:0005A795:FULL:0", "rec": "MISC", "form_id": "0005A795", "edid": "xMS03survivalGuideBookItem", "sub": "FULL", "idx": 0, "src": "Wasteland Survival Guide", "dst": "Посібник із виживання в Пустці"}
+{"id": "MISC:00070CD4:FULL:0", "rec": "MISC", "form_id": "00070CD4", "edid": "MS18DonovansWrench", "sub": "FULL", "idx": 0, "src": "Donovan's Wrench", "dst": "Гайковий ключ Донована"}
+{"id": "MISC:0006835F:FULL:0", "rec": "MISC", "form_id": "0006835F", "edid": "MS17FinSheetMusicBook", "sub": "FULL", "idx": 0, "src": "Sheet Music Book", "dst": "Нотний зошит"}
+{"id": "MISC:0005516B:FULL:0", "rec": "MISC", "form_id": "0005516B", "edid": "HotPlate", "sub": "FULL", "idx": 0, "src": "Hot Plate", "dst": "Електроплитка"}
+{"id": "MISC:000CAFA2:FULL:0", "rec": "MISC", "form_id": "000CAFA2", "edid": "JundersPlunkettFinger", "sub": "FULL", "idx": 0, "src": "Junders Plunkett's Finger", "dst": "Палець Джандерса Планкетта"}
+{"id": "MISC:000CADE6:FULL:0", "rec": "MISC", "form_id": "000CADE6", "edid": "MS05NukaColaDisk", "sub": "FULL", "idx": 0, "src": "Nuka-Cola Clear Formula", "dst": "Рецепт прозорої «Нюка-Коли»"}
+{"id": "MISC:000C9403:FULL:0", "rec": "MISC", "form_id": "000C9403", "edid": "JournalGeneric", "sub": "FULL", "idx": 0, "src": "Danielle's Book", "dst": "Книга Даніель"}
+{"id": "MISC:000C8503:FULL:0", "rec": "MISC", "form_id": "000C8503", "edid": "MS08AndroidComponent", "sub": "FULL", "idx": 0, "src": "Android Component", "dst": "Деталь андроїда"}
+{"id": "MISC:000C7AF0:FULL:0", "rec": "MISC", "form_id": "000C7AF0", "edid": "HD00LoveTheme", "sub": "FULL", "idx": 0, "src": "House: Love Machine Theme", "dst": "Дім: Тема «Машина кохання»"}
+{"id": "MISC:000C5D24:FULL:0", "rec": "MISC", "form_id": "000C5D24", "edid": "BookGeneric01", "sub": "FULL", "idx": 0, "src": "Pre-War Book", "dst": "Довоєнна книга"}
+{"id": "MISC:000BF20F:FULL:0", "rec": "MISC", "form_id": "000BF20F", "edid": "MS15PrizeVoucher", "sub": "FULL", "idx": 0, "src": "Archives Prize Voucher", "dst": "Призовий ваучер архівів"}
+{"id": "MISC:00074EE1:FULL:0", "rec": "MISC", "form_id": "00074EE1", "edid": "Flour", "sub": "FULL", "idx": 0, "src": "Flour", "dst": "Борошно"}
+{"id": "MISC:00074170:FULL:0", "rec": "MISC", "form_id": "00074170", "edid": "BodyPart05", "sub": "FULL", "idx": 0, "src": "Mutilated Skull", "dst": "Понівечений череп"}
+{"id": "MISC:0006F2DA:FULL:0", "rec": "MISC", "form_id": "0006F2DA", "edid": "BodyPart04", "sub": "FULL", "idx": 0, "src": "Mutilated Torso", "dst": "Понівечений торс"}
+{"id": "MISC:0006F2D9:FULL:0", "rec": "MISC", "form_id": "0006F2D9", "edid": "BodyPart03", "sub": "FULL", "idx": 0, "src": "Mutilated Organs", "dst": "Понівечені органи"}
+{"id": "MISC:0006F2D8:FULL:0", "rec": "MISC", "form_id": "0006F2D8", "edid": "BodyPart02", "sub": "FULL", "idx": 0, "src": "Mutilated Leg", "dst": "Понівечена нога"}
+{"id": "MISC:0006EEE7:FULL:0", "rec": "MISC", "form_id": "0006EEE7", "edid": "BodyPart01", "sub": "FULL", "idx": 0, "src": "Mutilated Arm", "dst": "Понівечена рука"}
+{"id": "MISC:0005A6CE:FULL:0", "rec": "MISC", "form_id": "0005A6CE", "edid": "MS10RewardBearCharm", "sub": "FULL", "idx": 0, "src": "Yew's Bear Charm", "dst": "Ведмежий талісман Тис"}
+{"id": "MISC:000504DA:FULL:0", "rec": "MISC", "form_id": "000504DA", "edid": "MS10TestTubeFull", "sub": "FULL", "idx": 0, "src": "Birch's Sap", "dst": "Сік Берези"}
+{"id": "MISC:000504D7:FULL:0", "rec": "MISC", "form_id": "000504D7", "edid": "MS10TestTubeEmpty", "sub": "FULL", "idx": 0, "src": "Empty Sap Container", "dst": "Порожній контейнер для соку"}
+{"id": "MISC:0003E56A:FULL:0", "rec": "MISC", "form_id": "0003E56A", "edid": "MS10Liniment", "sub": "FULL", "idx": 0, "src": "Laurel's Liniment", "dst": "Бальзам Лаври"}
+{"id": "MISC:00039B5F:FULL:0", "rec": "MISC", "form_id": "00039B5F", "edid": "UtilityID", "sub": "FULL", "idx": 0, "src": "Utility Worker ID", "dst": "Посвідчення техпрацівника"}
+{"id": "MISC:0003997E:FULL:0", "rec": "MISC", "form_id": "0003997E", "edid": "OfficeID", "sub": "FULL", "idx": 0, "src": "Office Employee ID", "dst": "Посвідчення офісного працівника"}
+{"id": "MISC:000391B1:FULL:0", "rec": "MISC", "form_id": "000391B1", "edid": "MilitaryID", "sub": "FULL", "idx": 0, "src": "Military ID", "dst": "Військове посвідчення"}
+{"id": "MISC:000347DE:FULL:0", "rec": "MISC", "form_id": "000347DE", "edid": "FFEC09OfficerID", "sub": "FULL", "idx": 0, "src": "Experimental Rho ID", "dst": "Посвідчення «Експеримент Ро»"}
+{"id": "MISC:00025421:FULL:0", "rec": "MISC", "form_id": "00025421", "edid": "CoffeeKettle", "sub": "FULL", "idx": 0, "src": "Coffee Pot", "dst": "Кавник"}
+{"id": "MISC:0002541C:FULL:0", "rec": "MISC", "form_id": "0002541C", "edid": "Plate04", "sub": "FULL", "idx": 0, "src": "Tin Plate", "dst": "Бляшана тарілка"}
+{"id": "MISC:0002541B:FULL:0", "rec": "MISC", "form_id": "0002541B", "edid": "BigPot", "sub": "FULL", "idx": 0, "src": "Pot", "dst": "Каструля"}
+{"id": "MISC:0001B01F:FULL:0", "rec": "MISC", "form_id": "0001B01F", "edid": "Crutch", "sub": "FULL", "idx": 0, "src": "Crutch", "dst": "Милиця"}
+{"id": "MISC:000033FF:FULL:0", "rec": "MISC", "form_id": "000033FF", "edid": "MS17SoilStrad", "sub": "FULL", "idx": 0, "src": "Soil Stradivarius", "dst": "Страдіварі «Сойл»"}
+{"id": "MISC:000BB000:FULL:0", "rec": "MISC", "form_id": "000BB000", "edid": "SchematicsShishkebabItem", "sub": "FULL", "idx": 0, "src": "Schematics - Shishkebab", "dst": "Креслення: Шишкебаб"}
+{"id": "MISC:000BAFFF:FULL:0", "rec": "MISC", "form_id": "000BAFFF", "edid": "SchematicsRockItLauncherItem", "sub": "FULL", "idx": 0, "src": "Schematics - Rock-It Launcher", "dst": "Креслення: Хламомет"}
+{"id": "MISC:000BAFFE:FULL:0", "rec": "MISC", "form_id": "000BAFFE", "edid": "SchematicsRailwayRifleItem", "sub": "FULL", "idx": 0, "src": "Schematics - Railway Rifle", "dst": "Креслення: Залізнична гвинтівка"}
+{"id": "MISC:000BAFFD:FULL:0", "rec": "MISC", "form_id": "000BAFFD", "edid": "SchematicsNukaCocktailItem", "sub": "FULL", "idx": 0, "src": "Schematics - Nuka-Grenade", "dst": "Креслення: Нюка-граната"}
+{"id": "MISC:000BAFFC:FULL:0", "rec": "MISC", "form_id": "000BAFFC", "edid": "SchematicsDeathclawGauntletItem", "sub": "FULL", "idx": 0, "src": "Schematics - Deathclaw Gauntlet", "dst": "Креслення: Рукавиця кігтя смерті"}
+{"id": "MISC:000BAFFB:FULL:0", "rec": "MISC", "form_id": "000BAFFB", "edid": "SchematicsBottlecapMineItem", "sub": "FULL", "idx": 0, "src": "Schematics - Bottlecap Mine", "dst": "Креслення: Кришкова міна"}
+{"id": "MISC:000BAFFA:FULL:0", "rec": "MISC", "form_id": "000BAFFA", "edid": "SchematicsDartGunItem", "sub": "FULL", "idx": 0, "src": "Schematics - Dart Gun", "dst": "Креслення: Дротикомет"}
+{"id": "MISC:000BAFBC:FULL:0", "rec": "MISC", "form_id": "000BAFBC", "edid": "FactoryID", "sub": "FULL", "idx": 0, "src": "Factory Employee ID", "dst": "Посвідчення працівника заводу"}
+{"id": "MISC:000A9E70:FULL:0", "rec": "MISC", "form_id": "000A9E70", "edid": "BurnedBook01", "sub": "FULL", "idx": 0, "src": "Small Burned Book", "dst": "Мала обгоріла книга"}
+{"id": "MISC:000A9E6F:FULL:0", "rec": "MISC", "form_id": "000A9E6F", "edid": "BurnedBook08", "sub": "FULL", "idx": 0, "src": "Large Destroyed Book", "dst": "Велика знищена книга"}
+{"id": "MISC:000A9E6E:FULL:0", "rec": "MISC", "form_id": "000A9E6E", "edid": "BurnedBook07", "sub": "FULL", "idx": 0, "src": "Large Scorched Book", "dst": "Велика обпалена книга"}
+{"id": "MISC:000A9E6D:FULL:0", "rec": "MISC", "form_id": "000A9E6D", "edid": "BurnedBook06", "sub": "FULL", "idx": 0, "src": "Large Ruined Book", "dst": "Велика зіпсована книга"}
+{"id": "MISC:000A9E6C:FULL:0", "rec": "MISC", "form_id": "000A9E6C", "edid": "BurnedBook05", "sub": "FULL", "idx": 0, "src": "Large Burned Book", "dst": "Велика обгоріла книга"}
+{"id": "MISC:000A9E6B:FULL:0", "rec": "MISC", "form_id": "000A9E6B", "edid": "BurnedBook04", "sub": "FULL", "idx": 0, "src": "Small Destroyed Book", "dst": "Мала знищена книга"}
+{"id": "MISC:000A9E6A:FULL:0", "rec": "MISC", "form_id": "000A9E6A", "edid": "BurnedBook03", "sub": "FULL", "idx": 0, "src": "Small Scorched Book", "dst": "Мала обпалена книга"}
+{"id": "MISC:000A9E69:FULL:0", "rec": "MISC", "form_id": "000A9E69", "edid": "BurnedBook02", "sub": "FULL", "idx": 0, "src": "Small Ruined Book", "dst": "Мала зіпсована книга"}
+{"id": "MISC:000A8745:FULL:0", "rec": "MISC", "form_id": "000A8745", "edid": "AWMFFDoorComponent", "sub": "FULL", "idx": 0, "src": "Door Component", "dst": "Деталь дверей"}
+{"id": "MISC:0005B6D0:FULL:0", "rec": "MISC", "form_id": "0005B6D0", "edid": "Wrench01", "sub": "FULL", "idx": 0, "src": "Wrench", "dst": "Гайковий ключ"}
+{"id": "MISC:0005B6CE:FULL:0", "rec": "MISC", "form_id": "0005B6CE", "edid": "WhiskeyBottle01Empty01", "sub": "FULL", "idx": 0, "src": "Empty Whisky Bottle", "dst": "Порожня пляшка віскі"}
+{"id": "MISC:0005B6CD:FULL:0", "rec": "MISC", "form_id": "0005B6CD", "edid": "WhiskeyBottle02", "sub": "FULL", "idx": 0, "src": "Large Whiskey Bottle", "dst": "Велика пляшка віскі"}
+{"id": "MISC:0005B6CB:FULL:0", "rec": "MISC", "form_id": "0005B6CB", "edid": "WhetStone01", "sub": "FULL", "idx": 0, "src": "Whet Stone", "dst": "Точильний камінь"}
+{"id": "MISC:0005B6CA:FULL:0", "rec": "MISC", "form_id": "0005B6CA", "edid": "TinCan02", "sub": "FULL", "idx": 0, "src": "Bent Tin Can", "dst": "Зім'ята бляшанка"}
+{"id": "MISC:0005B641:FULL:0", "rec": "MISC", "form_id": "0005B641", "edid": "Spork01", "sub": "FULL", "idx": 0, "src": "Spork", "dst": "Ложковилка"}
+{"id": "MISC:0005B640:FULL:0", "rec": "MISC", "form_id": "0005B640", "edid": "SpoonBig01", "sub": "FULL", "idx": 0, "src": "Big Spoon", "dst": "Велика ложка"}
+{"id": "MISC:0005B63F:FULL:0", "rec": "MISC", "form_id": "0005B63F", "edid": "Plate03", "sub": "FULL", "idx": 0, "src": "Green Plate", "dst": "Зелена тарілка"}
+{"id": "MISC:0005B63E:FULL:0", "rec": "MISC", "form_id": "0005B63E", "edid": "Plate02", "sub": "FULL", "idx": 0, "src": "Red Plate", "dst": "Червона тарілка"}
+{"id": "MISC:0005B63D:FULL:0", "rec": "MISC", "form_id": "0005B63D", "edid": "Plate01", "sub": "FULL", "idx": 0, "src": "White Plate", "dst": "Біла тарілка"}
+{"id": "MISC:0005B63C:FULL:0", "rec": "MISC", "form_id": "0005B63C", "edid": "Pencil01", "sub": "FULL", "idx": 0, "src": "Pencil", "dst": "Олівець"}
+{"id": "MISC:0005B63B:FULL:0", "rec": "MISC", "form_id": "0005B63B", "edid": "Milkbottle01", "sub": "FULL", "idx": 0, "src": "Milk Bottle", "dst": "Пляшка з-під молока"}
+{"id": "MISC:0005B63A:FULL:0", "rec": "MISC", "form_id": "0005B63A", "edid": "Knife02", "sub": "FULL", "idx": 0, "src": "Butter Knife", "dst": "Ніж для масла"}
+{"id": "MISC:0005B639:FULL:0", "rec": "MISC", "form_id": "0005B639", "edid": "Knife01", "sub": "FULL", "idx": 0, "src": "Butter Knife", "dst": "Ніж для масла"}
+{"id": "MISC:0005B638:FULL:0", "rec": "MISC", "form_id": "0005B638", "edid": "Harmonica01", "sub": "FULL", "idx": 0, "src": "Harmonica", "dst": "Губна гармоніка"}
+{"id": "MISC:0005B637:FULL:0", "rec": "MISC", "form_id": "0005B637", "edid": "Hammer01", "sub": "FULL", "idx": 0, "src": "Hammer", "dst": "Молоток"}
+{"id": "MISC:0005B636:FULL:0", "rec": "MISC", "form_id": "0005B636", "edid": "GlassPitcher01", "sub": "FULL", "idx": 0, "src": "Glass Pitcher", "dst": "Скляний глечик"}
+{"id": "MISC:0005B635:FULL:0", "rec": "MISC", "form_id": "0005B635", "edid": "GardenGnomeDestroyed01", "sub": "FULL", "idx": 0, "src": "Damaged Garden Gnome", "dst": "Пошкоджений садовий гном"}
+{"id": "MISC:0005B634:FULL:0", "rec": "MISC", "form_id": "0005B634", "edid": "GardenGnome01", "sub": "FULL", "idx": 0, "src": "Intact Garden Gnome", "dst": "Цілий садовий гном"}
+{"id": "MISC:0005B633:FULL:0", "rec": "MISC", "form_id": "0005B633", "edid": "DrinkingGlass02", "sub": "FULL", "idx": 0, "src": "Drinking Glass", "dst": "Склянка"}
+{"id": "MISC:0005B5A9:FULL:0", "rec": "MISC", "form_id": "0005B5A9", "edid": "MS15SecurityModule", "sub": "FULL", "idx": 0, "src": "Computer Password Module", "dst": "Модуль комп'ютерних паролів"}
+{"id": "MISC:0005B59F:FULL:0", "rec": "MISC", "form_id": "0005B59F", "edid": "DinnerPlate01", "sub": "FULL", "idx": 0, "src": "Dinner Plate", "dst": "Обідня тарілка"}
+{"id": "MISC:0005B52C:FULL:0", "rec": "MISC", "form_id": "0005B52C", "edid": "Cigarette01", "sub": "FULL", "idx": 0, "src": "Cigarette", "dst": "Цигарка"}
+{"id": "MISC:0009AA4E:FULL:0", "rec": "MISC", "form_id": "0009AA4E", "edid": "SodaBottleEmpty01", "sub": "FULL", "idx": 0, "src": "Empty Soda Bottle", "dst": "Порожня пляшка з-під газованки"}
+{"id": "MISC:0009A809:FULL:0", "rec": "MISC", "form_id": "0009A809", "edid": "Chessboard", "sub": "FULL", "idx": 0, "src": "Chessboard", "dst": "Шахівниця"}
+{"id": "MISC:0009A808:FULL:0", "rec": "MISC", "form_id": "0009A808", "edid": "ToasterPrewar", "sub": "FULL", "idx": 0, "src": "Toaster", "dst": "Тостер"}
+{"id": "MISC:0009A807:FULL:0", "rec": "MISC", "form_id": "0009A807", "edid": "ToasterPostwar", "sub": "FULL", "idx": 0, "src": "Toaster", "dst": "Тостер"}
+{"id": "MISC:000943F2:FULL:0", "rec": "MISC", "form_id": "000943F2", "edid": "PreWarBook", "sub": "FULL", "idx": 0, "src": "Pre-War Book", "dst": "Довоєнна книга"}
+{"id": "MISC:0008C219:FULL:0", "rec": "MISC", "form_id": "0008C219", "edid": "CapPresDecWarChinaRolled", "sub": "FULL", "idx": 0, "src": "U.S. Declaration of War on China", "dst": "Оголошення війни Китаю (США)"}
+{"id": "MISC:0008C218:FULL:0", "rec": "MISC", "form_id": "0008C218", "edid": "CapPresDecWarGermanyRolled", "sub": "FULL", "idx": 0, "src": "U.S. Declaration of War on Germany", "dst": "Оголошення війни Німеччині (США)"}
+{"id": "MISC:0008C217:FULL:0", "rec": "MISC", "form_id": "0008C217", "edid": "CapPresMonroeRolled", "sub": "FULL", "idx": 0, "src": "Monroe Doctrine", "dst": "Доктрина Монро"}
+{"id": "MISC:0008C216:FULL:0", "rec": "MISC", "form_id": "0008C216", "edid": "CapPresGettysburgRolled", "sub": "FULL", "idx": 0, "src": "Gettysburg Address", "dst": "Геттісберзька промова"}
+{"id": "MISC:0008C215:FULL:0", "rec": "MISC", "form_id": "0008C215", "edid": "CapPresEmancRolled", "sub": "FULL", "idx": 0, "src": "Emancipation Proclamation", "dst": "Прокламація про звільнення рабів"}
+{"id": "MISC:0008C214:FULL:0", "rec": "MISC", "form_id": "0008C214", "edid": "CapPresConstitutionRolled", "sub": "FULL", "idx": 0, "src": "Constitution of the United States", "dst": "Конституція США"}
+{"id": "MISC:0007CBCC:FULL:0", "rec": "MISC", "form_id": "0007CBCC", "edid": "WoodChipper", "sub": "FULL", "idx": 0, "src": "Wood Chipper", "dst": "Щепоріз"}
+{"id": "MISC:0007C128:FULL:0", "rec": "MISC", "form_id": "0007C128", "edid": "HD00Infirmary", "sub": "FULL", "idx": 0, "src": "House: My First Infirmary", "dst": "Дім: Мій перший медпункт"}
+{"id": "MISC:0007C127:FULL:0", "rec": "MISC", "form_id": "0007C127", "edid": "HD00Lab", "sub": "FULL", "idx": 0, "src": "House: My First Laboratory", "dst": "Дім: Моя перша лабораторія"}
+{"id": "MISC:0007C126:FULL:0", "rec": "MISC", "form_id": "0007C126", "edid": "HD00NukaCola", "sub": "FULL", "idx": 0, "src": "House: Nuka-Cola Machine", "dst": "Дім: Автомат «Нюка-Коли»"}
+{"id": "MISC:0007C125:FULL:0", "rec": "MISC", "form_id": "0007C125", "edid": "HD00Jukebox", "sub": "FULL", "idx": 0, "src": "House: Jukebox", "dst": "Дім: Музичний автомат"}
+{"id": "MISC:0007C124:FULL:0", "rec": "MISC", "form_id": "0007C124", "edid": "HD00RaiderTheme", "sub": "FULL", "idx": 0, "src": "House: Raider Theme", "dst": "Дім: Рейдерська тема"}
+{"id": "MISC:0007C123:FULL:0", "rec": "MISC", "form_id": "0007C123", "edid": "HD00PreWarTheme", "sub": "FULL", "idx": 0, "src": "House: Pre-War Theme", "dst": "Дім: Довоєнна тема"}
+{"id": "MISC:0007C122:FULL:0", "rec": "MISC", "form_id": "0007C122", "edid": "HD00BoSTheme", "sub": "FULL", "idx": 0, "src": "House: Vault Theme", "dst": "Дім: Тема Сховища"}
+{"id": "MISC:0007C121:FULL:0", "rec": "MISC", "form_id": "0007C121", "edid": "HD00ExplorerTheme", "sub": "FULL", "idx": 0, "src": "House: Explorer Theme", "dst": "Дім: Тема дослідника"}
+{"id": "MISC:0007C120:FULL:0", "rec": "MISC", "form_id": "0007C120", "edid": "HD00ScienceTheme", "sub": "FULL", "idx": 0, "src": "House: Scientist Theme", "dst": "Дім: Тема науковця"}
+{"id": "MISC:0007C11D:FULL:0", "rec": "MISC", "form_id": "0007C11D", "edid": "HD00Workbench", "sub": "FULL", "idx": 0, "src": "House: Workbench", "dst": "Дім: Верстак"}
+{"id": "MISC:0006CA30:FULL:0", "rec": "MISC", "form_id": "0006CA30", "edid": "MS03LibraryArchivesHolotape", "sub": "FULL", "idx": 0, "src": "Media Archives Holotape", "dst": "Голодиск медіаархіву"}
+{"id": "MISC:0006CA2F:FULL:0", "rec": "MISC", "form_id": "0006CA2F", "edid": "MS03LibraryCatalogueHolotape", "sub": "FULL", "idx": 0, "src": "Card Catalog Holotape", "dst": "Голодиск каталогу карток"}
+{"id": "MISC:0006C55A:FULL:0", "rec": "MISC", "form_id": "0006C55A", "edid": "RRControlCollar", "sub": "FULL", "idx": 0, "src": "Control Collar", "dst": "Контрольний нашийник"}
+{"id": "MISC:0006B192:FULL:0", "rec": "MISC", "form_id": "0006B192", "edid": "MS15DeclarationRolledForged", "sub": "FULL", "idx": 0, "src": "Forged Declaration", "dst": "Підроблена Декларація"}
+{"id": "MISC:0006AA59:FULL:0", "rec": "MISC", "form_id": "0006AA59", "edid": "MS02AntResin", "sub": "FULL", "idx": 0, "src": "Ant Resin", "dst": "Мурашина смола"}
+{"id": "MISC:000604DE:FULL:0", "rec": "MISC", "form_id": "000604DE", "edid": "Finger", "sub": "FULL", "idx": 0, "src": "Finger", "dst": "Палець"}
+{"id": "MISC:000604DD:FULL:0", "rec": "MISC", "form_id": "000604DD", "edid": "Ear", "sub": "FULL", "idx": 0, "src": "Ear", "dst": "Вухо"}
+{"id": "MISC:0005FAE6:FULL:0", "rec": "MISC", "form_id": "0005FAE6", "edid": "MS08Note", "sub": "FULL", "idx": 0, "src": "Holotape", "dst": "Голодиск"}
+{"id": "MISC:0005F183:FULL:0", "rec": "MISC", "form_id": "0005F183", "edid": "Opthalmoscope", "sub": "FULL", "idx": 0, "src": "Opthalmoscope", "dst": "Офтальмоскоп"}
+{"id": "MISC:0004525A:FULL:0", "rec": "MISC", "form_id": "0004525A", "edid": "MS06DraftPoster", "sub": "FULL", "idx": 0, "src": "Civil War Draft Poster", "dst": "Призовний плакат Громадянської війни"}
+{"id": "MISC:00045258:FULL:0", "rec": "MISC", "form_id": "00045258", "edid": "MS06ActionAbe", "sub": "FULL", "idx": 0, "src": "Action Abe Action Figure", "dst": "Фігурка «Бойовий Ейб»"}
+{"id": "MISC:00045256:FULL:0", "rec": "MISC", "form_id": "00045256", "edid": "MS06AssassinationPoster", "sub": "FULL", "idx": 0, "src": "John Wilkes Booth Wanted Poster", "dst": "Оголошення про розшук Джона Вілкса Бута"}
+{"id": "MISC:00045254:FULL:0", "rec": "MISC", "form_id": "00045254", "edid": "MS06LincolnDiary", "sub": "FULL", "idx": 0, "src": "Lincoln's Diary", "dst": "Щоденник Лінкольна"}
+{"id": "MISC:00045252:FULL:0", "rec": "MISC", "form_id": "00045252", "edid": "MS06Pennies", "sub": "FULL", "idx": 0, "src": "Antique Lincoln Coin Collection", "dst": "Колекція монет Лінкольна"}
+{"id": "MISC:00040D4D:FULL:0", "rec": "MISC", "form_id": "00040D4D", "edid": "MS18FinGeomapper", "sub": "FULL", "idx": 0, "src": "Geomapper Module", "dst": "Модуль геолокації"}
+{"id": "MISC:00038958:FULL:0", "rec": "MISC", "form_id": "00038958", "edid": "BobbleheadUARM", "sub": "FULL", "idx": 0, "src": "Bobblehead - Unarmed", "dst": "Пупс: Без зброї"}
+{"id": "MISC:00038956:FULL:0", "rec": "MISC", "form_id": "00038956", "edid": "BobbleheadSPCH", "sub": "FULL", "idx": 0, "src": "Bobblehead - Speech", "dst": "Пупс: Красномовство"}
+{"id": "MISC:00038955:FULL:0", "rec": "MISC", "form_id": "00038955", "edid": "BobbleheadSNEK", "sub": "FULL", "idx": 0, "src": "Bobblehead - Sneak", "dst": "Пупс: Непомітність"}
+{"id": "MISC:00038954:FULL:0", "rec": "MISC", "form_id": "00038954", "edid": "BobbleheadSGUN", "sub": "FULL", "idx": 0, "src": "Bobblehead - Small Guns", "dst": "Пупс: Легка зброя"}
+{"id": "MISC:00038953:FULL:0", "rec": "MISC", "form_id": "00038953", "edid": "BobbleheadSCNC", "sub": "FULL", "idx": 0, "src": "Bobblehead - Science", "dst": "Пупс: Наука"}
+{"id": "MISC:00038952:FULL:0", "rec": "MISC", "form_id": "00038952", "edid": "BobbleheadREPR", "sub": "FULL", "idx": 0, "src": "Bobblehead - Repair", "dst": "Пупс: Ремонт"}
+{"id": "MISC:00038951:FULL:0", "rec": "MISC", "form_id": "00038951", "edid": "BobbleheadMELE", "sub": "FULL", "idx": 0, "src": "Bobblehead - Melee Weapons", "dst": "Пупс: Холодна зброя"}
+{"id": "MISC:00038950:FULL:0", "rec": "MISC", "form_id": "00038950", "edid": "BobbleheadMEDI", "sub": "FULL", "idx": 0, "src": "Bobblehead - Medicine", "dst": "Пупс: Медицина"}
+{"id": "MISC:00038931:FULL:0", "rec": "MISC", "form_id": "00038931", "edid": "BobbleheadLOCK", "sub": "FULL", "idx": 0, "src": "Bobblehead - Lockpick", "dst": "Пупс: Злом"}
+{"id": "MISC:00038930:FULL:0", "rec": "MISC", "form_id": "00038930", "edid": "BobbleheadEXPL", "sub": "FULL", "idx": 0, "src": "Bobblehead - Explosives", "dst": "Пупс: Вибухівка"}
+{"id": "MISC:0003892F:FULL:0", "rec": "MISC", "form_id": "0003892F", "edid": "BobbleheadERGW", "sub": "FULL", "idx": 0, "src": "Bobblehead - Energy Weapons", "dst": "Пупс: Енергозброя"}
+{"id": "MISC:00038906:FULL:0", "rec": "MISC", "form_id": "00038906", "edid": "BobbleheadBGUN", "sub": "FULL", "idx": 0, "src": "Bobblehead - Big Guns", "dst": "Пупс: Важка зброя"}
+{"id": "MISC:000388F3:FULL:0", "rec": "MISC", "form_id": "000388F3", "edid": "BobbleheadBART", "sub": "FULL", "idx": 0, "src": "Bobblehead - Barter", "dst": "Пупс: Бартер"}
+{"id": "MISC:000388E6:FULL:0", "rec": "MISC", "form_id": "000388E6", "edid": "BobbleheadLUK", "sub": "FULL", "idx": 0, "src": "Bobblehead - Luck", "dst": "Пупс: Удача"}
+{"id": "MISC:000388E5:FULL:0", "rec": "MISC", "form_id": "000388E5", "edid": "BobbleheadAGL", "sub": "FULL", "idx": 0, "src": "Bobblehead - Agility", "dst": "Пупс: Спритність"}
+{"id": "MISC:0003885C:FULL:0", "rec": "MISC", "form_id": "0003885C", "edid": "BobbleheadINT", "sub": "FULL", "idx": 0, "src": "Bobblehead - Intelligence", "dst": "Пупс: Інтелект"}
+{"id": "MISC:00038850:FULL:0", "rec": "MISC", "form_id": "00038850", "edid": "BobbleheadCHA", "sub": "FULL", "idx": 0, "src": "Bobblehead - Charisma", "dst": "Пупс: Харизма"}
+{"id": "MISC:00038834:FULL:0", "rec": "MISC", "form_id": "00038834", "edid": "BobbleheadEND", "sub": "FULL", "idx": 0, "src": "Bobblehead - Endurance", "dst": "Пупс: Витривалість"}
+{"id": "MISC:00038833:FULL:0", "rec": "MISC", "form_id": "00038833", "edid": "BobbleheadPER", "sub": "FULL", "idx": 0, "src": "Bobblehead - Perception", "dst": "Пупс: Сприйняття"}
+{"id": "MISC:00038832:FULL:0", "rec": "MISC", "form_id": "00038832", "edid": "BobbleheadSTR", "sub": "FULL", "idx": 0, "src": "Bobblehead - Strength", "dst": "Пупс: Сила"}
+{"id": "MISC:00025E03:FULL:0", "rec": "MISC", "form_id": "00025E03", "edid": "LawnmowerBlade", "sub": "FULL", "idx": 0, "src": "Lawn Mower Blade", "dst": "Лезо газонокосарки"}
+{"id": "MISC:00022FF0:FULL:0", "rec": "MISC", "form_id": "00022FF0", "edid": "MS13CollarMiscObj", "sub": "FULL", "idx": 0, "src": "Slave Collar", "dst": "Нашийник раба"}
+{"id": "MISC:0003D34D:FULL:0", "rec": "MISC", "form_id": "0003D34D", "edid": "MQ08GECK", "sub": "FULL", "idx": 0, "src": "G.E.C.K.", "dst": "Г.Е.К.К."}
+{"id": "MISC:0003BD33:FULL:0", "rec": "MISC", "form_id": "0003BD33", "edid": "MQ09FEVVial", "sub": "FULL", "idx": 0, "src": "Modified FEV Virus", "dst": "Модифікований вірус ВРЕ"}
+{"id": "MISC:0003A73A:FULL:0", "rec": "MISC", "form_id": "0003A73A", "edid": "MedicalBraceNew", "sub": "FULL", "idx": 0, "src": "Medical Brace", "dst": "Медичний фіксатор"}
+{"id": "MISC:0003713C:FULL:0", "rec": "MISC", "form_id": "0003713C", "edid": "FollowersCharonContract", "sub": "FULL", "idx": 0, "src": "Charon's Employment Contract", "dst": "Трудовий контракт Харона"}
+{"id": "MISC:000340BC:FULL:0", "rec": "MISC", "form_id": "000340BC", "edid": "Spoon01", "sub": "FULL", "idx": 0, "src": "Metal Spoon", "dst": "Металева ложка"}
+{"id": "MISC:000340BB:FULL:0", "rec": "MISC", "form_id": "000340BB", "edid": "Spatula01", "sub": "FULL", "idx": 0, "src": "Spatula", "dst": "Лопатка"}
+{"id": "MISC:000340B5:FULL:0", "rec": "MISC", "form_id": "000340B5", "edid": "ShotGlass01", "sub": "FULL", "idx": 0, "src": "Shot glass", "dst": "Чарка"}
+{"id": "MISC:000340AD:FULL:0", "rec": "MISC", "form_id": "000340AD", "edid": "Rake", "sub": "FULL", "idx": 0, "src": "Rake", "dst": "Граблі"}
+{"id": "MISC:000340A7:FULL:0", "rec": "MISC", "form_id": "000340A7", "edid": "PotCookingMetal", "sub": "FULL", "idx": 0, "src": "Metal Cooking Pot", "dst": "Металева каструля"}
+{"id": "MISC:000340A4:FULL:0", "rec": "MISC", "form_id": "000340A4", "edid": "Plunger", "sub": "FULL", "idx": 0, "src": "Plunger", "dst": "Вантуз"}
+{"id": "MISC:000340A0:FULL:0", "rec": "MISC", "form_id": "000340A0", "edid": "PlateDinnerCeramic", "sub": "FULL", "idx": 0, "src": "Ceramic Dinner Plate", "dst": "Керамічна обідня тарілка"}
+{"id": "MISC:0003409D:FULL:0", "rec": "MISC", "form_id": "0003409D", "edid": "Paperweight", "sub": "FULL", "idx": 0, "src": "Paperweight", "dst": "Прес-пап'є"}
+{"id": "MISC:0003409C:FULL:0", "rec": "MISC", "form_id": "0003409C", "edid": "PanCookingMetal", "sub": "FULL", "idx": 0, "src": "Metal Cooking Pan", "dst": "Металева сковорода"}
+{"id": "MISC:00034088:FULL:0", "rec": "MISC", "form_id": "00034088", "edid": "Iron", "sub": "FULL", "idx": 0, "src": "Iron", "dst": "Праска"}
+{"id": "MISC:0003407B:FULL:0", "rec": "MISC", "form_id": "0003407B", "edid": "DrinkingGlass01", "sub": "FULL", "idx": 0, "src": "Cup", "dst": "Горнятко"}
+{"id": "MISC:0003407A:FULL:0", "rec": "MISC", "form_id": "0003407A", "edid": "GnomeGarden", "sub": "FULL", "idx": 0, "src": "Garden Gnome", "dst": "Садовий гном"}
+{"id": "MISC:00034078:FULL:0", "rec": "MISC", "form_id": "00034078", "edid": "Fork01", "sub": "FULL", "idx": 0, "src": "Fork", "dst": "Виделка"}
+{"id": "MISC:00034070:FULL:0", "rec": "MISC", "form_id": "00034070", "edid": "BowlDog", "sub": "FULL", "idx": 0, "src": "Dog Bowl", "dst": "Собача миска"}
+{"id": "MISC:0003406F:FULL:0", "rec": "MISC", "form_id": "0003406F", "edid": "BoxDetergent", "sub": "FULL", "idx": 0, "src": "Box of Detergent", "dst": "Коробка прального порошку"}
+{"id": "MISC:0003406E:FULL:0", "rec": "MISC", "form_id": "0003406E", "edid": "BoardCutting", "sub": "FULL", "idx": 0, "src": "Cutting Board", "dst": "Обробна дошка"}
+{"id": "MISC:0003406C:FULL:0", "rec": "MISC", "form_id": "0003406C", "edid": "CoffeeMug01", "sub": "FULL", "idx": 0, "src": "Coffee Mug", "dst": "Кухоль для кави"}
+{"id": "MISC:00034069:FULL:0", "rec": "MISC", "form_id": "00034069", "edid": "CigarettePack", "sub": "FULL", "idx": 0, "src": "Pack of Cigarettes", "dst": "Пачка цигарок"}
+{"id": "MISC:00034068:FULL:0", "rec": "MISC", "form_id": "00034068", "edid": "CigaretteCarton", "sub": "FULL", "idx": 0, "src": "Carton of Cigarettes", "dst": "Блок цигарок"}
+{"id": "MISC:00034067:FULL:0", "rec": "MISC", "form_id": "00034067", "edid": "PrewarMoney", "sub": "FULL", "idx": 0, "src": "Pre-war Money", "dst": "Довоєнні гроші"}
+{"id": "MISC:00034062:FULL:0", "rec": "MISC", "form_id": "00034062", "edid": "Camera", "sub": "FULL", "idx": 0, "src": "Camera", "dst": "Фотоапарат"}
+{"id": "MISC:0003405E:FULL:0", "rec": "MISC", "form_id": "0003405E", "edid": "SkullBrahmin", "sub": "FULL", "idx": 0, "src": "Brahmin Skull", "dst": "Череп браміна"}
+{"id": "MISC:00034057:FULL:0", "rec": "MISC", "form_id": "00034057", "edid": "Ashtray", "sub": "FULL", "idx": 0, "src": "Ashtray", "dst": "Попільничка"}
+{"id": "MISC:00033BC6:FULL:0", "rec": "MISC", "form_id": "00033BC6", "edid": "FissionBattery", "sub": "FULL", "idx": 0, "src": "Fission Battery", "dst": "Ядерна батарея"}
+{"id": "MISC:00031944:FULL:0", "rec": "MISC", "form_id": "00031944", "edid": "SpareParts", "sub": "FULL", "idx": 0, "src": "Scrap Metal", "dst": "Металобрухт"}
+{"id": "MISC:00030663:FULL:0", "rec": "MISC", "form_id": "00030663", "edid": "MS03Observer", "sub": "FULL", "idx": 0, "src": "Observer", "dst": "Спостерігач"}
+{"id": "MISC:0002EDFB:FULL:0", "rec": "MISC", "form_id": "0002EDFB", "edid": "MS01Lucky8ball", "sub": "FULL", "idx": 0, "src": "Lucky 8 Ball", "dst": "Щаслива куля-вісімка"}
+{"id": "MISC:0002D3B4:FULL:0", "rec": "MISC", "form_id": "0002D3B4", "edid": "MS03TelemetryUnit", "sub": "FULL", "idx": 0, "src": "RobCo Processor Widget", "dst": "Процесорний модуль RobCo"}
+{"id": "MISC:0002D3B3:FULL:0", "rec": "MISC", "form_id": "0002D3B3", "edid": "MS03HistoryHolotape", "sub": "FULL", "idx": 0, "src": "Rivet City Historical Record", "dst": "Історичний запис Рівет-Сіті"}
+{"id": "MISC:0002D3A5:FULL:0", "rec": "MISC", "form_id": "0002D3A5", "edid": "MS03Sanitizer", "sub": "FULL", "idx": 0, "src": "Food Sanitizer", "dst": "Знезаражувач їжі"}
+{"id": "MISC:0002C5F6:FULL:0", "rec": "MISC", "form_id": "0002C5F6", "edid": "poolTriangle", "sub": "FULL", "idx": 0, "src": "Triangle", "dst": "Більярдний трикутник"}
+{"id": "MISC:0002B41F:FULL:0", "rec": "MISC", "form_id": "0002B41F", "edid": "poolcueball", "sub": "FULL", "idx": 0, "src": "Cue Ball", "dst": "Більярдний биток"}
+{"id": "MISC:0002B41D:FULL:0", "rec": "MISC", "form_id": "0002B41D", "edid": "pool13ball", "sub": "FULL", "idx": 0, "src": "13 Ball", "dst": "Куля №13"}
+{"id": "MISC:0002B41B:FULL:0", "rec": "MISC", "form_id": "0002B41B", "edid": "pool10ball", "sub": "FULL", "idx": 0, "src": "10 Ball", "dst": "Куля №10"}
+{"id": "MISC:0002B419:FULL:0", "rec": "MISC", "form_id": "0002B419", "edid": "pool8ball", "sub": "FULL", "idx": 0, "src": "8 Ball", "dst": "Куля №8"}
+{"id": "MISC:0002B417:FULL:0", "rec": "MISC", "form_id": "0002B417", "edid": "pool5ball", "sub": "FULL", "idx": 0, "src": "5 Ball", "dst": "Куля №5"}
+{"id": "MISC:0002B415:FULL:0", "rec": "MISC", "form_id": "0002B415", "edid": "pool2ball", "sub": "FULL", "idx": 0, "src": "2 Ball", "dst": "Куля №2"}
+{"id": "MISC:0002B412:FULL:0", "rec": "MISC", "form_id": "0002B412", "edid": "PoolBall", "sub": "FULL", "idx": 0, "src": "Pool Ball", "dst": "Більярдна куля"}
+{"id": "MISC:0002B410:FULL:0", "rec": "MISC", "form_id": "0002B410", "edid": "BaseballGlove", "sub": "FULL", "idx": 0, "src": "Baseball Glove", "dst": "Бейсбольна рукавичка"}
+{"id": "MISC:0002B40E:FULL:0", "rec": "MISC", "form_id": "0002B40E", "edid": "Basketball", "sub": "FULL", "idx": 0, "src": "Basketball", "dst": "Баскетбольний м'яч"}
+{"id": "MISC:0002B40B:FULL:0", "rec": "MISC", "form_id": "0002B40B", "edid": "Baseball01", "sub": "FULL", "idx": 0, "src": "Baseball", "dst": "Бейсбольний м'яч"}
+{"id": "MISC:00029171:FULL:0", "rec": "MISC", "form_id": "00029171", "edid": "NukaTruck", "sub": "FULL", "idx": 0, "src": "Nuka-Cola Truck", "dst": "Вантажівка «Нюка-Коли»"}
+{"id": "MISC:000296C0:FULL:0", "rec": "MISC", "form_id": "000296C0", "edid": "MQ04Brochure", "sub": "FULL", "idx": 0, "src": "Military School Brochure", "dst": "Брошура військової школи"}
+{"id": "MISC:0002920F:FULL:0", "rec": "MISC", "form_id": "0002920F", "edid": "MetroTicket", "sub": "FULL", "idx": 0, "src": "Metro Ticket", "dst": "Квиток на метро"}
+{"id": "MISC:000291D7:FULL:0", "rec": "MISC", "form_id": "000291D7", "edid": "MQ04Chandelier", "sub": "FULL", "idx": 0, "src": "Chandelier", "dst": "Люстра"}
+{"id": "MISC:00028EE9:FULL:0", "rec": "MISC", "form_id": "00028EE9", "edid": "MS06Poster", "sub": "FULL", "idx": 0, "src": "Lincoln Memorial Poster", "dst": "Плакат Меморіалу Лінкольна"}
+{"id": "MISC:00028EE6:FULL:0", "rec": "MISC", "form_id": "00028EE6", "edid": "MS06Recording", "sub": "FULL", "idx": 0, "src": "Lincoln's Voice", "dst": "Голос Лінкольна"}
+{"id": "MISC:00028706:FULL:0", "rec": "MISC", "form_id": "00028706", "edid": "PassCardBlue", "sub": "FULL", "idx": 0, "src": "Blue Pass Card", "dst": "Синя перепустка"}
+{"id": "MISC:00028704:FULL:0", "rec": "MISC", "form_id": "00028704", "edid": "PassCardRed", "sub": "FULL", "idx": 0, "src": "Red Pass Card", "dst": "Червона перепустка"}
+{"id": "MISC:000285F8:FULL:0", "rec": "MISC", "form_id": "000285F8", "edid": "MQ04RollerSkate", "sub": "FULL", "idx": 0, "src": "Rollerskate", "dst": "Роликовий коник"}
+{"id": "MISC:000270F0:FULL:0", "rec": "MISC", "form_id": "000270F0", "edid": "MQ04Undies", "sub": "FULL", "idx": 0, "src": "Lacy Underwear", "dst": "Мереживна білизна"}
+{"id": "MISC:00025238:FULL:0", "rec": "MISC", "form_id": "00025238", "edid": "Clipboard02", "sub": "FULL", "idx": 0, "src": "Clipboard", "dst": "Планшет"}
+{"id": "MISC:00025237:FULL:0", "rec": "MISC", "form_id": "00025237", "edid": "Clipboard03", "sub": "FULL", "idx": 0, "src": "Earnings Clipboard", "dst": "Планшет прибутків"}
+{"id": "MISC:00025236:FULL:0", "rec": "MISC", "form_id": "00025236", "edid": "Clipboard04", "sub": "FULL", "idx": 0, "src": "Finance Clipboard", "dst": "Фінансовий планшет"}
+{"id": "MISC:00025235:FULL:0", "rec": "MISC", "form_id": "00025235", "edid": "Clipboard01", "sub": "FULL", "idx": 0, "src": "Medical Clipboard", "dst": "Медичний планшет"}
+{"id": "MISC:000250A8:FULL:0", "rec": "MISC", "form_id": "000250A8", "edid": "SurgicalSyringe01", "sub": "FULL", "idx": 0, "src": "Empty Syringe", "dst": "Порожній шприц"}
+{"id": "MISC:000250A7:FULL:0", "rec": "MISC", "form_id": "000250A7", "edid": "SurgicalForceps01", "sub": "FULL", "idx": 0, "src": "Forceps", "dst": "Затискач"}
+{"id": "MISC:000250A6:FULL:0", "rec": "MISC", "form_id": "000250A6", "edid": "SurgicalTweasers01", "sub": "FULL", "idx": 0, "src": "Tweezers", "dst": "Пінцет"}
+{"id": "MISC:000250A5:FULL:0", "rec": "MISC", "form_id": "000250A5", "edid": "SurgicalScalpel01", "sub": "FULL", "idx": 0, "src": "Scalpel", "dst": "Скальпель"}
+{"id": "MISC:000250A4:FULL:0", "rec": "MISC", "form_id": "000250A4", "edid": "SurgicalScissors01", "sub": "FULL", "idx": 0, "src": "Scissors", "dst": "Ножиці"}
+{"id": "MISC:000250A3:FULL:0", "rec": "MISC", "form_id": "000250A3", "edid": "SurgicalBonesaw01", "sub": "FULL", "idx": 0, "src": "Bonesaw", "dst": "Хірургічна пилка"}
+{"id": "MISC:0002393C:FULL:0", "rec": "MISC", "form_id": "0002393C", "edid": "MQ02VirgoIIDish", "sub": "FULL", "idx": 0, "src": "Virgo II Dish", "dst": "Антена «Діва II»"}
+{"id": "MISC:0001EDC5:FULL:0", "rec": "MISC", "form_id": "0001EDC5", "edid": "FFDCBrotherhoodDogtag", "sub": "FULL", "idx": 0, "src": "Brotherhood of Steel Holotag", "dst": "Голожетон Братства Сталі"}
+{"id": "MISC:00022419:FULL:0", "rec": "MISC", "form_id": "00022419", "edid": "MS15MuseumToken", "sub": "FULL", "idx": 0, "src": "Museum Token", "dst": "Музейний жетон"}
+{"id": "MISC:00022113:FULL:0", "rec": "MISC", "form_id": "00022113", "edid": "PressureCooker", "sub": "FULL", "idx": 0, "src": "Pressure Cooker", "dst": "Скороварка"}
+{"id": "MISC:00022112:FULL:0", "rec": "MISC", "form_id": "00022112", "edid": "SteamGaugeAssembly", "sub": "FULL", "idx": 0, "src": "Steam Gauge Assembly", "dst": "Манометр пари"}
+{"id": "MISC:00022111:FULL:0", "rec": "MISC", "form_id": "00022111", "edid": "SurgicalTubing", "sub": "FULL", "idx": 0, "src": "Surgical Tubing", "dst": "Хірургічна трубка"}
+{"id": "MISC:00022110:FULL:0", "rec": "MISC", "form_id": "00022110", "edid": "ToyCar", "sub": "FULL", "idx": 0, "src": "Toy Car", "dst": "Іграшкова машинка"}
+{"id": "MISC:0002210F:FULL:0", "rec": "MISC", "form_id": "0002210F", "edid": "RadscorpionPoisonGland", "sub": "FULL", "idx": 0, "src": "Radscorpion Poison Gland", "dst": "Отруйна залоза радскорпіона"}
+{"id": "MISC:0002210E:FULL:0", "rec": "MISC", "form_id": "0002210E", "edid": "PaintGun", "sub": "FULL", "idx": 0, "src": "Paint Gun", "dst": "Фарбопульт"}
+{"id": "MISC:0002210D:FULL:0", "rec": "MISC", "form_id": "0002210D", "edid": "MedicalBrace", "sub": "FULL", "idx": 0, "src": "Medical Brace", "dst": "Медичний фіксатор"}
+{"id": "MISC:0002210C:FULL:0", "rec": "MISC", "form_id": "0002210C", "edid": "LeatherBelt", "sub": "FULL", "idx": 0, "src": "Leather Belt", "dst": "Шкіряний ремінь"}
+{"id": "MISC:0002210B:FULL:0", "rec": "MISC", "form_id": "0002210B", "edid": "DeathclawHand", "sub": "FULL", "idx": 0, "src": "Deathclaw Hand", "dst": "Лапа кігтя смерті"}
+{"id": "MISC:0002210A:FULL:0", "rec": "MISC", "form_id": "0002210A", "edid": "WonderGlue", "sub": "FULL", "idx": 0, "src": "Wonderglue", "dst": "Диво-клей"}
+{"id": "MISC:00022109:FULL:0", "rec": "MISC", "form_id": "00022109", "edid": "SensorModule", "sub": "FULL", "idx": 0, "src": "Sensor Module", "dst": "Модуль сенсора"}
+{"id": "MISC:00022108:FULL:0", "rec": "MISC", "form_id": "00022108", "edid": "CherryBomb", "sub": "FULL", "idx": 0, "src": "Cherry Bomb", "dst": "Петарда «Вишенька»"}
+{"id": "MISC:00022107:FULL:0", "rec": "MISC", "form_id": "00022107", "edid": "Lunchbox", "sub": "FULL", "idx": 0, "src": "Lunchbox", "dst": "Ланчбокс"}
+{"id": "MISC:00022106:FULL:0", "rec": "MISC", "form_id": "00022106", "edid": "AbraxoCleaner", "sub": "FULL", "idx": 0, "src": "Abraxo Cleaner", "dst": "Очисник «Абраксо»"}
+{"id": "MISC:00022105:FULL:0", "rec": "MISC", "form_id": "00022105", "edid": "Turpentine", "sub": "FULL", "idx": 0, "src": "Turpentine", "dst": "Скипидар"}
+{"id": "MISC:00022104:FULL:0", "rec": "MISC", "form_id": "00022104", "edid": "TinCan01", "sub": "FULL", "idx": 0, "src": "Tin Can", "dst": "Бляшанка"}
+{"id": "MISC:00022103:FULL:0", "rec": "MISC", "form_id": "00022103", "edid": "NukaColaBottle", "sub": "FULL", "idx": 0, "src": "Empty Nuka-Cola Bottle", "dst": "Порожня пляшка «Нюка-Коли»"}
+{"id": "MISC:00022102:FULL:0", "rec": "MISC", "form_id": "00022102", "edid": "Conductor", "sub": "FULL", "idx": 0, "src": "Conductor", "dst": "Провідник"}
+{"id": "MISC:00022101:FULL:0", "rec": "MISC", "form_id": "00022101", "edid": "FirehoseNozzle", "sub": "FULL", "idx": 0, "src": "Firehose Nozzle", "dst": "Пожежний брандспойт"}
+{"id": "MISC:00022100:FULL:0", "rec": "MISC", "form_id": "00022100", "edid": "LeafBlower", "sub": "FULL", "idx": 0, "src": "Leaf Blower", "dst": "Повітродувка"}
+{"id": "MISC:000220FF:FULL:0", "rec": "MISC", "form_id": "000220FF", "edid": "VacuumCleaner", "sub": "FULL", "idx": 0, "src": "Vacuum Cleaner", "dst": "Пилосос"}
+{"id": "MISC:000220FE:FULL:0", "rec": "MISC", "form_id": "000220FE", "edid": "MotorcycleHandbrake", "sub": "FULL", "idx": 0, "src": "Motorcycle Handbrake", "dst": "Мотоциклетне гальмо"}
+{"id": "MISC:000220FC:FULL:0", "rec": "MISC", "form_id": "000220FC", "edid": "PilotLight", "sub": "FULL", "idx": 0, "src": "Pilot Light", "dst": "Запальник"}
+{"id": "MISC:000220FB:FULL:0", "rec": "MISC", "form_id": "000220FB", "edid": "MotorcycleGasTank", "sub": "FULL", "idx": 0, "src": "Motorcycle Gas Tank", "dst": "Бензобак мотоцикла"}
+{"id": "MISC:00003AA2:FULL:0", "rec": "MISC", "form_id": "00003AA2", "edid": "MS15Ink", "sub": "FULL", "idx": 0, "src": "Ink Container", "dst": "Флакон чорнила"}
+{"id": "MISC:00003A82:FULL:0", "rec": "MISC", "form_id": "00003A82", "edid": "MS15BillofRightsRolled", "sub": "FULL", "idx": 0, "src": "Bill of Rights", "dst": "Білль про права"}
+{"id": "MISC:00003A80:FULL:0", "rec": "MISC", "form_id": "00003A80", "edid": "MS15MagnaCartaRolled", "sub": "FULL", "idx": 0, "src": "Magna Carta", "dst": "Велика хартія вольностей"}
+{"id": "MISC:00003A7F:FULL:0", "rec": "MISC", "form_id": "00003A7F", "edid": "MS15DeclarationRolled", "sub": "FULL", "idx": 0, "src": "Declaration of Independence", "dst": "Декларація незалежності"}
+{"id": "MISC:0001F21F:FULL:0", "rec": "MISC", "form_id": "0001F21F", "edid": "TeddyBear01", "sub": "FULL", "idx": 0, "src": "Teddy Bear", "dst": "Плюшевий ведмедик"}
+{"id": "MISC:0001CFAF:FULL:0", "rec": "MISC", "form_id": "0001CFAF", "edid": "MS09VancesProposal", "sub": "FULL", "idx": 0, "src": "Vance's Proposal", "dst": "Пропозиція Венса"}
+{"id": "MISC:0001A168:FULL:0", "rec": "MISC", "form_id": "0001A168", "edid": "MQ05Fuse", "sub": "FULL", "idx": 0, "src": "Fuse", "dst": "Запобіжник"}
+{"id": "MISC:0001890A:FULL:0", "rec": "MISC", "form_id": "0001890A", "edid": "MS09SealedEnvelope", "sub": "FULL", "idx": 0, "src": "Lucy's Sealed Envelope", "dst": "Запечатаний конверт Люсі"}
+{"id": "MISC:000151DB:FULL:0", "rec": "MISC", "form_id": "000151DB", "edid": "BrassLanternPasswordAdder", "sub": "FULL", "idx": 0, "src": "Crumpled Note", "dst": "Зім'ята записка"}
+{"id": "MISC:00014F81:FULL:0", "rec": "MISC", "form_id": "00014F81", "edid": "FusionPulseCharge", "sub": "FULL", "idx": 0, "src": "Fusion Pulse Charge", "dst": "Термоядерний імпульсний заряд"}
+{"id": "MISC:0000000A:FULL:0", "rec": "MISC", "form_id": "0000000A", "edid": "Lockpick", "sub": "FULL", "idx": 0, "src": "Bobby Pin", "dst": "Шпилька"}
+{"id": "MISC:0000000F:FULL:0", "rec": "MISC", "form_id": "0000000F", "edid": "Caps001", "sub": "FULL", "idx": 0, "src": "Bottle Cap", "dst": "Кришка"}
+{"id": "KEYM:0007CF72:FULL:0", "rec": "KEYM", "form_id": "0007CF72", "edid": "TenpennyResidentKey", "sub": "FULL", "idx": 0, "src": "Tenpenny Resident's Key", "dst": "Ключ мешканця Тенпенні-Тауер"}
+{"id": "KEYM:0007CF64:FULL:0", "rec": "KEYM", "form_id": "0007CF64", "edid": "VeraWeatherlyRoomKey", "sub": "FULL", "idx": 0, "src": "Vera Weatherly's Room Key", "dst": "Ключ від кімнати Віри Везерлі"}
+{"id": "KEYM:0007CF5E:FULL:0", "rec": "KEYM", "form_id": "0007CF5E", "edid": "DoctorPrestonRoomKey", "sub": "FULL", "idx": 0, "src": "Dr. Preston's Room Key", "dst": "Ключ від кімнати д-ра Престона"}
+{"id": "KEYM:0007CF5D:FULL:0", "rec": "KEYM", "form_id": "0007CF5D", "edid": "FlakShrapnelRoomKey", "sub": "FULL", "idx": 0, "src": "Flak and Shrapnel's Room Key", "dst": "Ключ від кімнати Флака й Шрапнеля"}
+{"id": "KEYM:0007CF5C:FULL:0", "rec": "KEYM", "form_id": "0007CF5C", "edid": "BannonRoomKey", "sub": "FULL", "idx": 0, "src": "Bannon's Room Key", "dst": "Ключ від кімнати Беннона"}
+{"id": "KEYM:0007CF3C:FULL:0", "rec": "KEYM", "form_id": "0007CF3C", "edid": "StaleyRoomKey", "sub": "FULL", "idx": 0, "src": "Staley's Room Key", "dst": "Ключ від кімнати Стейлі"}
+{"id": "KEYM:0007CF0A:FULL:0", "rec": "KEYM", "form_id": "0007CF0A", "edid": "CantelliRoomKey", "sub": "FULL", "idx": 0, "src": "Cantelli's Room Key", "dst": "Ключ від кімнати Кантеллі"}
+{"id": "KEYM:0007CE57:FULL:0", "rec": "KEYM", "form_id": "0007CE57", "edid": "SeagraveHolmesRoomKey", "sub": "FULL", "idx": 0, "src": "Seagrave Holme's Room Key", "dst": "Ключ від кімнати Сігрейва Голмса"}
+{"id": "KEYM:000747D4:FULL:0", "rec": "KEYM", "form_id": "000747D4", "edid": "AllistairTenpennySuiteKey", "sub": "FULL", "idx": 0, "src": "Allistair Tenpenny's Suite Key", "dst": "Ключ від люксу Аллістера Тенпенні"}
+{"id": "KEYM:00071F01:FULL:0", "rec": "KEYM", "form_id": "00071F01", "edid": "MQ02LootStashKey", "sub": "FULL", "idx": 0, "src": "Weapons Cache Key", "dst": "Ключ від схованки зі зброєю"}
+{"id": "KEYM:0007087B:FULL:0", "rec": "KEYM", "form_id": "0007087B", "edid": "MS09VanceSwordCabinetKey", "sub": "FULL", "idx": 0, "src": "Vance's Sword Cabinet Key", "dst": "Ключ від вітрини з мечем Венса"}
+{"id": "KEYM:0007086F:FULL:0", "rec": "KEYM", "form_id": "0007086F", "edid": "WilliamBrandiceKey", "sub": "FULL", "idx": 0, "src": "William Brandice's Key", "dst": "Ключ Вільяма Брендайса"}
+{"id": "KEYM:00060C6D:FULL:0", "rec": "KEYM", "form_id": "00060C6D", "edid": "FFEU16Key", "sub": "FULL", "idx": 0, "src": "John's Key", "dst": "Ключ Джона"}
+{"id": "KEYM:0005729F:FULL:0", "rec": "KEYM", "form_id": "0005729F", "edid": "GrandmaSparkleVendorKey", "sub": "FULL", "idx": 0, "src": "Key to Grandma Sparkle's Fridge", "dst": "Ключ від холодильника бабці Спаркл"}
+{"id": "KEYM:0005688C:FULL:0", "rec": "KEYM", "form_id": "0005688C", "edid": "CG04StanleyKey", "sub": "FULL", "idx": 0, "src": "Vault 101 Utility Key", "dst": "Технічний ключ Сховища 101"}
+{"id": "KEYM:00052BA6:FULL:0", "rec": "KEYM", "form_id": "00052BA6", "edid": "MichaelMastersVendorKey", "sub": "FULL", "idx": 0, "src": "Michael Masters's Inventory Key", "dst": "Ключ від товарів Майкла Мастерса"}
+{"id": "KEYM:00052BA5:FULL:0", "rec": "KEYM", "form_id": "00052BA5", "edid": "BessieLynnVendorKey", "sub": "FULL", "idx": 0, "src": "Bessie Lynn's Inventory Key", "dst": "Ключ від товарів Бессі Лінн"}
+{"id": "KEYM:00051DB6:FULL:0", "rec": "KEYM", "form_id": "00051DB6", "edid": "FFWasteCaptainsKey", "sub": "FULL", "idx": 0, "src": "Captain's Key", "dst": "Ключ капітана"}
+{"id": "KEYM:0004589B:FULL:0", "rec": "KEYM", "form_id": "0004589B", "edid": "ScavengerBarnKey", "sub": "FULL", "idx": 0, "src": "Scavenger's Key", "dst": "Ключ збирача"}
+{"id": "KEYM:0001DD0F:FULL:0", "rec": "KEYM", "form_id": "0001DD0F", "edid": "FFWaste04DriverKey", "sub": "FULL", "idx": 0, "src": "Driver's Key", "dst": "Ключ водія"}
+{"id": "KEYM:000CB596:FULL:0", "rec": "KEYM", "form_id": "000CB596", "edid": "MS18MasterMedsKey", "sub": "FULL", "idx": 0, "src": "OLH Master Meds Key", "dst": "Головний ключ від ліків ЛБД"}
+{"id": "KEYM:000CB58F:FULL:0", "rec": "KEYM", "form_id": "000CB58F", "edid": "MS18StatesmanSafeKey", "sub": "FULL", "idx": 0, "src": "Key to Statesman Safe", "dst": "Ключ від сейфа «Стейтсмен»"}
+{"id": "KEYM:000CB55D:FULL:0", "rec": "KEYM", "form_id": "000CB55D", "edid": "BethRuinsSafeKey", "sub": "FULL", "idx": 0, "src": "Safe Key", "dst": "Ключ від сейфа"}
+{"id": "KEYM:000CAE02:FULL:0", "rec": "KEYM", "form_id": "000CAE02", "edid": "ChiefGustavoVendorKey", "sub": "FULL", "idx": 0, "src": "Tenpenny Armament Key", "dst": "Ключ від зброярні Тенпенні"}
+{"id": "KEYM:000CADD9:FULL:0", "rec": "KEYM", "form_id": "000CADD9", "edid": "MS05ResearchSafeKey", "sub": "FULL", "idx": 0, "src": "Research Dept. Safe Key", "dst": "Ключ від сейфа відділу досліджень"}
+{"id": "KEYM:000C9CF7:FULL:0", "rec": "KEYM", "form_id": "000C9CF7", "edid": "MS09MurphysLockerKey", "sub": "FULL", "idx": 0, "src": "Murphy's Footlocker Key", "dst": "Ключ від скриньки Мерфі"}
+{"id": "KEYM:000C9520:FULL:0", "rec": "KEYM", "form_id": "000C9520", "edid": "DukovHouseKey", "sub": "FULL", "idx": 0, "src": "Dukov's House Key", "dst": "Ключ від будинку Дукова"}
+{"id": "KEYM:000C8E0B:FULL:0", "rec": "KEYM", "form_id": "000C8E0B", "edid": "MS04GradysSafeKey", "sub": "FULL", "idx": 0, "src": "Grady's Safe Key", "dst": "Ключ від сейфа Ґрейді"}
+{"id": "KEYM:000C8592:FULL:0", "rec": "KEYM", "form_id": "000C8592", "edid": "MQ02GunKey", "sub": "FULL", "idx": 0, "src": "Gun Locker Key", "dst": "Ключ від збройової шафи"}
+{"id": "KEYM:000C71E2:FULL:0", "rec": "KEYM", "form_id": "000C71E2", "edid": "RedRacerSurgeonsKey", "sub": "FULL", "idx": 0, "src": "The Surgeon's Key", "dst": "Ключ Хірурга"}
+{"id": "KEYM:000BE3DB:FULL:0", "rec": "KEYM", "form_id": "000BE3DB", "edid": "LeoStahlDrugsVendorKey", "sub": "FULL", "idx": 0, "src": "Leo's Stash Key", "dst": "Ключ від схованки Лео"}
+{"id": "KEYM:000BD6B0:FULL:0", "rec": "KEYM", "form_id": "000BD6B0", "edid": "DashwoodSafeKey", "sub": "FULL", "idx": 0, "src": "Dashwood's Safe Key", "dst": "Ключ від сейфа Дешвуда"}
+{"id": "KEYM:000A35DB:FULL:0", "rec": "KEYM", "form_id": "000A35DB", "edid": "AntAgonizerLairKey", "sub": "FULL", "idx": 0, "src": "AntAgonizer Lair Key", "dst": "Ключ від лігва Антагоністки"}
+{"id": "KEYM:0008933D:FULL:0", "rec": "KEYM", "form_id": "0008933D", "edid": "EclairVendorKey", "sub": "FULL", "idx": 0, "src": "Eclair's Cooler Key", "dst": "Ключ від холодильника Еклера"}
+{"id": "KEYM:00074D55:FULL:0", "rec": "KEYM", "form_id": "00074D55", "edid": "Vault106MasterKey", "sub": "FULL", "idx": 0, "src": "Vault 106 Master Key", "dst": "Головний ключ Сховища 106"}
+{"id": "KEYM:0006EBE4:FULL:0", "rec": "KEYM", "form_id": "0006EBE4", "edid": "GibsonHouseKey", "sub": "FULL", "idx": 0, "src": "Gibson's Key", "dst": "Ключ Ґібсона"}
+{"id": "KEYM:0005C6CF:FULL:0", "rec": "KEYM", "form_id": "0005C6CF", "edid": "MS10OasisMasterKey", "sub": "FULL", "idx": 0, "src": "Key to Oasis", "dst": "Ключ від Оазису"}
+{"id": "KEYM:00054E9E:FULL:0", "rec": "KEYM", "form_id": "00054E9E", "edid": "FriendshipFFGateKey", "sub": "FULL", "idx": 0, "src": "Metro Utility Gate Key", "dst": "Ключ від техворіт метро"}
+{"id": "KEYM:0004BDAC:FULL:0", "rec": "KEYM", "form_id": "0004BDAC", "edid": "PharmacyKey", "sub": "FULL", "idx": 0, "src": "Super-Duper Pharmacy Key", "dst": "Ключ від аптеки «Супер-Дупер»"}
+{"id": "KEYM:00039265:FULL:0", "rec": "KEYM", "form_id": "00039265", "edid": "RadioCache06KeyCard", "sub": "FULL", "idx": 0, "src": "Encryption Key", "dst": "Ключ шифрування"}
+{"id": "KEYM:0001C2A1:FULL:0", "rec": "KEYM", "form_id": "0001C2A1", "edid": "CutterVendorKey", "sub": "FULL", "idx": 0, "src": "Cutter's Medical Supply Key", "dst": "Ключ від медзапасів Каттер"}
+{"id": "KEYM:0001C29A:FULL:0", "rec": "KEYM", "form_id": "0001C29A", "edid": "ProntoVendorKey", "sub": "FULL", "idx": 0, "src": "Lock and Load Supply Key", "dst": "Ключ від «Заряджай і стріляй»"}
+{"id": "KEYM:0001B1BE:FULL:0", "rec": "KEYM", "form_id": "0001B1BE", "edid": "EvergreenMillsSlaveKey", "sub": "FULL", "idx": 0, "src": "Evergreen Mills Slave Pen Key", "dst": "Ключ від загону рабів Евергрін-Міллс"}
+{"id": "KEYM:0001A335:FULL:0", "rec": "KEYM", "form_id": "0001A335", "edid": "AndaleWilsonShedKey", "sub": "FULL", "idx": 0, "src": "Andale Shed Key", "dst": "Ключ від сараю в Ендейлі"}
+{"id": "KEYM:0001867F:FULL:0", "rec": "KEYM", "form_id": "0001867F", "edid": "PS05key", "sub": "FULL", "idx": 0, "src": "MDPL-05 Power Station Key", "dst": "Ключ від підстанції MDPL-05"}
+{"id": "KEYM:000BCC4C:FULL:0", "rec": "KEYM", "form_id": "000BCC4C", "edid": "DeathclawCageKey", "sub": "FULL", "idx": 0, "src": "Deathclaw Cage Key", "dst": "Ключ від клітки кігтя смерті"}
+{"id": "KEYM:000B9DA3:FULL:0", "rec": "KEYM", "form_id": "000B9DA3", "edid": "KnickKnackVendorKey", "sub": "FULL", "idx": 0, "src": "Knick Knack Supply Key", "dst": "Ключ від запасів «Дрібничок»"}
+{"id": "KEYM:000B9DA2:FULL:0", "rec": "KEYM", "form_id": "000B9DA2", "edid": "JoePorterVendorKey", "sub": "FULL", "idx": 0, "src": "Joe Poter's Storage Key", "dst": "Ключ від складу Джо Портера"}
+{"id": "KEYM:000B9DA1:FULL:0", "rec": "KEYM", "form_id": "000B9DA1", "edid": "StahlVendorKey", "sub": "FULL", "idx": 0, "src": "Brass Lantern Supply Key", "dst": "Ключ від запасів «Мідного ліхтаря»"}
+{"id": "KEYM:000B9D9D:FULL:0", "rec": "KEYM", "form_id": "000B9D9D", "edid": "KnightSergeantDurgaVendorKey", "sub": "FULL", "idx": 0, "src": "Durga's Supply Key", "dst": "Ключ від запасів Дурґи"}
+{"id": "KEYM:000B9D9B:FULL:0", "rec": "KEYM", "form_id": "000B9D9B", "edid": "TheFamilyKarlVendorKey", "sub": "FULL", "idx": 0, "src": "Karl's Supply Key", "dst": "Ключ від запасів Карла"}
+{"id": "KEYM:000B5C6B:FULL:0", "rec": "KEYM", "form_id": "000B5C6B", "edid": "tepidRockSaltsKey", "sub": "FULL", "idx": 0, "src": "Rocksalt's Key", "dst": "Ключ Роксолта"}
+{"id": "KEYM:000B422E:FULL:0", "rec": "KEYM", "form_id": "000B422E", "edid": "SydneyVendorKey", "sub": "FULL", "idx": 0, "src": "Sydney's Ammo Case Key", "dst": "Ключ від ящика з набоями Сідні"}
+{"id": "KEYM:000B4226:FULL:0", "rec": "KEYM", "form_id": "000B4226", "edid": "DoctorBarrowsVendorKey", "sub": "FULL", "idx": 0, "src": "Doctor Barrows' Medical Supplies Key", "dst": "Ключ від медзапасів д-ра Берроуза"}
+{"id": "KEYM:000B4222:FULL:0", "rec": "KEYM", "form_id": "000B4222", "edid": "ShakesVendorKey", "sub": "FULL", "idx": 0, "src": "Shake's Liquor Cabinet Key", "dst": "Ключ від бару Шейка"}
+{"id": "KEYM:000B421E:FULL:0", "rec": "KEYM", "form_id": "000B421E", "edid": "MargaretPrimroseVendorKey", "sub": "FULL", "idx": 0, "src": "Margaret Primrose's Freezer Key", "dst": "Ключ від морозилки Маргарет Прімроуз"}
+{"id": "KEYM:000B421C:FULL:0", "rec": "KEYM", "form_id": "000B421C", "edid": "DoctorBanfieldVendorKey", "sub": "FULL", "idx": 0, "src": "Doctor Banfield Medical Supplies Key", "dst": "Ключ від медзапасів д-ра Бенфілда"}
+{"id": "KEYM:000B4217:FULL:0", "rec": "KEYM", "form_id": "000B4217", "edid": "AnthonyLingVendorKey", "sub": "FULL", "idx": 0, "src": "Anthony Ling Inventory Key", "dst": "Ключ від товарів Ентоні Лінґа"}
+{"id": "KEYM:000B4209:FULL:0", "rec": "KEYM", "form_id": "000B4209", "edid": "SeedspreaderVendorKey", "sub": "FULL", "idx": 0, "src": "Seedspreader Seeds Storage Key", "dst": "Ключ від сховища насіння Сідспредера"}
+{"id": "KEYM:000B4204:FULL:0", "rec": "KEYM", "form_id": "000B4204", "edid": "SmilingJackVendorKey", "sub": "FULL", "idx": 0, "src": "Smiling Jack Vendor Key", "dst": "Ключ торговця Усміхненого Джека"}
+{"id": "KEYM:000B4200:FULL:0", "rec": "KEYM", "form_id": "000B4200", "edid": "RedVendorKey", "sub": "FULL", "idx": 0, "src": "Key to Red's Medical Supplies", "dst": "Ключ від медзапасів Рудої"}
+{"id": "KEYM:000B2C44:FULL:0", "rec": "KEYM", "form_id": "000B2C44", "edid": "FortIndpendenceWeaponsKey", "sub": "FULL", "idx": 0, "src": "Fort Ind. Storage Key", "dst": "Ключ від складу Форт-Індепенденс"}
+{"id": "KEYM:000B2947:FULL:0", "rec": "KEYM", "form_id": "000B2947", "edid": "DomHouseKey", "sub": "FULL", "idx": 0, "src": "Dominic's House Key", "dst": "Ключ від будинку Домініка"}
+{"id": "KEYM:000B25B4:FULL:0", "rec": "KEYM", "form_id": "000B25B4", "edid": "fortBanJabscoKey", "sub": "FULL", "idx": 0, "src": "Jabsco's Key", "dst": "Ключ Джабско"}
+{"id": "KEYM:000AD826:FULL:0", "rec": "KEYM", "form_id": "000AD826", "edid": "EMillsBazBrothelKey", "sub": "FULL", "idx": 0, "src": "Madame's Key", "dst": "Ключ Мадам"}
+{"id": "KEYM:000AC37A:FULL:0", "rec": "KEYM", "form_id": "000AC37A", "edid": "AWMStashKey", "sub": "FULL", "idx": 0, "src": "Anchorage Stash key", "dst": "Ключ від схованки в Анкориджі"}
+{"id": "KEYM:000ABEBA:FULL:0", "rec": "KEYM", "form_id": "000ABEBA", "edid": "RCHangarKey", "sub": "FULL", "idx": 0, "src": "Hangar Key", "dst": "Ключ від ангару"}
+{"id": "KEYM:000ABD06:FULL:0", "rec": "KEYM", "form_id": "000ABD06", "edid": "LDJuryBossKey", "sub": "FULL", "idx": 0, "src": "Ryan Brigg's Safe Key", "dst": "Ключ від сейфа Раяна Бріґґса"}
+{"id": "KEYM:000AAFA0:FULL:0", "rec": "KEYM", "form_id": "000AAFA0", "edid": "evergreenLootClosetKey", "sub": "FULL", "idx": 0, "src": "Storage Room Key", "dst": "Ключ від комори"}
+{"id": "KEYM:000AA54A:FULL:0", "rec": "KEYM", "form_id": "000AA54A", "edid": "RCAbrahamWashingtonKey", "sub": "FULL", "idx": 0, "src": "Abraham Washington's Key", "dst": "Ключ Абрагама Вашингтона"}
+{"id": "KEYM:000A53E7:FULL:0", "rec": "KEYM", "form_id": "000A53E7", "edid": "Forge01KeyCard", "sub": "FULL", "idx": 0, "src": "Sector A Encryption Key", "dst": "Ключ шифрування сектору A"}
+{"id": "KEYM:000A4627:FULL:0", "rec": "KEYM", "form_id": "000A4627", "edid": "Forge01FranksKey", "sub": "FULL", "idx": 0, "src": "Frank's Box Key", "dst": "Ключ від скриньки Френка"}
+{"id": "KEYM:000A2831:FULL:0", "rec": "KEYM", "form_id": "000A2831", "edid": "RCTedStrayerKey", "sub": "FULL", "idx": 0, "src": "Ted Strayer's Key", "dst": "Ключ Теда Стреєра"}
+{"id": "KEYM:000A2830:FULL:0", "rec": "KEYM", "form_id": "000A2830", "edid": "RCMisterLopezKey", "sub": "FULL", "idx": 0, "src": "Mister Lopez's Key", "dst": "Ключ містера Лопеса"}
+{"id": "KEYM:000A282D:FULL:0", "rec": "KEYM", "form_id": "000A282D", "edid": "RCHargraveKey", "sub": "FULL", "idx": 0, "src": "Hargrave's Key", "dst": "Ключ Гарґрейва"}
+{"id": "KEYM:000A282C:FULL:0", "rec": "KEYM", "form_id": "000A282C", "edid": "RCMeiWongKey", "sub": "FULL", "idx": 0, "src": "Mei Wong's Key", "dst": "Ключ Мей Вонґ"}
+{"id": "KEYM:000A2829:FULL:0", "rec": "KEYM", "form_id": "000A2829", "edid": "RCFatherCliffordKey", "sub": "FULL", "idx": 0, "src": "Father Clifford's Key", "dst": "Ключ отця Кліффорда"}
+{"id": "KEYM:000A2828:FULL:0", "rec": "KEYM", "form_id": "000A2828", "edid": "RCDiegoKey", "sub": "FULL", "idx": 0, "src": "Diego's Key", "dst": "Ключ Дієго"}
+{"id": "KEYM:000A2826:FULL:0", "rec": "KEYM", "form_id": "000A2826", "edid": "RCSaintMonicaKey", "sub": "FULL", "idx": 0, "src": "Saint Monica's Key", "dst": "Ключ Святої Моніки"}
+{"id": "KEYM:000A2824:FULL:0", "rec": "KEYM", "form_id": "000A2824", "edid": "RCBrockKey", "sub": "FULL", "idx": 0, "src": "Brock's Key", "dst": "Ключ Брока"}
+{"id": "KEYM:000A2823:FULL:0", "rec": "KEYM", "form_id": "000A2823", "edid": "RCTrinnieKey", "sub": "FULL", "idx": 0, "src": "Trinnie's Key", "dst": "Ключ Трінні"}
+{"id": "KEYM:000A2822:FULL:0", "rec": "KEYM", "form_id": "000A2822", "edid": "RCMuddyRudderKey", "sub": "FULL", "idx": 0, "src": "Muddy Rudder Key", "dst": "Ключ «Брудного стерна»"}
+{"id": "KEYM:000A1BEF:FULL:0", "rec": "KEYM", "form_id": "000A1BEF", "edid": "VeraWeatherlyVendorKey", "sub": "FULL", "idx": 0, "src": "Vera Weatherly's Key", "dst": "Ключ Віри Везерлі"}
+{"id": "KEYM:000A1BEE:FULL:0", "rec": "KEYM", "form_id": "000A1BEE", "edid": "RCDanversKey", "sub": "FULL", "idx": 0, "src": "Danvers' Key", "dst": "Ключ Денверса"}
+{"id": "KEYM:000A1BED:FULL:0", "rec": "KEYM", "form_id": "000A1BED", "edid": "DoctorPrestonVendorKey", "sub": "FULL", "idx": 0, "src": "Dr. Preston's Key", "dst": "Ключ д-ра Престона"}
+{"id": "KEYM:000A1BEC:FULL:0", "rec": "KEYM", "form_id": "000A1BEC", "edid": "RCHarknessKey", "sub": "FULL", "idx": 0, "src": "Harkness' Key", "dst": "Ключ Гаркнесса"}
+{"id": "KEYM:000A1BEB:FULL:0", "rec": "KEYM", "form_id": "000A1BEB", "edid": "SeagraveHolmesVendorKey", "sub": "FULL", "idx": 0, "src": "Seagrave Holme's Key", "dst": "Ключ Сігрейва Голмса"}
+{"id": "KEYM:000A1BEA:FULL:0", "rec": "KEYM", "form_id": "000A1BEA", "edid": "StaleyVendorKey", "sub": "FULL", "idx": 0, "src": "Staley's Key", "dst": "Ключ Стейлі"}
+{"id": "KEYM:000A1BE9:FULL:0", "rec": "KEYM", "form_id": "000A1BE9", "edid": "CantelliVendorKey", "sub": "FULL", "idx": 0, "src": "Cantelli's Key", "dst": "Ключ Кантеллі"}
+{"id": "KEYM:000A1BE8:FULL:0", "rec": "KEYM", "form_id": "000A1BE8", "edid": "RCYoungKey", "sub": "FULL", "idx": 0, "src": "Young's Key", "dst": "Ключ Янґа"}
+{"id": "KEYM:000A1BE7:FULL:0", "rec": "KEYM", "form_id": "000A1BE7", "edid": "RCZimmerKey", "sub": "FULL", "idx": 0, "src": "Zimmer's Key", "dst": "Ключ Зіммера"}
+{"id": "KEYM:000A1BE6:FULL:0", "rec": "KEYM", "form_id": "000A1BE6", "edid": "FlakShrapnelVendorKey", "sub": "FULL", "idx": 0, "src": "Flak and Shrapnel's Key", "dst": "Ключ Флака й Шрапнеля"}
+{"id": "KEYM:000A1BE5:FULL:0", "rec": "KEYM", "form_id": "000A1BE5", "edid": "RCSisterKey", "sub": "FULL", "idx": 0, "src": "Sister's Key", "dst": "Ключ Сестри"}
+{"id": "KEYM:000A1BE4:FULL:0", "rec": "KEYM", "form_id": "000A1BE4", "edid": "BannonVendorKey", "sub": "FULL", "idx": 0, "src": "Bannon's Key", "dst": "Ключ Беннона"}
+{"id": "KEYM:000A1BE3:FULL:0", "rec": "KEYM", "form_id": "000A1BE3", "edid": "RCDoctorLiKey", "sub": "FULL", "idx": 0, "src": "Doctor Li's Key", "dst": "Ключ докторки Лі"}
+{"id": "KEYM:0009CFE8:FULL:0", "rec": "KEYM", "form_id": "0009CFE8", "edid": "chryslusMasterKey", "sub": "FULL", "idx": 0, "src": "Chryslus Building Master Key", "dst": "Головний ключ будівлі «Крайслус»"}
+{"id": "KEYM:00062072:FULL:0", "rec": "KEYM", "form_id": "00062072", "edid": "MuseumTechCustodianKey01", "sub": "FULL", "idx": 0, "src": "Key - Custodian Key for Tech Museum", "dst": "Ключ: Доглядач Технічного музею"}
+{"id": "KEYM:0005AD67:FULL:0", "rec": "KEYM", "form_id": "0005AD67", "edid": "MamaDolceKeyCard", "sub": "FULL", "idx": 0, "src": "Mama Dolce's Encryption Key", "dst": "Ключ шифрування «Мами Дольче»"}
+{"id": "KEYM:00044533:FULL:0", "rec": "KEYM", "form_id": "00044533", "edid": "MS01JailorsKey", "sub": "FULL", "idx": 0, "src": "Germantown Jailors Key", "dst": "Ключ наглядача в'язниці Джермантауна"}
+{"id": "KEYM:00098CE6:FULL:0", "rec": "KEYM", "form_id": "00098CE6", "edid": "LydiaMontenegroVendorKey", "sub": "FULL", "idx": 0, "src": "Key to Boutique Le Chic Inventory", "dst": "Ключ від товарів «Бутіку Ле Шик»"}
+{"id": "KEYM:00093746:FULL:0", "rec": "KEYM", "form_id": "00093746", "edid": "vault92bDataStorageKey", "sub": "FULL", "idx": 0, "src": "Key Code To Data Storage", "dst": "Код доступу до сховища даних"}
+{"id": "KEYM:00088328:FULL:0", "rec": "KEYM", "form_id": "00088328", "edid": "SpringElemMinibossKey", "sub": "FULL", "idx": 0, "src": "Springvale Library Key", "dst": "Ключ від бібліотеки Спринґвейла"}
+{"id": "KEYM:00088326:FULL:0", "rec": "KEYM", "form_id": "00088326", "edid": "SpringElemBossKey", "sub": "FULL", "idx": 0, "src": "Springvale Basement Key", "dst": "Ключ від підвалу Спринґвейла"}
+{"id": "KEYM:00087D86:FULL:0", "rec": "KEYM", "form_id": "00087D86", "edid": "MegatonMoriartyOfficeKey", "sub": "FULL", "idx": 0, "src": "Moriarty's Office Key", "dst": "Ключ від кабінету Моріарті"}
+{"id": "KEYM:00083516:FULL:0", "rec": "KEYM", "form_id": "00083516", "edid": "BelleBonnyVendorKey", "sub": "FULL", "idx": 0, "src": "Belle Bonny's Key", "dst": "Ключ Белл Бонні"}
+{"id": "KEYM:00083514:FULL:0", "rec": "KEYM", "form_id": "00083514", "edid": "MuddyRudderKey", "sub": "FULL", "idx": 0, "src": "Muddy Rudder Key", "dst": "Ключ «Брудного стерна»"}
+{"id": "KEYM:00080C26:FULL:0", "rec": "KEYM", "form_id": "00080C26", "edid": "RCArmoryKey", "sub": "FULL", "idx": 0, "src": "Armory Key", "dst": "Ключ від зброярні"}
+{"id": "KEYM:00072C2A:FULL:0", "rec": "KEYM", "form_id": "00072C2A", "edid": "OutcastBaseKey", "sub": "FULL", "idx": 0, "src": "Fort Independence Access", "dst": "Доступ до Форт-Індепенденс"}
+{"id": "KEYM:0006B5B3:FULL:0", "rec": "KEYM", "form_id": "0006B5B3", "edid": "RidgefieldGateKey", "sub": "FULL", "idx": 0, "src": "Ridgefield Gate Key", "dst": "Ключ від воріт Ріджфілда"}
+{"id": "KEYM:00068E8D:FULL:0", "rec": "KEYM", "form_id": "00068E8D", "edid": "CaravanDocHoffKey", "sub": "FULL", "idx": 0, "src": "Doc Hoff's Supply Key", "dst": "Ключ від запасів Дока Гоффа"}
+{"id": "KEYM:00068E8C:FULL:0", "rec": "KEYM", "form_id": "00068E8C", "edid": "caravanHarithKey", "sub": "FULL", "idx": 0, "src": "Lucky Harith's Supply Key", "dst": "Ключ від запасів Щасливчика Гаріта"}
+{"id": "KEYM:00068E8B:FULL:0", "rec": "KEYM", "form_id": "00068E8B", "edid": "CaravanWolfgangKey", "sub": "FULL", "idx": 0, "src": "Crazy Wolfgang's Supply Key", "dst": "Ключ від запасів Божевільного Вольфганга"}
+{"id": "KEYM:00068E8A:FULL:0", "rec": "KEYM", "form_id": "00068E8A", "edid": "CaravanCrowKey", "sub": "FULL", "idx": 0, "src": "Crow's Supply Key", "dst": "Ключ від запасів Ворона"}
+{"id": "KEYM:00068E89:FULL:0", "rec": "KEYM", "form_id": "00068E89", "edid": "JoePorterLarderKey", "sub": "FULL", "idx": 0, "src": "Porter's Larder Key", "dst": "Ключ від комори Портера"}
+{"id": "KEYM:00068E88:FULL:0", "rec": "KEYM", "form_id": "00068E88", "edid": "UncleRoeVendorKey", "sub": "FULL", "idx": 0, "src": "Roe's Storage Key", "dst": "Ключ від складу Роу"}
+{"id": "KEYM:00065435:FULL:0", "rec": "KEYM", "form_id": "00065435", "edid": "GalloStorageKey", "sub": "FULL", "idx": 0, "src": "Gallo's Storage Key", "dst": "Ключ від складу Ґалло"}
+{"id": "KEYM:00060931:FULL:0", "rec": "KEYM", "form_id": "00060931", "edid": "MS04CaHDumpsterKey", "sub": "FULL", "idx": 0, "src": "Grayditch Dumpster Key", "dst": "Ключ від смітника Ґрейдітча"}
+{"id": "KEYM:0005F6EF:FULL:0", "rec": "KEYM", "form_id": "0005F6EF", "edid": "MS04ShackKey", "sub": "FULL", "idx": 0, "src": "Shack Key", "dst": "Ключ від хатини"}
+{"id": "KEYM:0004F7C6:FULL:0", "rec": "KEYM", "form_id": "0004F7C6", "edid": "MS17AmmoBoxKey", "sub": "FULL", "idx": 0, "src": "Agatha's Ammo Box Key", "dst": "Ключ від ящика з набоями Агати"}
+{"id": "KEYM:0004CFDA:FULL:0", "rec": "KEYM", "form_id": "0004CFDA", "edid": "LDFortCWarheadStorageKEY", "sub": "FULL", "idx": 0, "src": "Warhead Storage Key", "dst": "Ключ від сховища боєголовок"}
+{"id": "KEYM:000430D3:FULL:0", "rec": "KEYM", "form_id": "000430D3", "edid": "MegatonClinicKey", "sub": "FULL", "idx": 0, "src": "Key - Megaton Clinic", "dst": "Ключ: Медпункт Мегатонни"}
+{"id": "KEYM:000430D2:FULL:0", "rec": "KEYM", "form_id": "000430D2", "edid": "MegatonBillyCreelHouseKey", "sub": "FULL", "idx": 0, "src": "Housekey - Billy Creel", "dst": "Ключ від дому: Біллі Кріл"}
+{"id": "KEYM:000430D1:FULL:0", "rec": "KEYM", "form_id": "000430D1", "edid": "MegatonBrassLanternKey", "sub": "FULL", "idx": 0, "src": "Key - Brass Lantern Door", "dst": "Ключ: Двері «Мідного ліхтаря»"}
+{"id": "KEYM:000430D0:FULL:0", "rec": "KEYM", "form_id": "000430D0", "edid": "MegatonNathanMaynaHouseKey", "sub": "FULL", "idx": 0, "src": "Housekey - Nathan and Manya", "dst": "Ключ від дому: Натан і Маня"}
+{"id": "KEYM:000430CF:FULL:0", "rec": "KEYM", "form_id": "000430CF", "edid": "MegatonMoriartysKey", "sub": "FULL", "idx": 0, "src": "Housekey - Moriarty's", "dst": "Ключ від дому: Моріарті"}
+{"id": "KEYM:000430CE:FULL:0", "rec": "KEYM", "form_id": "000430CE", "edid": "MegatonMisterBurkeHouseKey", "sub": "FULL", "idx": 0, "src": "Housekey - Mister Burke", "dst": "Ключ від дому: Містер Берк"}
+{"id": "KEYM:000430CD:FULL:0", "rec": "KEYM", "form_id": "000430CD", "edid": "MegatonLucyWestHouseKey", "sub": "FULL", "idx": 0, "src": "Housekey - Lucy West", "dst": "Ключ від дому: Люсі Вест"}
+{"id": "KEYM:000430CC:FULL:0", "rec": "KEYM", "form_id": "000430CC", "edid": "MegatonLucasSimmsHouseKey", "sub": "FULL", "idx": 0, "src": "Housekey - Lucas Simms", "dst": "Ключ від дому: Лукас Сіммс"}
+{"id": "KEYM:000430CB:FULL:0", "rec": "KEYM", "form_id": "000430CB", "edid": "MegatonJerichoHouseKey", "sub": "FULL", "idx": 0, "src": "Housekey - Jericho", "dst": "Ключ від дому: Єрихон"}
+{"id": "KEYM:000430CA:FULL:0", "rec": "KEYM", "form_id": "000430CA", "edid": "MegatonChurchKey", "sub": "FULL", "idx": 0, "src": "Key - Church of Atom", "dst": "Ключ: Церква Атома"}
+{"id": "KEYM:000430C9:FULL:0", "rec": "KEYM", "form_id": "000430C9", "edid": "MegatonCratersideSupplyKey", "sub": "FULL", "idx": 0, "src": "Key - Craterside Supply", "dst": "Ключ: «На краю кратера»"}
+{"id": "KEYM:0003D798:FULL:0", "rec": "KEYM", "form_id": "0003D798", "edid": "ForgeLobbyDoorKey", "sub": "FULL", "idx": 0, "src": "Forge Lobby Key", "dst": "Ключ від холу кузні"}
+{"id": "KEYM:000394CE:FULL:0", "rec": "KEYM", "form_id": "000394CE", "edid": "ParadiseFallsClinicMerchantContainerKEY", "sub": "FULL", "idx": 0, "src": "Paradise Falls Clinic Key", "dst": "Ключ від клініки Парадайз-Фоллз"}
+{"id": "KEYM:00036F7E:FULL:0", "rec": "KEYM", "form_id": "00036F7E", "edid": "MS02AntAgonizerKey", "sub": "FULL", "idx": 0, "src": "Key to AntAgonizer Lair", "dst": "Ключ від лігва Антагоністки"}
+{"id": "KEYM:00035E06:FULL:0", "rec": "KEYM", "form_id": "00035E06", "edid": "TempleUnionStoreroomKey", "sub": "FULL", "idx": 0, "src": "Storeroom Key", "dst": "Ключ від комори"}
+{"id": "KEYM:00035E05:FULL:0", "rec": "KEYM", "form_id": "00035E05", "edid": "TempleUnionKey", "sub": "FULL", "idx": 0, "src": "Temple of the Union Key", "dst": "Ключ від Храму Єднання"}
+{"id": "KEYM:00031EFF:FULL:0", "rec": "KEYM", "form_id": "00031EFF", "edid": "MS10CavesKey", "sub": "FULL", "idx": 0, "src": "Key to Oasis Caves", "dst": "Ключ від печер Оазису"}
+{"id": "KEYM:00031947:FULL:0", "rec": "KEYM", "form_id": "00031947", "edid": "GretaVendorKey", "sub": "FULL", "idx": 0, "src": "Carol's Place Supply Key", "dst": "Ключ від запасів «У Керол»"}
+{"id": "KEYM:00031946:FULL:0", "rec": "KEYM", "form_id": "00031946", "edid": "AhzrukhalVendorKey", "sub": "FULL", "idx": 0, "src": "Ninth Circle Supply Key", "dst": "Ключ від запасів «Дев'ятого кола»"}
+{"id": "KEYM:00031945:FULL:0", "rec": "KEYM", "form_id": "00031945", "edid": "TulipVendorKey", "sub": "FULL", "idx": 0, "src": "Underworld Outfitters Supply Key", "dst": "Ключ від запасів «Спорядження Підземелля»"}
+{"id": "KEYM:0003178E:FULL:0", "rec": "KEYM", "form_id": "0003178E", "edid": "RDGateKey", "sub": "FULL", "idx": 0, "src": "Front Gate Key", "dst": "Ключ від головних воріт"}
+{"id": "KEYM:00031748:FULL:0", "rec": "KEYM", "form_id": "00031748", "edid": "PFallsSlavePenKey", "sub": "FULL", "idx": 0, "src": "Paradise Falls Box Key", "dst": "Ключ від скрині Парадайз-Фоллз"}
+{"id": "KEYM:000309C6:FULL:0", "rec": "KEYM", "form_id": "000309C6", "edid": "RHSHallKey", "sub": "FULL", "idx": 0, "src": "Main Hall Key", "dst": "Ключ від головної зали"}
+{"id": "KEYM:00030097:FULL:0", "rec": "KEYM", "form_id": "00030097", "edid": "RHSLibraryKey", "sub": "FULL", "idx": 0, "src": "Roosevelt Library Key", "dst": "Ключ від бібліотеки Рузвельта"}
+{"id": "KEYM:0002E375:FULL:0", "rec": "KEYM", "form_id": "0002E375", "edid": "AndaleSmithBasementKey", "sub": "FULL", "idx": 0, "src": "Andale Basement Key", "dst": "Ключ від підвалу в Ендейлі"}
+{"id": "KEYM:0002E0B4:FULL:0", "rec": "KEYM", "form_id": "0002E0B4", "edid": "Vault101OverseersKey", "sub": "FULL", "idx": 0, "src": "Overseer's Office Key", "dst": "Ключ від кабінету Наглядача"}
+{"id": "KEYM:0002BF5A:FULL:0", "rec": "KEYM", "form_id": "0002BF5A", "edid": "MS14DavesKey", "sub": "FULL", "idx": 0, "src": "Dave's Special Key", "dst": "Особливий ключ Дейва"}
+{"id": "KEYM:0002B8DB:FULL:0", "rec": "KEYM", "form_id": "0002B8DB", "edid": "MS14DukovsKey", "sub": "FULL", "idx": 0, "src": "Dukov's Special Key", "dst": "Особливий ключ Дукова"}
+{"id": "KEYM:0002B8DA:FULL:0", "rec": "KEYM", "form_id": "0002B8DA", "edid": "MS14TedsKey", "sub": "FULL", "idx": 0, "src": "Ted Strayer's Special Key", "dst": "Особливий ключ Теда Стреєра"}
+{"id": "KEYM:000158E9:FULL:0", "rec": "KEYM", "form_id": "000158E9", "edid": "MS09ArefuMasterKey", "sub": "FULL", "idx": 0, "src": "Arefu Master Key", "dst": "Головний ключ Арефу"}
+{"id": "KEYM:00022643:FULL:0", "rec": "KEYM", "form_id": "00022643", "edid": "MS12Key", "sub": "FULL", "idx": 0, "src": "Key to Tenpenny Generator Room", "dst": "Ключ від генераторної Тенпенні"}
+{"id": "KEYM:00020751:FULL:0", "rec": "KEYM", "form_id": "00020751", "edid": "MegatonColinsKey", "sub": "FULL", "idx": 0, "src": "Colin Moriarty's Key", "dst": "Ключ Коліна Моріарті"}
+{"id": "KEYM:00020479:FULL:0", "rec": "KEYM", "form_id": "00020479", "edid": "GobVendorKey", "sub": "FULL", "idx": 0, "src": "Moriarty's Saloon Supply Key", "dst": "Ключ від запасів салуну Моріарті"}
+{"id": "KEYM:0002010E:FULL:0", "rec": "KEYM", "form_id": "0002010E", "edid": "MegatonLeoDrugsMerchantContainerKEY", "sub": "FULL", "idx": 0, "src": "Leo Stahl's Supply Key", "dst": "Ключ від запасів Лео Шталя"}
+{"id": "KEYM:00020107:FULL:0", "rec": "KEYM", "form_id": "00020107", "edid": "MegatonNoodleStandMerchantContainerKEY", "sub": "FULL", "idx": 0, "src": "Noodle Stand Supply Key", "dst": "Ключ від запасів локшинної"}
+{"id": "KEYM:0001FF14:FULL:0", "rec": "KEYM", "form_id": "0001FF14", "edid": "DocChurchVendorKey", "sub": "FULL", "idx": 0, "src": "Megaton Clinic Key", "dst": "Ключ від медпункту Мегатонни"}
+{"id": "KEYM:0001FF13:FULL:0", "rec": "KEYM", "form_id": "0001FF13", "edid": "MoiraBrownVendorKEY", "sub": "FULL", "idx": 0, "src": "Craterside Supply Key", "dst": "Ключ від «На краю кратера»"}
+{"id": "KEYM:0001FC8A:FULL:0", "rec": "KEYM", "form_id": "0001FC8A", "edid": "LOBEnterpriseCEOKey", "sub": "FULL", "idx": 0, "src": "LOB Enterprises CEO Key", "dst": "Ключ директора «LOB Enterprises»"}
+{"id": "KEYM:0001522E:FULL:0", "rec": "KEYM", "form_id": "0001522E", "edid": "TenpennySuiteKey", "sub": "FULL", "idx": 0, "src": "My Tenpenny Tower Suite Key", "dst": "Ключ від мого люксу в Тенпенні-Тауер"}
+{"id": "KEYM:000151E4:FULL:0", "rec": "KEYM", "form_id": "000151E4", "edid": "MegatonHouseKey", "sub": "FULL", "idx": 0, "src": "My Megaton House Key", "dst": "Ключ від мого дому в Мегатонні"}

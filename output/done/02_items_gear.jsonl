@@ -1,0 +1,494 @@
+{"id": "ARMO:0007C109:FULL:0", "rec": "ARMO", "form_id": "0007C109", "edid": "ChildBlastoffHelmet", "sub": "FULL", "idx": 0, "src": "ChildBlastoffHelmet", "dst": "Дитячий шолом «Зліт»"}
+{"id": "ARMO:00074952:FULL:0", "rec": "ARMO", "form_id": "00074952", "edid": "KIDOutfitWastelandChild03Hat", "sub": "FULL", "idx": 0, "src": "Wasteland Scout Hat", "dst": "Капелюх розвідника пусток"}
+{"id": "ARMO:00074950:FULL:0", "rec": "ARMO", "form_id": "00074950", "edid": "KIDOutfitWastelandChild01Hat", "sub": "FULL", "idx": 0, "src": "Ragamuffin Tophat", "dst": "Циліндр обірванця"}
+{"id": "ARMO:0007494C:FULL:0", "rec": "ARMO", "form_id": "0007494C", "edid": "KIDOutfitWastelandChild05Hat", "sub": "FULL", "idx": 0, "src": "Blast Off Helmet", "dst": "Шолом «Зліт»"}
+{"id": "ARMO:0007401C:FULL:0", "rec": "ARMO", "form_id": "0007401C", "edid": "MSMiniLedouxsMask", "sub": "FULL", "idx": 0, "src": "Ledoux's Hockey Mask", "dst": "Хокейна маска Леду"}
+{"id": "ARMO:00073FEC:FULL:0", "rec": "ARMO", "form_id": "00073FEC", "edid": "MQ02ThreeDogsHeadwrap", "sub": "FULL", "idx": 0, "src": "Three Dog's Head Wrap", "dst": "Пов'язка Тридоґа"}
+{"id": "ARMO:00070877:FULL:0", "rec": "ARMO", "form_id": "00070877", "edid": "MS10LindensOutcastPowerArmor", "sub": "FULL", "idx": 0, "src": "Linden's Outcast Power Armor", "dst": "Силова броня Вигнанців Ліндена"}
+{"id": "ARMO:0006C587:FULL:0", "rec": "ARMO", "form_id": "0006C587", "edid": "MountedVaultSuit101Armored", "sub": "FULL", "idx": 0, "src": "Armored Vault 101 Jumpsuit", "dst": "Бронекомбінезон Сховища 101"}
+{"id": "ARMO:000CB60F:FULL:0", "rec": "ARMO", "form_id": "000CB60F", "edid": "OutfitUniquePrewarSpring2", "sub": "FULL", "idx": 0, "src": "Pre-War Parkstroller Outfit", "dst": "Довоєнний прогулянковий одяг"}
+{"id": "ARMO:000CB60E:FULL:0", "rec": "ARMO", "form_id": "000CB60E", "edid": "OutfitUniquePrewarNegligee", "sub": "FULL", "idx": 0, "src": "Sleepwear", "dst": "Піжама"}
+{"id": "ARMO:000CB60D:FULL:0", "rec": "ARMO", "form_id": "000CB60D", "edid": "OutfitUniquePrewarCasualwear", "sub": "FULL", "idx": 0, "src": "Pre-War Casualwear", "dst": "Довоєнний повсякденний одяг"}
+{"id": "ARMO:000CB60C:FULL:0", "rec": "ARMO", "form_id": "000CB60C", "edid": "OutfitUniquePrewarBusinesswearDirtyDARK", "sub": "FULL", "idx": 0, "src": "Power-Suit Armor", "dst": "Броньований діловий костюм"}
+{"id": "ARMO:000CB60B:FULL:0", "rec": "ARMO", "form_id": "000CB60B", "edid": "OutfitUniqueMerc06", "sub": "FULL", "idx": 0, "src": "Merc Cruiser Outfit", "dst": "Одяг найманця-бродяги"}
+{"id": "ARMO:000CB60A:FULL:0", "rec": "ARMO", "form_id": "000CB60A", "edid": "OutfitUniqueMerc05", "sub": "FULL", "idx": 0, "src": "Merc Grunt Outfit", "dst": "Одяг найманця-бійця"}
+{"id": "ARMO:000CB609:FULL:0", "rec": "ARMO", "form_id": "000CB609", "edid": "OutfitUniqueMerc04", "sub": "FULL", "idx": 0, "src": "Wasteland Legend Outfit", "dst": "Одяг легенди пусток"}
+{"id": "ARMO:000CB608:FULL:0", "rec": "ARMO", "form_id": "000CB608", "edid": "OutfitUniqueMerc03", "sub": "FULL", "idx": 0, "src": "Merc Adventurer Outfit", "dst": "Одяг найманця-шукача"}
+{"id": "ARMO:000CB607:FULL:0", "rec": "ARMO", "form_id": "000CB607", "edid": "OutfitUniqueMerc02", "sub": "FULL", "idx": 0, "src": "Merc Troublemaker Outfit", "dst": "Одяг найманця-забіяки"}
+{"id": "ARMO:000CB606:FULL:0", "rec": "ARMO", "form_id": "000CB606", "edid": "OutfitUniqueMerc01", "sub": "FULL", "idx": 0, "src": "Merc Charmer Outfit", "dst": "Одяг найманця-звабника"}
+{"id": "ARMO:000CB605:FULL:0", "rec": "ARMO", "form_id": "000CB605", "edid": "OutfitUniqueEnclaveScientist", "sub": "FULL", "idx": 0, "src": "All-Purpose Science Suit", "dst": "Універсальний науковий костюм"}
+{"id": "ARMO:000CB604:FULL:0", "rec": "ARMO", "form_id": "000CB604", "edid": "OutfitUniqueChineseCommandoHat", "sub": "FULL", "idx": 0, "src": "Hat of the People", "dst": "Шапка народу"}
+{"id": "ARMO:000CB603:FULL:0", "rec": "ARMO", "form_id": "000CB603", "edid": "OutfitUniqueChineseCommandoJumpsuitOld", "sub": "FULL", "idx": 0, "src": "Dirty Chinese Jumpsuit", "dst": "Брудний китайський комбінезон"}
+{"id": "ARMO:000CB600:FULL:0", "rec": "ARMO", "form_id": "000CB600", "edid": "ArmorUniqueRaider04Helmet", "sub": "FULL", "idx": 0, "src": "Pyro Helmet", "dst": "Шолом піромана"}
+{"id": "ARMO:000CB5FF:FULL:0", "rec": "ARMO", "form_id": "000CB5FF", "edid": "ArmorUniqueRaider04", "sub": "FULL", "idx": 0, "src": "Highway Scar Armor", "dst": "Броня «Шрам траси»"}
+{"id": "ARMO:000CB5FE:FULL:0", "rec": "ARMO", "form_id": "000CB5FE", "edid": "ArmorUniqueRaider02", "sub": "FULL", "idx": 0, "src": "Hand-Me-Down Raider Armor", "dst": "Ношена броня рейдера"}
+{"id": "ARMO:000CB5FD:FULL:0", "rec": "ARMO", "form_id": "000CB5FD", "edid": "ArmorUniqueRaider01Helmet", "sub": "FULL", "idx": 0, "src": "The Devil's Pigtails", "dst": "Диявольські кіски"}
+{"id": "ARMO:000CB5FC:FULL:0", "rec": "ARMO", "form_id": "000CB5FC", "edid": "ArmorUniqueRaider01", "sub": "FULL", "idx": 0, "src": "Sharp-Dressed Raider's Armor", "dst": "Стильна броня рейдера"}
+{"id": "ARMO:000CB5FB:FULL:0", "rec": "ARMO", "form_id": "000CB5FB", "edid": "ArmorUniqueReconHelmet", "sub": "FULL", "idx": 0, "src": "Composite Recon Helmet", "dst": "Композитний розвідшолом"}
+{"id": "ARMO:000CB5FA:FULL:0", "rec": "ARMO", "form_id": "000CB5FA", "edid": "ArmorUniqueRecon", "sub": "FULL", "idx": 0, "src": "Composite Recon Armor", "dst": "Композитна розвідброня"}
+{"id": "ARMO:000CB5F9:FULL:0", "rec": "ARMO", "form_id": "000CB5F9", "edid": "ArmorUniqueTeslaPower", "sub": "FULL", "idx": 0, "src": "\"Robo-Thor\" Armor", "dst": "Броня «Робо-Тор»"}
+{"id": "ARMO:000CB5F8:FULL:0", "rec": "ARMO", "form_id": "000CB5F8", "edid": "ArmorUniqueTeslaHelmet", "sub": "FULL", "idx": 0, "src": "\"Robo-Thor\" Helmet", "dst": "Шолом «Робо-Тор»"}
+{"id": "ARMO:000CB5F7:FULL:0", "rec": "ARMO", "form_id": "000CB5F7", "edid": "ArmorUniqueMetalHelmet", "sub": "FULL", "idx": 0, "src": "Apocalypse Gladiator Helmet", "dst": "Шолом гладіатора Апокаліпсису"}
+{"id": "ARMO:000CB5F6:FULL:0", "rec": "ARMO", "form_id": "000CB5F6", "edid": "ArmorUniqueMetal", "sub": "FULL", "idx": 0, "src": "Apocalypse Gladiator Armor", "dst": "Броня гладіатора Апокаліпсису"}
+{"id": "ARMO:000CB5F5:FULL:0", "rec": "ARMO", "form_id": "000CB5F5", "edid": "ArmorUniqueLeather", "sub": "FULL", "idx": 0, "src": "Road Rascal Leather Armor", "dst": "Шкіряна броня розбишаки"}
+{"id": "ARMO:000CB5F4:FULL:0", "rec": "ARMO", "form_id": "000CB5F4", "edid": "ArmorUniqueEnclaveHelmet", "sub": "FULL", "idx": 0, "src": "Enclave Shocktrooper Helmet", "dst": "Шолом штурмовика Анклаву"}
+{"id": "ARMO:000CB5F3:FULL:0", "rec": "ARMO", "form_id": "000CB5F3", "edid": "ArmorUniqueEnclave", "sub": "FULL", "idx": 0, "src": "Enclave Shocktrooper Armor", "dst": "Броня штурмовика Анклаву"}
+{"id": "ARMO:000CB5F2:FULL:0", "rec": "ARMO", "form_id": "000CB5F2", "edid": "ArmorUniqueCombatTalon", "sub": "FULL", "idx": 0, "src": "Talon Combat Armor", "dst": "Бойова броня «Кігтя»"}
+{"id": "ARMO:000CB5F1:FULL:0", "rec": "ARMO", "form_id": "000CB5F1", "edid": "ArmorUniqueCombatHelmetTalon", "sub": "FULL", "idx": 0, "src": "Talon Combat Helmet", "dst": "Бойовий шолом «Кігтя»"}
+{"id": "ARMO:000CB5F0:FULL:0", "rec": "ARMO", "form_id": "000CB5F0", "edid": "ArmorUniqueCombatHelmet", "sub": "FULL", "idx": 0, "src": "Shellshocked Combat Helmet", "dst": "Контужений бойовий шолом"}
+{"id": "ARMO:000CB5EF:FULL:0", "rec": "ARMO", "form_id": "000CB5EF", "edid": "ArmorUniqueCombat", "sub": "FULL", "idx": 0, "src": "Shellshocked Combat Armor", "dst": "Контужена бойова броня"}
+{"id": "ARMO:000CB54B:FULL:0", "rec": "ARMO", "form_id": "000CB54B", "edid": "UniqueGlassesLuckyShades", "sub": "FULL", "idx": 0, "src": "Lucky Shades", "dst": "Щасливі окуляри"}
+{"id": "ARMO:000CB549:FULL:0", "rec": "ARMO", "form_id": "000CB549", "edid": "ArmorUniqueExplorer", "sub": "FULL", "idx": 0, "src": "Explorer's Gear", "dst": "Спорядження дослідника"}
+{"id": "ARMO:000CB545:FULL:0", "rec": "ARMO", "form_id": "000CB545", "edid": "ArmorUniqueWastelander", "sub": "FULL", "idx": 0, "src": "Wastelander's Gear", "dst": "Спорядження жителя пусток"}
+{"id": "ARMO:000CB544:FULL:0", "rec": "ARMO", "form_id": "000CB544", "edid": "UniqueArmorCommando", "sub": "FULL", "idx": 0, "src": "Commando Armor", "dst": "Броня командос"}
+{"id": "ARMO:000CB543:FULL:0", "rec": "ARMO", "form_id": "000CB543", "edid": "UniqueArmorDefender", "sub": "FULL", "idx": 0, "src": "Defender Armor", "dst": "Броня захисника"}
+{"id": "ARMO:000CAFBE:FULL:0", "rec": "ARMO", "form_id": "000CAFBE", "edid": "VaultSuit77", "sub": "FULL", "idx": 0, "src": "Vault 77 Jumpsuit", "dst": "Комбінезон Сховища 77"}
+{"id": "ARMO:000C942D:FULL:0", "rec": "ARMO", "form_id": "000C942D", "edid": "OutfitOasisExileHood", "sub": "FULL", "idx": 0, "src": "Oasis Exile Hood", "dst": "Каптур вигнанця Оазису"}
+{"id": "ARMO:000C8E07:FULL:0", "rec": "ARMO", "form_id": "000C8E07", "edid": "MS04AmorousAttire", "sub": "FULL", "idx": 0, "src": "Naughty Nightwear", "dst": "Пустотлива нічна білизна"}
+{"id": "ARMO:000C7C54:FULL:0", "rec": "ARMO", "form_id": "000C7C54", "edid": "ArmorWanderersLeather", "sub": "FULL", "idx": 0, "src": "Wanderer's Leather Armor", "dst": "Шкіряна броня мандрівника"}
+{"id": "ARMO:000C7C4E:FULL:0", "rec": "ARMO", "form_id": "000C7C4E", "edid": "ArmorTorcherMask", "sub": "FULL", "idx": 0, "src": "Torcher's Mask", "dst": "Маска палія"}
+{"id": "ARMO:000C72FB:FULL:0", "rec": "ARMO", "form_id": "000C72FB", "edid": "HatTakomaBaseballCap", "sub": "FULL", "idx": 0, "src": "Takoma Park Little Leaguer Cap", "dst": "Бейсболка юніорів Такоми"}
+{"id": "ARMO:000C71E1:FULL:0", "rec": "ARMO", "form_id": "000C71E1", "edid": "RedRacerLabCoat", "sub": "FULL", "idx": 0, "src": "The Surgeon's Lab Coat", "dst": "Халат хірурга"}
+{"id": "ARMO:000C5D34:FULL:0", "rec": "ARMO", "form_id": "000C5D34", "edid": "OutfitMerc06", "sub": "FULL", "idx": 0, "src": "Merc Cruiser Outfit", "dst": "Одяг найманця-бродяги"}
+{"id": "ARMO:000C24F9:FULL:0", "rec": "ARMO", "form_id": "000C24F9", "edid": "MS04LeskosLabCoat", "sub": "FULL", "idx": 0, "src": "Lesko's Lab Coat", "dst": "Халат Леско"}
+{"id": "ARMO:000C111A:FULL:0", "rec": "ARMO", "form_id": "000C111A", "edid": "Vault106GasMask", "sub": "FULL", "idx": 0, "src": "Makeshift Gas Mask", "dst": "Саморобний протигаз"}
+{"id": "ARMO:000C09D4:FULL:0", "rec": "ARMO", "form_id": "000C09D4", "edid": "MS03EnvironmentSuit", "sub": "FULL", "idx": 0, "src": "Environment Suit", "dst": "Захисний костюм"}
+{"id": "ARMO:000BF6FD:FULL:0", "rec": "ARMO", "form_id": "000BF6FD", "edid": "OutfitJumpsuitTLHandyman", "sub": "FULL", "idx": 0, "src": "Handyman Jumpsuit", "dst": "Комбінезон майстра"}
+{"id": "ARMO:000B17A0:FULL:0", "rec": "ARMO", "form_id": "000B17A0", "edid": "HelmetEyebotCaravanSpecial", "sub": "FULL", "idx": 0, "src": "Crow's Eyebot Helmet", "dst": "Шолом «Окобот» Кроу"}
+{"id": "ARMO:000B1056:FULL:0", "rec": "ARMO", "form_id": "000B1056", "edid": "OutfitPrewarBusinesswearDirtyDARK", "sub": "FULL", "idx": 0, "src": "Grimy Pre-War Businesswear", "dst": "Засмальцьований діловий костюм"}
+{"id": "ARMO:000A3045:FULL:0", "rec": "ARMO", "form_id": "000A3045", "edid": "OutfitMerc05", "sub": "FULL", "idx": 0, "src": "Merc Grunt Outfit", "dst": "Одяг найманця-бійця"}
+{"id": "ARMO:00083C5C:FULL:0", "rec": "ARMO", "form_id": "00083C5C", "edid": "MS09VancesOutfit", "sub": "FULL", "idx": 0, "src": "Vance's Longcoat Outfit", "dst": "Довгий плащ Венса"}
+{"id": "ARMO:00074336:FULL:0", "rec": "ARMO", "form_id": "00074336", "edid": "HeadWrap02", "sub": "FULL", "idx": 0, "src": "Head Wrap", "dst": "Головна пов'язка"}
+{"id": "ARMO:00074335:FULL:0", "rec": "ARMO", "form_id": "00074335", "edid": "HeadWrap03", "sub": "FULL", "idx": 0, "src": "Head Wrap", "dst": "Головна пов'язка"}
+{"id": "ARMO:00074334:FULL:0", "rec": "ARMO", "form_id": "00074334", "edid": "HeadWrap04", "sub": "FULL", "idx": 0, "src": "Head Wrap", "dst": "Головна пов'язка"}
+{"id": "ARMO:00074296:FULL:0", "rec": "ARMO", "form_id": "00074296", "edid": "HeadWrap01", "sub": "FULL", "idx": 0, "src": "Head Wrap", "dst": "Головна пов'язка"}
+{"id": "ARMO:00073D57:FULL:0", "rec": "ARMO", "form_id": "00073D57", "edid": "OutfitWastelandHat05", "sub": "FULL", "idx": 0, "src": "Bandana", "dst": "Бандана"}
+{"id": "ARMO:00066C74:FULL:0", "rec": "ARMO", "form_id": "00066C74", "edid": "FollowersOutfitCharon", "sub": "FULL", "idx": 0, "src": "Leather Armor", "dst": "Шкіряна броня"}
+{"id": "ARMO:00066C73:FULL:0", "rec": "ARMO", "form_id": "00066C73", "edid": "FollowersOutfitCross", "sub": "FULL", "idx": 0, "src": "Power Armor", "dst": "Силова броня"}
+{"id": "ARMO:00066C72:FULL:0", "rec": "ARMO", "form_id": "00066C72", "edid": "FollowersOutfitJericho", "sub": "FULL", "idx": 0, "src": "Leather Armor", "dst": "Шкіряна броня"}
+{"id": "ARMO:00066C71:FULL:0", "rec": "ARMO", "form_id": "00066C71", "edid": "FollowersOutfitClover", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Spring Outfit", "dst": "Брудний довоєн. весняний одяг"}
+{"id": "ARMO:00061D98:FULL:0", "rec": "ARMO", "form_id": "00061D98", "edid": "FollwerOutfitButch", "sub": "FULL", "idx": 0, "src": "Tunnel Snake Outfit", "dst": "Куртка «Тунельних змій»"}
+{"id": "ARMO:0005DC82:FULL:0", "rec": "ARMO", "form_id": "0005DC82", "edid": "GlassesReadingChild", "sub": "FULL", "idx": 0, "src": "GlassesReadingChild", "dst": "Дитячі окуляри для читання"}
+{"id": "ARMO:0005BB70:FULL:0", "rec": "ARMO", "form_id": "0005BB70", "edid": "OutfitPrewarSpring2Dirty", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Parkstroller Outfit", "dst": "Брудний довоєн. прогул. одяг"}
+{"id": "ARMO:0005BB6F:FULL:0", "rec": "ARMO", "form_id": "0005BB6F", "edid": "OutfitPrewarCasualwear2Dirty", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Relaxedwear", "dst": "Брудний довоєн. вільний одяг"}
+{"id": "ARMO:0005BB66:FULL:0", "rec": "ARMO", "form_id": "0005BB66", "edid": "OutfitPrewarSpring2", "sub": "FULL", "idx": 0, "src": "Pre-War Parkstroller Outfit", "dst": "Довоєнний прогулянковий одяг"}
+{"id": "ARMO:0005BB63:FULL:0", "rec": "ARMO", "form_id": "0005BB63", "edid": "OutfitPrewarCasualwear2", "sub": "FULL", "idx": 0, "src": "Pre-War Relaxedwear", "dst": "Довоєнний вільний одяг"}
+{"id": "ARMO:0005A6CB:FULL:0", "rec": "ARMO", "form_id": "0005A6CB", "edid": "MS10RewardOasisVillagerHood", "sub": "FULL", "idx": 0, "src": "Poplar's Hood", "dst": "Каптур Поплар"}
+{"id": "ARMO:0005A6CA:FULL:0", "rec": "ARMO", "form_id": "0005A6CA", "edid": "MS10RewardOutfitOasisDruid", "sub": "FULL", "idx": 0, "src": "Maple's Garb", "dst": "Шати Мейпл"}
+{"id": "ARMO:0003E591:FULL:0", "rec": "ARMO", "form_id": "0003E591", "edid": "MS03SurgicalMask", "sub": "FULL", "idx": 0, "src": "Surgical Mask", "dst": "Хірургічна маска"}
+{"id": "ARMO:00023B62:FULL:0", "rec": "ARMO", "form_id": "00023B62", "edid": "RavenRockCorpseArmorEnclave", "sub": "FULL", "idx": 0, "src": "Enclave Power Armor", "dst": "Силова броня Анклаву"}
+{"id": "ARMO:0001C296:FULL:0", "rec": "ARMO", "form_id": "0001C296", "edid": "GlassesReading", "sub": "FULL", "idx": 0, "src": "Reading Glasses", "dst": "Окуляри для читання"}
+{"id": "ARMO:0001C295:FULL:0", "rec": "ARMO", "form_id": "0001C295", "edid": "GlassesReadingClr", "sub": "FULL", "idx": 0, "src": "Tinted Reading Glasses", "dst": "Тоновані окуляри"}
+{"id": "ARMO:000B75E2:FULL:0", "rec": "ARMO", "form_id": "000B75E2", "edid": "HatPartyStanley", "sub": "FULL", "idx": 0, "src": "Party HatStanley", "dst": "Святковий ковпак (Стенлі)"}
+{"id": "ARMO:000B73F3:FULL:0", "rec": "ARMO", "form_id": "000B73F3", "edid": "VaultSuit92", "sub": "FULL", "idx": 0, "src": "Vault 92 Jumpsuit", "dst": "Комбінезон Сховища 92"}
+{"id": "ARMO:000B73F2:FULL:0", "rec": "ARMO", "form_id": "000B73F2", "edid": "VaultSuit106", "sub": "FULL", "idx": 0, "src": "Vault 106 Jumpsuit", "dst": "Комбінезон Сховища 106"}
+{"id": "ARMO:000B73F1:FULL:0", "rec": "ARMO", "form_id": "000B73F1", "edid": "VaultSuit108", "sub": "FULL", "idx": 0, "src": "Vault 108 Jumpsuit", "dst": "Комбінезон Сховища 108"}
+{"id": "ARMO:000B0278:FULL:0", "rec": "ARMO", "form_id": "000B0278", "edid": "ArmorCombatHelmetTalon", "sub": "FULL", "idx": 0, "src": "Talon Combat Helmet", "dst": "Бойовий шолом «Кігтя»"}
+{"id": "ARMO:000ACDA4:FULL:0", "rec": "ARMO", "form_id": "000ACDA4", "edid": "GlassesThreeDog", "sub": "FULL", "idx": 0, "src": "Three Dog's Glasses", "dst": "Окуляри Тридоґа"}
+{"id": "ARMO:000ABBE2:FULL:0", "rec": "ARMO", "form_id": "000ABBE2", "edid": "MQ04PlayerOutfit", "sub": "FULL", "idx": 0, "src": "Pre-War Outfit and Watch", "dst": "Довоєнний одяг і годинник"}
+{"id": "ARMO:000AB491:FULL:0", "rec": "ARMO", "form_id": "000AB491", "edid": "HatPoliceAdult", "sub": "FULL", "idx": 0, "src": "Police Hat", "dst": "Поліцейський кашкет"}
+{"id": "ARMO:000A6F78:FULL:0", "rec": "ARMO", "form_id": "000A6F78", "edid": "ArmorPowerT51bHelmet", "sub": "FULL", "idx": 0, "src": "T-51b Power Helmet", "dst": "Силовий шолом T-51b"}
+{"id": "ARMO:000A6F77:FULL:0", "rec": "ARMO", "form_id": "000A6F77", "edid": "ArmorPowerT51b", "sub": "FULL", "idx": 0, "src": "T-51b Power Armor", "dst": "Силова броня T-51b"}
+{"id": "ARMO:000A6F76:FULL:0", "rec": "ARMO", "form_id": "000A6F76", "edid": "ArmorCombatTalon", "sub": "FULL", "idx": 0, "src": "Talon Combat Armor", "dst": "Бойова броня «Кігтя»"}
+{"id": "ARMO:0007CFEF:FULL:0", "rec": "ARMO", "form_id": "0007CFEF", "edid": "CG00BirthSkirt", "sub": "FULL", "idx": 0, "src": "BirthSkirt", "dst": "Пелюшки"}
+{"id": "ARMO:0005C682:FULL:0", "rec": "ARMO", "form_id": "0005C682", "edid": "OutfitPrewarBusinesswearDirty", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Businesswear", "dst": "Брудний довоєн. діловий костюм"}
+{"id": "ARMO:0005B6EB:FULL:0", "rec": "ARMO", "form_id": "0005B6EB", "edid": "ArmorTenpennyHelmet", "sub": "FULL", "idx": 0, "src": "Tenpenny Security Helmet", "dst": "Шолом охорони Тенпенні"}
+{"id": "ARMO:0005B6EA:FULL:0", "rec": "ARMO", "form_id": "0005B6EA", "edid": "KIDOutfitWastelandChild05", "sub": "FULL", "idx": 0, "src": "Blast Off Pajamas", "dst": "Піжама «Зліт»"}
+{"id": "ARMO:0005B6E8:FULL:0", "rec": "ARMO", "form_id": "0005B6E8", "edid": "ArmorRaider04Helmet", "sub": "FULL", "idx": 0, "src": "Raider Blastmaster Helmet", "dst": "Шолом рейдера-підривника"}
+{"id": "ARMO:00028FFA:FULL:0", "rec": "ARMO", "form_id": "00028FFA", "edid": "OutfitWastelandHat04", "sub": "FULL", "idx": 0, "src": "Ballcap with Glasses", "dst": "Кепка з окулярами"}
+{"id": "ARMO:00028FF9:FULL:0", "rec": "ARMO", "form_id": "00028FF9", "edid": "HatPrewarBaseballCap", "sub": "FULL", "idx": 0, "src": "Pre-War Baseball Cap", "dst": "Довоєнна бейсболка"}
+{"id": "ARMO:00028FF8:FULL:0", "rec": "ARMO", "form_id": "00028FF8", "edid": "KIDHatPartyChild", "sub": "FULL", "idx": 0, "src": "Kid's Party Hat", "dst": "Дитячий святковий ковпак"}
+{"id": "ARMO:00023030:FULL:0", "rec": "ARMO", "form_id": "00023030", "edid": "MS18RangerBattlearmor", "sub": "FULL", "idx": 0, "src": "Ranger Battle Armor", "dst": "Бойова броня рейнджерів"}
+{"id": "ARMO:0009B18A:FULL:0", "rec": "ARMO", "form_id": "0009B18A", "edid": "OutfitOasisVillagerHood", "sub": "FULL", "idx": 0, "src": "Oasis Druid Hood", "dst": "Каптур друїда Оазису"}
+{"id": "ARMO:0009B189:FULL:0", "rec": "ARMO", "form_id": "0009B189", "edid": "OutfitWastelandHat02", "sub": "FULL", "idx": 0, "src": "Stormchaser Hat", "dst": "Капелюх ловця бур"}
+{"id": "ARMO:0009B188:FULL:0", "rec": "ARMO", "form_id": "0009B188", "edid": "OutfitWastelandHat03", "sub": "FULL", "idx": 0, "src": "Biker Goggles", "dst": "Байкерські окуляри"}
+{"id": "ARMO:0009B186:FULL:0", "rec": "ARMO", "form_id": "0009B186", "edid": "OutfitWastelandHat01", "sub": "FULL", "idx": 0, "src": "Motorcycle Helmet", "dst": "Мотоциклетний шолом"}
+{"id": "ARMO:0009B185:FULL:0", "rec": "ARMO", "form_id": "0009B185", "edid": "KIDOutfitWastelandChild04Hat", "sub": "FULL", "idx": 0, "src": "Kid's Ballcap with Glasses", "dst": "Дитяча кепка з окулярами"}
+{"id": "ARMO:00096CB7:FULL:0", "rec": "ARMO", "form_id": "00096CB7", "edid": "OutfitTenpenny", "sub": "FULL", "idx": 0, "src": "Tenpenny's Suit", "dst": "Костюм Тенпенні"}
+{"id": "ARMO:0008F775:FULL:0", "rec": "ARMO", "form_id": "0008F775", "edid": "LLFFArmorRaider03Helmet", "sub": "FULL", "idx": 0, "src": "Boogeyman's Hood", "dst": "Каптур Бугімена"}
+{"id": "ARMO:0008F571:FULL:0", "rec": "ARMO", "form_id": "0008F571", "edid": "ArmorTeslaPowerFX", "sub": "FULL", "idx": 0, "src": "Tesla Armor", "dst": "Тесла-броня"}
+{"id": "ARMO:0008C83C:FULL:0", "rec": "ARMO", "form_id": "0008C83C", "edid": "OutfitMerc04", "sub": "FULL", "idx": 0, "src": "Merc Veteran Outfit", "dst": "Одяг найманця-ветерана"}
+{"id": "ARMO:0008A6DD:FULL:0", "rec": "ARMO", "form_id": "0008A6DD", "edid": "MS15ButtonsWig", "sub": "FULL", "idx": 0, "src": "Button's Wig", "dst": "Перука Баттона"}
+{"id": "ARMO:00089B52:FULL:0", "rec": "ARMO", "form_id": "00089B52", "edid": "Underwear", "sub": "FULL", "idx": 0, "src": "Underwear", "dst": "Спідня білизна"}
+{"id": "ARMO:00087274:FULL:0", "rec": "ARMO", "form_id": "00087274", "edid": "OutfitElderLyons", "sub": "FULL", "idx": 0, "src": "Elder Lyons' Robe", "dst": "Мантія старійшини Лайонса"}
+{"id": "ARMO:000854CF:FULL:0", "rec": "ARMO", "form_id": "000854CF", "edid": "OutfitBoSScribe", "sub": "FULL", "idx": 0, "src": "Brotherhood Scribe Robe", "dst": "Мантія писаря Братства"}
+{"id": "ARMO:0008198C:FULL:0", "rec": "ARMO", "form_id": "0008198C", "edid": "KIDOutfitPrewarChildandWatch", "sub": "FULL", "idx": 0, "src": "Pre-War Outfit and Watch", "dst": "Довоєнний одяг і годинник"}
+{"id": "ARMO:0007C17D:FULL:0", "rec": "ARMO", "form_id": "0007C17D", "edid": "MS03StealthHat", "sub": "FULL", "idx": 0, "src": "Shady Hat", "dst": "Тіньовий капелюх"}
+{"id": "ARMO:0007C17C:FULL:0", "rec": "ARMO", "form_id": "0007C17C", "edid": "MS16VaultSuit101Utility", "sub": "FULL", "idx": 0, "src": "Modified Utility Jumpsuit", "dst": "Мод. робочий комбінезон"}
+{"id": "ARMO:00079F09:FULL:0", "rec": "ARMO", "form_id": "00079F09", "edid": "VaultSuitUtilityDad", "sub": "FULL", "idx": 0, "src": "Dad's Wasteland Outfit", "dst": "Одяг пусток батька"}
+{"id": "ARMO:00078648:FULL:0", "rec": "ARMO", "form_id": "00078648", "edid": "OutfitWastelandMerchantHat", "sub": "FULL", "idx": 0, "src": "Roving Trader Hat", "dst": "Капелюх мандрівного торговця"}
+{"id": "ARMO:00078647:FULL:0", "rec": "ARMO", "form_id": "00078647", "edid": "OutfitEnclaveOfficer01Hat", "sub": "FULL", "idx": 0, "src": "Enclave Officer Hat", "dst": "Кашкет офіцера Анклаву"}
+{"id": "ARMO:00078646:FULL:0", "rec": "ARMO", "form_id": "00078646", "edid": "OutfitChineseCommandoHat", "sub": "FULL", "idx": 0, "src": "Chinese Commando Hat", "dst": "Шапка китайського командос"}
+{"id": "ARMO:00078645:FULL:0", "rec": "ARMO", "form_id": "00078645", "edid": "ArmorRaider03Helmet", "sub": "FULL", "idx": 0, "src": "Raider Wastehound Helmet", "dst": "Шолом рейдера-гончака"}
+{"id": "ARMO:00078644:FULL:0", "rec": "ARMO", "form_id": "00078644", "edid": "ArmorRaider02Helmet", "sub": "FULL", "idx": 0, "src": "Raider Arclight Helmet", "dst": "Дуговий шолом рейдера"}
+{"id": "ARMO:00078643:FULL:0", "rec": "ARMO", "form_id": "00078643", "edid": "KIDOutfitLittleLamplighter01Hat", "sub": "FULL", "idx": 0, "src": "Kid's Murray the Mole Hat", "dst": "Дитяча шапка крота Мюррея"}
+{"id": "ARMO:0007836E:FULL:0", "rec": "ARMO", "form_id": "0007836E", "edid": "MS14PowerArmorMorphine", "sub": "FULL", "idx": 0, "src": "Prototype Medic Power Armor", "dst": "Прототип мед. силової броні"}
+{"id": "ARMO:00075203:FULL:0", "rec": "ARMO", "form_id": "00075203", "edid": "ArmorPowerHelmetBrotherhoodOfSteel", "sub": "FULL", "idx": 0, "src": "Brotherhood Power Helmet", "dst": "Силовий шолом Братства"}
+{"id": "ARMO:00075201:FULL:0", "rec": "ARMO", "form_id": "00075201", "edid": "ArmorPowerBrotherhoodOfSteel", "sub": "FULL", "idx": 0, "src": "Brotherhood Power Armor", "dst": "Силова броня Братства"}
+{"id": "ARMO:0006B467:FULL:0", "rec": "ARMO", "form_id": "0006B467", "edid": "OutfitMysteriousStrangerHat", "sub": "FULL", "idx": 0, "src": "Mysterious Stranger Hat", "dst": "Капелюх Таємничого незнайомця"}
+{"id": "ARMO:0006B465:FULL:0", "rec": "ARMO", "form_id": "0006B465", "edid": "ArmorTeslaHelmet", "sub": "FULL", "idx": 0, "src": "Tesla Helmet", "dst": "Тесла-шолом"}
+{"id": "ARMO:0006B464:FULL:0", "rec": "ARMO", "form_id": "0006B464", "edid": "ArmorTeslaPower", "sub": "FULL", "idx": 0, "src": "Tesla Armor", "dst": "Тесла-броня"}
+{"id": "ARMO:0006696D:FULL:0", "rec": "ARMO", "form_id": "0006696D", "edid": "OutfitMysteriousStranger", "sub": "FULL", "idx": 0, "src": "Mysterious Stranger Outfit", "dst": "Плащ Таємничого незнайомця"}
+{"id": "ARMO:000645ED:FULL:0", "rec": "ARMO", "form_id": "000645ED", "edid": "ArmorReconHelmetOutcast", "sub": "FULL", "idx": 0, "src": "Outcast Recon Helmet", "dst": "Розвідшолом Вигнанців"}
+{"id": "ARMO:000645EC:FULL:0", "rec": "ARMO", "form_id": "000645EC", "edid": "ArmorReconOutcast", "sub": "FULL", "idx": 0, "src": "Outcast Recon Armor", "dst": "Розвідброня Вигнанців"}
+{"id": "ARMO:00061A73:FULL:0", "rec": "ARMO", "form_id": "00061A73", "edid": "ArmorPowerLyons", "sub": "FULL", "idx": 0, "src": "Lyons' Pride Power Armor", "dst": "Силова броня Прайду Лайонса"}
+{"id": "ARMO:00061A72:FULL:0", "rec": "ARMO", "form_id": "00061A72", "edid": "ArmorPowerArmy", "sub": "FULL", "idx": 0, "src": "Army Power Armor", "dst": "Армійська силова броня"}
+{"id": "ARMO:00060C72:FULL:0", "rec": "ARMO", "form_id": "00060C72", "edid": "ArmorPowerHelmetOutcast", "sub": "FULL", "idx": 0, "src": "Outcast Power Helmet", "dst": "Силовий шолом Вигнанців"}
+{"id": "ARMO:00060C70:FULL:0", "rec": "ARMO", "form_id": "00060C70", "edid": "ArmorPowerOutcast", "sub": "FULL", "idx": 0, "src": "Outcast Power Armor", "dst": "Силова броня Вигнанців"}
+{"id": "ARMO:0005C9A1:FULL:0", "rec": "ARMO", "form_id": "0005C9A1", "edid": "GlassesTortiseshell", "sub": "FULL", "idx": 0, "src": "Tortiseshell Glasses", "dst": "Окуляри в роговій оправі"}
+{"id": "ARMO:0005C9A0:FULL:0", "rec": "ARMO", "form_id": "0005C9A0", "edid": "GlassesDoctorLi", "sub": "FULL", "idx": 0, "src": "Doctor Li's Glasses", "dst": "Окуляри доктор Лі"}
+{"id": "ARMO:0005C99F:FULL:0", "rec": "ARMO", "form_id": "0005C99F", "edid": "GlassesShades", "sub": "FULL", "idx": 0, "src": "Sunglasses", "dst": "Сонцезахисні окуляри"}
+{"id": "ARMO:0003E54A:FULL:0", "rec": "ARMO", "form_id": "0003E54A", "edid": "RegulatorDuster", "sub": "FULL", "idx": 0, "src": "Regulator Duster", "dst": "Плащ Регуляторів"}
+{"id": "ARMO:0002D11B:FULL:0", "rec": "ARMO", "form_id": "0002D11B", "edid": "HelmetMayorMacCready", "sub": "FULL", "idx": 0, "src": "MacCready's Helmet", "dst": "Шолом МакКріді"}
+{"id": "ARMO:0005157E:FULL:0", "rec": "ARMO", "form_id": "0005157E", "edid": "OutfitColonelAutumn", "sub": "FULL", "idx": 0, "src": "Colonel Autumn's Uniform", "dst": "Форма полковника Отема"}
+{"id": "ARMO:00050E44:FULL:0", "rec": "ARMO", "form_id": "00050E44", "edid": "HatParty", "sub": "FULL", "idx": 0, "src": "Party Hat", "dst": "Святковий ковпак"}
+{"id": "ARMO:0004E6A0:FULL:0", "rec": "ARMO", "form_id": "0004E6A0", "edid": "HelmetEyebot", "sub": "FULL", "idx": 0, "src": "Eyebot Helmet", "dst": "Шолом «Окобот»"}
+{"id": "ARMO:0004445B:FULL:0", "rec": "ARMO", "form_id": "0004445B", "edid": "MS06LincolnsHat", "sub": "FULL", "idx": 0, "src": "Lincoln's Hat", "dst": "Капелюх Лінкольна"}
+{"id": "ARMO:0004443F:FULL:0", "rec": "ARMO", "form_id": "0004443F", "edid": "ArmorEnclaveHelmet", "sub": "FULL", "idx": 0, "src": "Enclave Power Helmet", "dst": "Силовий шолом Анклаву"}
+{"id": "ARMO:0004443E:FULL:0", "rec": "ARMO", "form_id": "0004443E", "edid": "ArmorEnclave", "sub": "FULL", "idx": 0, "src": "Enclave Power Armor", "dst": "Силова броня Анклаву"}
+{"id": "ARMO:000425BA:FULL:0", "rec": "ARMO", "form_id": "000425BA", "edid": "VaultSuit101Utility", "sub": "FULL", "idx": 0, "src": "Vault 101 Utility Jumpsuit", "dst": "Техкомбінезон Сховища 101"}
+{"id": "ARMO:0002F563:FULL:0", "rec": "ARMO", "form_id": "0002F563", "edid": "SlaveCollar", "sub": "FULL", "idx": 0, "src": "Slave Collar", "dst": "Нашийник раба"}
+{"id": "ARMO:0001B5BD:FULL:0", "rec": "ARMO", "form_id": "0001B5BD", "edid": "OutfitEnclaveScientist", "sub": "FULL", "idx": 0, "src": "Enclave Scientist Outfit", "dst": "Одяг науковця Анклаву"}
+{"id": "ARMO:0003D1FE:FULL:0", "rec": "ARMO", "form_id": "0003D1FE", "edid": "MS13Collar", "sub": "FULL", "idx": 0, "src": "Slave Collar", "dst": "Нашийник раба"}
+{"id": "ARMO:00034126:FULL:0", "rec": "ARMO", "form_id": "00034126", "edid": "OutfitEulogyJonesHat", "sub": "FULL", "idx": 0, "src": "Eulogy Jones' Hat", "dst": "Капелюх Юлоджі Джонса"}
+{"id": "ARMO:00034125:FULL:0", "rec": "ARMO", "form_id": "00034125", "edid": "OutfitEulogyJones", "sub": "FULL", "idx": 0, "src": "Eulogy Jones' Suit", "dst": "Костюм Юлоджі Джонса"}
+{"id": "ARMO:00034124:FULL:0", "rec": "ARMO", "form_id": "00034124", "edid": "OutfitMerc03", "sub": "FULL", "idx": 0, "src": "Merc Adventurer Outfit", "dst": "Одяг найманця-шукача"}
+{"id": "ARMO:00034123:FULL:0", "rec": "ARMO", "form_id": "00034123", "edid": "OutfitMerc02", "sub": "FULL", "idx": 0, "src": "Merc Troublemaker Outfit", "dst": "Одяг найманця-забіяки"}
+{"id": "ARMO:00034122:FULL:0", "rec": "ARMO", "form_id": "00034122", "edid": "OutfitMerc01", "sub": "FULL", "idx": 0, "src": "Merc Charmer Outfit", "dst": "Одяг найманця-звабника"}
+{"id": "ARMO:00034121:FULL:0", "rec": "ARMO", "form_id": "00034121", "edid": "MS03VaultSuit101Armored", "sub": "FULL", "idx": 0, "src": "Armored Vault 101 Jumpsuit", "dst": "Бронекомбінезон Сховища 101"}
+{"id": "ARMO:00034120:FULL:0", "rec": "ARMO", "form_id": "00034120", "edid": "MS02SuitHelmetMechanist", "sub": "FULL", "idx": 0, "src": "The Mechanist's Helmet", "dst": "Шолом Механіста"}
+{"id": "ARMO:0003411F:FULL:0", "rec": "ARMO", "form_id": "0003411F", "edid": "MS02SuitHelmetAntagonizer", "sub": "FULL", "idx": 0, "src": "The AntAgonizer's Helmet", "dst": "Шолом Антагонізаторки"}
+{"id": "ARMO:0003411E:FULL:0", "rec": "ARMO", "form_id": "0003411E", "edid": "MS02SuitMechanist", "sub": "FULL", "idx": 0, "src": "The Mechanist's Costume", "dst": "Костюм Механіста"}
+{"id": "ARMO:0003411D:FULL:0", "rec": "ARMO", "form_id": "0003411D", "edid": "MS02SuitAntagonizer", "sub": "FULL", "idx": 0, "src": "The AntAgonizer's Costume", "dst": "Костюм Антагонізаторки"}
+{"id": "ARMO:0003411C:FULL:0", "rec": "ARMO", "form_id": "0003411C", "edid": "ArmorVault101SecurityHelmet", "sub": "FULL", "idx": 0, "src": "Vault 101 Security Helmet", "dst": "Шолом охорони Сховища 101"}
+{"id": "ARMO:0003411B:FULL:0", "rec": "ARMO", "form_id": "0003411B", "edid": "OutfitJumpsuitRedRacer", "sub": "FULL", "idx": 0, "src": "Red Racer Jumpsuit", "dst": "Комбінезон «Червоний гонщик»"}
+{"id": "ARMO:0003411A:FULL:0", "rec": "ARMO", "form_id": "0003411A", "edid": "OutfitJumpsuitRobco", "sub": "FULL", "idx": 0, "src": "RobCo Jumpsuit", "dst": "Комбінезон «РобКо»"}
+{"id": "ARMO:00034119:FULL:0", "rec": "ARMO", "form_id": "00034119", "edid": "ArmorTenpennySecurity", "sub": "FULL", "idx": 0, "src": "Tenpenny Security Uniform", "dst": "Форма охорони Тенпенні"}
+{"id": "ARMO:00034105:FULL:0", "rec": "ARMO", "form_id": "00034105", "edid": "MS18RangerHelmet", "sub": "FULL", "idx": 0, "src": "Ranger Battle Helmet", "dst": "Бойовий шолом рейнджерів"}
+{"id": "ARMO:000340FF:FULL:0", "rec": "ARMO", "form_id": "000340FF", "edid": "OutfitWastelandDoctor02", "sub": "FULL", "idx": 0, "src": "Wasteland Surgeon Outfit", "dst": "Одяг хірурга пусток"}
+{"id": "ARMO:000340FE:FULL:0", "rec": "ARMO", "form_id": "000340FE", "edid": "OutfitWastelandDoctor01", "sub": "FULL", "idx": 0, "src": "Wasteland Doctor Fatigues", "dst": "Форма лікаря пусток"}
+{"id": "ARMO:000340FD:FULL:0", "rec": "ARMO", "form_id": "000340FD", "edid": "GlassesBlackrimmed", "sub": "FULL", "idx": 0, "src": "Eyeglasses", "dst": "Окуляри"}
+{"id": "ARMO:000340FC:FULL:0", "rec": "ARMO", "form_id": "000340FC", "edid": "MQ04SlasherMask", "sub": "FULL", "idx": 0, "src": "Pint-Sized Slasher Mask", "dst": "Маска Малого різника"}
+{"id": "ARMO:000340FB:FULL:0", "rec": "ARMO", "form_id": "000340FB", "edid": "KIDOutfitWastelandChild04", "sub": "FULL", "idx": 0, "src": "Athlete of the Wastes Outfit", "dst": "Одяг атлета пусток"}
+{"id": "ARMO:000340FA:FULL:0", "rec": "ARMO", "form_id": "000340FA", "edid": "KIDOutfitWastelandChild03", "sub": "FULL", "idx": 0, "src": "Wasteland Scout Uniform", "dst": "Форма розвідника пусток"}
+{"id": "ARMO:000340F9:FULL:0", "rec": "ARMO", "form_id": "000340F9", "edid": "KIDOutfitWastelandChild02", "sub": "FULL", "idx": 0, "src": "Junior Officer Outfit", "dst": "Форма молодшого офіцера"}
+{"id": "ARMO:000340F8:FULL:0", "rec": "ARMO", "form_id": "000340F8", "edid": "KIDOutfitWastelandChild01", "sub": "FULL", "idx": 0, "src": "Ragamuffin Outfit", "dst": "Одяг обірванця"}
+{"id": "ARMO:000340F2:FULL:0", "rec": "ARMO", "form_id": "000340F2", "edid": "KIDVaultSuitChild101", "sub": "FULL", "idx": 0, "src": "Vault 101 Child's Jumpsuit", "dst": "Дитячий комбінезон Сховища 101"}
+{"id": "ARMO:000340EF:FULL:0", "rec": "ARMO", "form_id": "000340EF", "edid": "VaultSuit112", "sub": "FULL", "idx": 0, "src": "Vault 112 Jumpsuit", "dst": "Комбінезон Сховища 112"}
+{"id": "ARMO:000340ED:FULL:0", "rec": "ARMO", "form_id": "000340ED", "edid": "VaultSuit87", "sub": "FULL", "idx": 0, "src": "Vault 87 Jumpsuit", "dst": "Комбінезон Сховища 87"}
+{"id": "ARMO:000340EB:FULL:0", "rec": "ARMO", "form_id": "000340EB", "edid": "MS01OutfitRedHat", "sub": "FULL", "idx": 0, "src": "Red's Bandana", "dst": "Бандана Ред"}
+{"id": "ARMO:000340EA:FULL:0", "rec": "ARMO", "form_id": "000340EA", "edid": "MS01OutfitRed", "sub": "FULL", "idx": 0, "src": "Red's Jumpsuit", "dst": "Комбінезон Ред"}
+{"id": "ARMO:000340E9:FULL:0", "rec": "ARMO", "form_id": "000340E9", "edid": "OutfitOasisVillager", "sub": "FULL", "idx": 0, "src": "Oasis Villager Robe", "dst": "Мантія мешканця Оазису"}
+{"id": "ARMO:000340E8:FULL:0", "rec": "ARMO", "form_id": "000340E8", "edid": "OutfitOasisDruid", "sub": "FULL", "idx": 0, "src": "Oasis Robe", "dst": "Мантія Оазису"}
+{"id": "ARMO:000340E7:FULL:0", "rec": "ARMO", "form_id": "000340E7", "edid": "KIDOutfitMayorMacCready", "sub": "FULL", "idx": 0, "src": "Mayor MacCready's Outfit", "dst": "Одяг мера МакКріді"}
+{"id": "ARMO:000340E6:FULL:0", "rec": "ARMO", "form_id": "000340E6", "edid": "OutfitPrewarNegligee", "sub": "FULL", "idx": 0, "src": "Sexy Sleepwear", "dst": "Спокуслива піжама"}
+{"id": "ARMO:000340E4:FULL:0", "rec": "ARMO", "form_id": "000340E4", "edid": "KIDOutfitLittleLamplighter01", "sub": "FULL", "idx": 0, "src": "Kid's Cave Rat Outfit", "dst": "Одяг малого печерного щура"}
+{"id": "ARMO:000340E1:FULL:0", "rec": "ARMO", "form_id": "000340E1", "edid": "KIDHatPoliceChild", "sub": "FULL", "idx": 0, "src": "Kid's Police Hat", "dst": "Дитячий поліцейський кашкет"}
+{"id": "ARMO:000340DE:FULL:0", "rec": "ARMO", "form_id": "000340DE", "edid": "OutfitEnclaveOfficer01", "sub": "FULL", "idx": 0, "src": "Enclave Officer Uniform", "dst": "Форма офіцера Анклаву"}
+{"id": "ARMO:000340DA:FULL:0", "rec": "ARMO", "form_id": "000340DA", "edid": "OutfitDoctorLi", "sub": "FULL", "idx": 0, "src": "Doctor Li's Outfit", "dst": "Одяг доктор Лі"}
+{"id": "ARMO:000340D9:FULL:0", "rec": "ARMO", "form_id": "000340D9", "edid": "OutfitRivetCityScientist", "sub": "FULL", "idx": 0, "src": "Scientist Outfit", "dst": "Одяг науковця"}
+{"id": "ARMO:000340D7:FULL:0", "rec": "ARMO", "form_id": "000340D7", "edid": "OutfitProjectPurityDoctor", "sub": "FULL", "idx": 0, "src": "Lab Technician Outfit", "dst": "Одяг лаборанта"}
+{"id": "ARMO:000340D3:FULL:0", "rec": "ARMO", "form_id": "000340D3", "edid": "OutfitChineseCommandoJumpsuitOld", "sub": "FULL", "idx": 0, "src": "Dirty Chinese Jumpsuit", "dst": "Брудний китайський комбінезон"}
+{"id": "ARMO:000340D2:FULL:0", "rec": "ARMO", "form_id": "000340D2", "edid": "OutfitChineseCommandoJumpsuit", "sub": "FULL", "idx": 0, "src": "Chinese Jumpsuit", "dst": "Китайський комбінезон"}
+{"id": "ARMO:000340D1:FULL:0", "rec": "ARMO", "form_id": "000340D1", "edid": "OutfitPrewarSpringDirty", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Spring Outfit", "dst": "Брудний довоєн. весняний одяг"}
+{"id": "ARMO:000340D0:FULL:0", "rec": "ARMO", "form_id": "000340D0", "edid": "OutfitPrewarSpring", "sub": "FULL", "idx": 0, "src": "Pre-War Spring Outfit", "dst": "Довоєнний весняний одяг"}
+{"id": "ARMO:000340CF:FULL:0", "rec": "ARMO", "form_id": "000340CF", "edid": "OutfitPrewarCasualwearDirty", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Casualwear", "dst": "Брудний довоєн. повсякд. одяг"}
+{"id": "ARMO:000340CD:FULL:0", "rec": "ARMO", "form_id": "000340CD", "edid": "HatPrewarBonnet", "sub": "FULL", "idx": 0, "src": "Pre-War Bonnet", "dst": "Довоєнний капелюшок"}
+{"id": "ARMO:000340C8:FULL:0", "rec": "ARMO", "form_id": "000340C8", "edid": "HatPrewarHat", "sub": "FULL", "idx": 0, "src": "Pre-War Hat", "dst": "Довоєнний капелюх"}
+{"id": "ARMO:000340C4:FULL:0", "rec": "ARMO", "form_id": "000340C4", "edid": "KIDOutfitPrewarChildOld", "sub": "FULL", "idx": 0, "src": "Dirty Pre-War Kid's Outfit", "dst": "Брудний довоєн. дитячий одяг"}
+{"id": "ARMO:000340C3:FULL:0", "rec": "ARMO", "form_id": "000340C3", "edid": "KIDOutfitPrewarChild", "sub": "FULL", "idx": 0, "src": "Pre-War Kid's Outfit", "dst": "Довоєнний дитячий одяг"}
+{"id": "ARMO:000340C1:FULL:0", "rec": "ARMO", "form_id": "000340C1", "edid": "KIDHatPrewarCapKid", "sub": "FULL", "idx": 0, "src": "Kid's Baseball Cap", "dst": "Дитяча бейсболка"}
+{"id": "ARMO:00033598:FULL:0", "rec": "ARMO", "form_id": "00033598", "edid": "HelmetHockeyMask", "sub": "FULL", "idx": 0, "src": "Hockey Mask", "dst": "Хокейна маска"}
+{"id": "ARMO:00033080:FULL:0", "rec": "ARMO", "form_id": "00033080", "edid": "ArmorMetalHelmet", "sub": "FULL", "idx": 0, "src": "Metal Helmet", "dst": "Металевий шолом"}
+{"id": "ARMO:0003307F:FULL:0", "rec": "ARMO", "form_id": "0003307F", "edid": "ArmorMetal", "sub": "FULL", "idx": 0, "src": "Metal Armor", "dst": "Металева броня"}
+{"id": "ARMO:0003307E:FULL:0", "rec": "ARMO", "form_id": "0003307E", "edid": "ArmorRaider04", "sub": "FULL", "idx": 0, "src": "Raider Blastmaster Armor", "dst": "Броня рейдера-підривника"}
+{"id": "ARMO:0003307D:FULL:0", "rec": "ARMO", "form_id": "0003307D", "edid": "ArmorRaider03", "sub": "FULL", "idx": 0, "src": "Raider Badlands Armor", "dst": "Броня рейдера пусток"}
+{"id": "ARMO:0003307C:FULL:0", "rec": "ARMO", "form_id": "0003307C", "edid": "ArmorRaider02", "sub": "FULL", "idx": 0, "src": "Raider Sadist Armor", "dst": "Броня рейдера-садиста"}
+{"id": "ARMO:0003307A:FULL:0", "rec": "ARMO", "form_id": "0003307A", "edid": "ArmorRadiationSuitAdvanced", "sub": "FULL", "idx": 0, "src": "Advanced Radiation Suit", "dst": "Покращений радзахисний костюм"}
+{"id": "ARMO:00033078:FULL:0", "rec": "ARMO", "form_id": "00033078", "edid": "ArmorRadiationSuit", "sub": "FULL", "idx": 0, "src": "Radiation Suit", "dst": "Радіозахисний костюм"}
+{"id": "ARMO:0003064D:FULL:0", "rec": "ARMO", "form_id": "0003064D", "edid": "ArmorRecon", "sub": "FULL", "idx": 0, "src": "Recon Armor", "dst": "Розвідброня"}
+{"id": "ARMO:0002DD80:FULL:0", "rec": "ARMO", "form_id": "0002DD80", "edid": "OutfitLucasSimmsHat", "sub": "FULL", "idx": 0, "src": "Sheriff's Hat", "dst": "Капелюх шерифа"}
+{"id": "ARMO:0002DC05:FULL:0", "rec": "ARMO", "form_id": "0002DC05", "edid": "ArmorLeatherUnplayable", "sub": "FULL", "idx": 0, "src": "Leather Armor", "dst": "Шкіряна броня"}
+{"id": "ARMO:0002B385:FULL:0", "rec": "ARMO", "form_id": "0002B385", "edid": "OutfitWastelandMerchant01", "sub": "FULL", "idx": 0, "src": "Roving Trader Outfit", "dst": "Одяг мандрівного торговця"}
+{"id": "ARMO:00028EAD:FULL:0", "rec": "ARMO", "form_id": "00028EAD", "edid": "ArmorReconHelmet", "sub": "FULL", "idx": 0, "src": "Recon Armor Helmet", "dst": "Шолом розвідброні"}
+{"id": "ARMO:00025B83:FULL:0", "rec": "ARMO", "form_id": "00025B83", "edid": "PipBoyGlove", "sub": "FULL", "idx": 0, "src": "Pip-Boy Glove", "dst": "Рукавичка Піп-Боя"}
+{"id": "ARMO:00025083:FULL:0", "rec": "ARMO", "form_id": "00025083", "edid": "ArmorPowerUnplayable", "sub": "FULL", "idx": 0, "src": "Power Armor", "dst": "Силова броня"}
+{"id": "ARMO:000239CC:FULL:0", "rec": "ARMO", "form_id": "000239CC", "edid": "ArmorRivetCitySecurity", "sub": "FULL", "idx": 0, "src": "Rivet City Security Uniform", "dst": "Форма охорони Ривет-Сіті"}
+{"id": "ARMO:000239CB:FULL:0", "rec": "ARMO", "form_id": "000239CB", "edid": "ArmorRivetCitySecurityHelmet", "sub": "FULL", "idx": 0, "src": "Rivet City Security Helmet", "dst": "Шолом охорони Ривет-Сіті"}
+{"id": "ARMO:000236D8:FULL:0", "rec": "ARMO", "form_id": "000236D8", "edid": "PipBoyNPC", "sub": "FULL", "idx": 0, "src": "Pip-Boy 3000", "dst": "Піп-Бой 3000"}
+{"id": "ARMO:00020432:FULL:0", "rec": "ARMO", "form_id": "00020432", "edid": "ArmorRaider01Helmet", "sub": "FULL", "idx": 0, "src": "Raider Psycho-Tic Helmet", "dst": "Психо-шолом рейдера"}
+{"id": "ARMO:0002042F:FULL:0", "rec": "ARMO", "form_id": "0002042F", "edid": "ArmorRaider01", "sub": "FULL", "idx": 0, "src": "Raider Painspike Armor", "dst": "Шипаста броня рейдера"}
+{"id": "ARMO:0002042E:FULL:0", "rec": "ARMO", "form_id": "0002042E", "edid": "OutfitTunnelSnake01", "sub": "FULL", "idx": 0, "src": "Tunnel Snake Outfit", "dst": "Куртка «Тунельних змій»"}
+{"id": "ARMO:00020429:FULL:0", "rec": "ARMO", "form_id": "00020429", "edid": "OutfitLucasSimms", "sub": "FULL", "idx": 0, "src": "Sheriff's Duster", "dst": "Плащ шерифа"}
+{"id": "ARMO:00020426:FULL:0", "rec": "ARMO", "form_id": "00020426", "edid": "ArmorCombatHelmet", "sub": "FULL", "idx": 0, "src": "Combat Helmet", "dst": "Бойовий шолом"}
+{"id": "ARMO:00020423:FULL:0", "rec": "ARMO", "form_id": "00020423", "edid": "ArmorLeather", "sub": "FULL", "idx": 0, "src": "Leather Armor", "dst": "Шкіряна броня"}
+{"id": "ARMO:00020420:FULL:0", "rec": "ARMO", "form_id": "00020420", "edid": "ArmorCombat", "sub": "FULL", "idx": 0, "src": "Combat Armor", "dst": "Бойова броня"}
+{"id": "ARMO:0001EA6D:FULL:0", "rec": "ARMO", "form_id": "0001EA6D", "edid": "OutfitPrewarCasualwear", "sub": "FULL", "idx": 0, "src": "Pre-War Casualwear", "dst": "Довоєнний повсякденний одяг"}
+{"id": "ARMO:0001DC1C:FULL:0", "rec": "ARMO", "form_id": "0001DC1C", "edid": "MS12GhoulMask", "sub": "FULL", "idx": 0, "src": "Ghoul Mask", "dst": "Маска гуля"}
+{"id": "ARMO:0001CBDD:FULL:0", "rec": "ARMO", "form_id": "0001CBDD", "edid": "ArmorVault101Security", "sub": "FULL", "idx": 0, "src": "Vault 101 Security Armor", "dst": "Броня охорони Сховища 101"}
+{"id": "ARMO:0001CBDC:FULL:0", "rec": "ARMO", "form_id": "0001CBDC", "edid": "VaultLabCoat", "sub": "FULL", "idx": 0, "src": "Vault Lab Uniform", "dst": "Халат ученого Сховища"}
+{"id": "ARMO:0001CBDB:FULL:0", "rec": "ARMO", "form_id": "0001CBDB", "edid": "OutfitWasteland03", "sub": "FULL", "idx": 0, "src": "Wasteland Settler Outfit", "dst": "Одяг поселенця пусток"}
+{"id": "ARMO:0001BA00:FULL:0", "rec": "ARMO", "form_id": "0001BA00", "edid": "OutfitWasteland02", "sub": "FULL", "idx": 0, "src": "Wasteland Wanderer Outfit", "dst": "Одяг мандрівника пусток"}
+{"id": "ARMO:00018DE5:FULL:0", "rec": "ARMO", "form_id": "00018DE5", "edid": "OutfitWasteland01", "sub": "FULL", "idx": 0, "src": "Brahmin-Skin Outfit", "dst": "Одяг зі шкіри браміна"}
+{"id": "ARMO:00015038:FULL:0", "rec": "ARMO", "form_id": "00015038", "edid": "PipBoy", "sub": "FULL", "idx": 0, "src": "Pip-Boy 3000", "dst": "Піп-Бой 3000"}
+{"id": "ARMO:00014E13:FULL:0", "rec": "ARMO", "form_id": "00014E13", "edid": "ArmorPower", "sub": "FULL", "idx": 0, "src": "Power Armor", "dst": "Силова броня"}
+{"id": "ARMO:00014C08:FULL:0", "rec": "ARMO", "form_id": "00014C08", "edid": "ArmorPowerHelmet", "sub": "FULL", "idx": 0, "src": "Power Helmet", "dst": "Силовий шолом"}
+{"id": "ARMO:0000431E:FULL:0", "rec": "ARMO", "form_id": "0000431E", "edid": "VaultSuit101", "sub": "FULL", "idx": 0, "src": "Vault 101 Jumpsuit", "dst": "Комбінезон Сховища 101"}
+{"id": "WEAP:0007C10C:FULL:0", "rec": "WEAP", "form_id": "0007C10C", "edid": "FollowerRL3Plasma1HP", "sub": "FULL", "idx": 0, "src": "Plasma Gun", "dst": "Плазмова рушниця"}
+{"id": "WEAP:0007C10B:FULL:0", "rec": "WEAP", "form_id": "0007C10B", "edid": "FollowerRL3Flamer2HL", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:00074795:FULL:0", "rec": "WEAP", "form_id": "00074795", "edid": "DemoLaserRifle", "sub": "FULL", "idx": 0, "src": "Laser Rifle", "dst": "Лазерна гвинтівка"}
+{"id": "WEAP:0006415D:FULL:0", "rec": "WEAP", "form_id": "0006415D", "edid": "FollowersCloverChineseOfficerSword", "sub": "FULL", "idx": 0, "src": "Chinese Officer's Sword", "dst": "Меч китайського офіцера"}
+{"id": "WEAP:00064093:FULL:0", "rec": "WEAP", "form_id": "00064093", "edid": "FollowersCharonCombatKnife", "sub": "FULL", "idx": 0, "src": "Combat Knife", "dst": "Бойовий ніж"}
+{"id": "WEAP:0006407F:FULL:0", "rec": "WEAP", "form_id": "0006407F", "edid": "FollowersButchSwitchblade", "sub": "FULL", "idx": 0, "src": "Switchblade", "dst": "Викидний ніж"}
+{"id": "WEAP:00063FDC:FULL:0", "rec": "WEAP", "form_id": "00063FDC", "edid": "FollowersJerichoNailBoard", "sub": "FULL", "idx": 0, "src": "Nail Board", "dst": "Дошка з цвяхами"}
+{"id": "WEAP:00063FA2:FULL:0", "rec": "WEAP", "form_id": "00063FA2", "edid": "FollowersFawkesSledgehammer", "sub": "FULL", "idx": 0, "src": "Sledgehammer", "dst": "Кувалда"}
+{"id": "WEAP:00063E8A:FULL:0", "rec": "WEAP", "form_id": "00063E8A", "edid": "FollowersCrossLaserPistol", "sub": "FULL", "idx": 0, "src": "Laser Pistol", "dst": "Лазерний пістолет"}
+{"id": "WEAP:00066346:FULL:0", "rec": "WEAP", "form_id": "00066346", "edid": "WeapUniqueSydneys10mmSubGunFollwerVersion", "sub": "FULL", "idx": 0, "src": "Sydney's 10mm \"Ultra\" SMG", "dst": "10-мм «Ультра» ПП Сідні"}
+{"id": "WEAP:0003E5E2:FULL:0", "rec": "WEAP", "form_id": "0003E5E2", "edid": "VertibirdBombGun", "sub": "FULL", "idx": 0, "src": "Vertibird Bomb Gun", "dst": "Бомбомет гвинтокрила"}
+{"id": "WEAP:000CB602:FULL:0", "rec": "WEAP", "form_id": "000CB602", "edid": "WeapUniqueKnifeCombat", "sub": "FULL", "idx": 0, "src": "Occam's Razor", "dst": "Бритва Оккама"}
+{"id": "WEAP:000CB601:FULL:0", "rec": "WEAP", "form_id": "000CB601", "edid": "WeapUniquePowerFist", "sub": "FULL", "idx": 0, "src": "Fisto!", "dst": "Фісто!"}
+{"id": "WEAP:000CB548:FULL:0", "rec": "WEAP", "form_id": "000CB548", "edid": "WeapUniqueVictoryRifle", "sub": "FULL", "idx": 0, "src": "Victory Rifle", "dst": "Гвинтівка «Перемога»"}
+{"id": "WEAP:000CB547:FULL:0", "rec": "WEAP", "form_id": "000CB547", "edid": "WeapUniqueVengeance", "sub": "FULL", "idx": 0, "src": "Vengeance", "dst": "Помста"}
+{"id": "WEAP:000CB546:FULL:0", "rec": "WEAP", "form_id": "000CB546", "edid": "WeapUniqueBreaker", "sub": "FULL", "idx": 0, "src": "Breaker", "dst": "Крушитель"}
+{"id": "WEAP:000CAFA9:FULL:0", "rec": "WEAP", "form_id": "000CAFA9", "edid": "WeapUniqueJundersBrassKnuckles", "sub": "FULL", "idx": 0, "src": "Plunkett's Valid Points", "dst": "Аргументи Планкетта"}
+{"id": "WEAP:000C80BE:FULL:0", "rec": "WEAP", "form_id": "000C80BE", "edid": "WeapUniqueStabhappy", "sub": "FULL", "idx": 0, "src": "Stabhappy", "dst": "Ніжолюб"}
+{"id": "WEAP:000C80BD:FULL:0", "rec": "WEAP", "form_id": "000C80BD", "edid": "WeapUniqueBurnmaster", "sub": "FULL", "idx": 0, "src": "Burnmaster", "dst": "Спалювач"}
+{"id": "WEAP:000C80BC:FULL:0", "rec": "WEAP", "form_id": "000C80BC", "edid": "WeapUniqueExcalibat", "sub": "FULL", "idx": 0, "src": "Excalibat", "dst": "Екскалібита"}
+{"id": "WEAP:000C80BB:FULL:0", "rec": "WEAP", "form_id": "000C80BB", "edid": "WeapUniqueCursebreaker", "sub": "FULL", "idx": 0, "src": "Curse Breaker", "dst": "Руйнівник проклять"}
+{"id": "WEAP:000C80BA:FULL:0", "rec": "WEAP", "form_id": "000C80BA", "edid": "WeapUniqueFirelance", "sub": "FULL", "idx": 0, "src": "Firelance", "dst": "Вогненний спис"}
+{"id": "WEAP:000C80B9:FULL:0", "rec": "WEAP", "form_id": "000C80B9", "edid": "WeapUniqueLoveTap", "sub": "FULL", "idx": 0, "src": "Love Tap", "dst": "Любовний стусан"}
+{"id": "WEAP:000C80B8:FULL:0", "rec": "WEAP", "form_id": "000C80B8", "edid": "WeapUniqueCloversCleaver", "sub": "FULL", "idx": 0, "src": "Clover's Cleaver", "dst": "Сікач Кловер"}
+{"id": "WEAP:000C800E:FULL:0", "rec": "WEAP", "form_id": "000C800E", "edid": "WeapUniqueXuanlongAssaultRifle", "sub": "FULL", "idx": 0, "src": "Xuanlong Assault Rifle", "dst": "Штурмова гвинтівка Сюаньлун"}
+{"id": "WEAP:000C6E5B:FULL:0", "rec": "WEAP", "form_id": "000C6E5B", "edid": "WeapUniqueJackTheRipper", "sub": "FULL", "idx": 0, "src": "Jack", "dst": "Джек"}
+{"id": "WEAP:000C58EE:FULL:0", "rec": "WEAP", "form_id": "000C58EE", "edid": "MS04FireAntGuardFlame2HL", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:000C553F:FULL:0", "rec": "WEAP", "form_id": "000C553F", "edid": "WeapUniqueProtectronGaze", "sub": "FULL", "idx": 0, "src": "Protectron's Gaze", "dst": "Погляд Протектрона"}
+{"id": "WEAP:000C553E:FULL:0", "rec": "WEAP", "form_id": "000C553E", "edid": "WeapUniqueAntSting", "sub": "FULL", "idx": 0, "src": "Ant's Sting", "dst": "Жало мурахи"}
+{"id": "WEAP:000C310F:FULL:0", "rec": "WEAP", "form_id": "000C310F", "edid": "WeapUniqueBoardOfEducation", "sub": "FULL", "idx": 0, "src": "Board of Education", "dst": "Дошка знань"}
+{"id": "WEAP:000C0327:FULL:0", "rec": "WEAP", "form_id": "000C0327", "edid": "CG02WeapBBGun", "sub": "FULL", "idx": 0, "src": "BB Gun", "dst": "Пневматична рушниця"}
+{"id": "WEAP:000BFF62:FULL:0", "rec": "WEAP", "form_id": "000BFF62", "edid": "WeapUniqueShocker", "sub": "FULL", "idx": 0, "src": "The Shocker", "dst": "Шокер"}
+{"id": "WEAP:000BF5A4:FULL:0", "rec": "WEAP", "form_id": "000BF5A4", "edid": "RobobrainMesmetron", "sub": "FULL", "idx": 0, "src": "Mesmetron", "dst": "Месметрон"}
+{"id": "WEAP:000001F6:FULL:0", "rec": "WEAP", "form_id": "000001F6", "edid": "GasTrapDummy", "sub": "FULL", "idx": 0, "src": "GasTrap Dummy", "dst": "Газова пастка"}
+{"id": "WEAP:00066C77:FULL:0", "rec": "WEAP", "form_id": "00066C77", "edid": "WeapUniqueTheBreak", "sub": "FULL", "idx": 0, "src": "The Break", "dst": "Розлом"}
+{"id": "WEAP:00066C76:FULL:0", "rec": "WEAP", "form_id": "00066C76", "edid": "WeapUniqueOlPainless", "sub": "FULL", "idx": 0, "src": "Ol' Painless", "dst": "Старенька Безболісна"}
+{"id": "WEAP:0001A334:FULL:0", "rec": "WEAP", "form_id": "0001A334", "edid": "FollowersButch10mmPistol", "sub": "FULL", "idx": 0, "src": "10mm Pistol", "dst": "10-мм пістолет"}
+{"id": "WEAP:0001A333:FULL:0", "rec": "WEAP", "form_id": "0001A333", "edid": "FollowersFawkesGatlingLaser", "sub": "FULL", "idx": 0, "src": "Gatling Laser", "dst": "Лазер Ґатлінґа"}
+{"id": "WEAP:00018E54:FULL:0", "rec": "WEAP", "form_id": "00018E54", "edid": "TurretGunCeiling03", "sub": "FULL", "idx": 0, "src": "Turret Gun", "dst": "Турельна гармата"}
+{"id": "WEAP:00018E53:FULL:0", "rec": "WEAP", "form_id": "00018E53", "edid": "TurretGunCeiling02", "sub": "FULL", "idx": 0, "src": "Turret Gun", "dst": "Турельна гармата"}
+{"id": "WEAP:000B8793:FULL:0", "rec": "WEAP", "form_id": "000B8793", "edid": "MS04QueenAnt2HL", "sub": "FULL", "idx": 0, "src": "Acid Spit", "dst": "Кислотний плювок"}
+{"id": "WEAP:000B4178:FULL:0", "rec": "WEAP", "form_id": "000B4178", "edid": "ElderLyonsLaserPistol", "sub": "FULL", "idx": 0, "src": "Laser Pistol", "dst": "Лазерний пістолет"}
+{"id": "WEAP:000B2943:FULL:0", "rec": "WEAP", "form_id": "000B2943", "edid": "WeapRollingPin", "sub": "FULL", "idx": 0, "src": "Rolling Pin", "dst": "Качалка"}
+{"id": "WEAP:000B2644:FULL:0", "rec": "WEAP", "form_id": "000B2644", "edid": "WeapUniqueMissLauncher", "sub": "FULL", "idx": 0, "src": "Miss Launcher", "dst": "Промахомет"}
+{"id": "WEAP:000B0E7C:FULL:0", "rec": "WEAP", "form_id": "000B0E7C", "edid": "FollowersCrossSuperSledge", "sub": "FULL", "idx": 0, "src": "Super Sledge", "dst": "Супермолот"}
+{"id": "WEAP:000AE8AE:FULL:0", "rec": "WEAP", "form_id": "000AE8AE", "edid": "FollowersCloverShotgun", "sub": "FULL", "idx": 0, "src": "Sawed-Off Shotgun", "dst": "Обріз"}
+{"id": "WEAP:000ABBE4:FULL:0", "rec": "WEAP", "form_id": "000ABBE4", "edid": "MQ11AutumnLaserPistol", "sub": "FULL", "idx": 0, "src": "Col. Autumn's Laser Pistol", "dst": "Лазерний пістолет полк. Отема"}
+{"id": "WEAP:000A874B:FULL:0", "rec": "WEAP", "form_id": "000A874B", "edid": "WeapUniqueTenderizer", "sub": "FULL", "idx": 0, "src": "The Tenderizer", "dst": "Відбивачка"}
+{"id": "WEAP:000A84BD:FULL:0", "rec": "WEAP", "form_id": "000A84BD", "edid": "TurretGunCeiling01", "sub": "FULL", "idx": 0, "src": "Turret Gun", "dst": "Турельна гармата"}
+{"id": "WEAP:000A0C02:FULL:0", "rec": "WEAP", "form_id": "000A0C02", "edid": "MisterHandyFlamer2HL", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:000A01DD:FULL:0", "rec": "WEAP", "form_id": "000A01DD", "edid": "WeapNailBoard", "sub": "FULL", "idx": 0, "src": "Nail Board", "dst": "Дошка з цвяхами"}
+{"id": "WEAP:0009E8DF:FULL:0", "rec": "WEAP", "form_id": "0009E8DF", "edid": "MS04FireAntSoldierFlame2HL", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:00060C2C:FULL:0", "rec": "WEAP", "form_id": "00060C2C", "edid": "WeapUniqueZhuRongChinesePistol", "sub": "FULL", "idx": 0, "src": "Zhu-Rong v418 Chinese Pistol", "dst": "Кит. пістолет Чжу-Жун v418"}
+{"id": "WEAP:00092966:FULL:0", "rec": "WEAP", "form_id": "00092966", "edid": "WeapUniqueReservistsRifle", "sub": "FULL", "idx": 0, "src": "Reservist's Rifle", "dst": "Гвинтівка резервіста"}
+{"id": "WEAP:00078442:FULL:0", "rec": "WEAP", "form_id": "00078442", "edid": "WeapUniqueHighwaymansFriendTireIron", "sub": "FULL", "idx": 0, "src": "Highwayman's Friend", "dst": "Друг розбійника"}
+{"id": "WEAP:00078441:FULL:0", "rec": "WEAP", "form_id": "00078441", "edid": "WeapUniqueVancesChineseSword", "sub": "FULL", "idx": 0, "src": "Vampire's Edge", "dst": "Лезо вампіра"}
+{"id": "WEAP:00078440:FULL:0", "rec": "WEAP", "form_id": "00078440", "edid": "WeapUniqueButchToothpick", "sub": "FULL", "idx": 0, "src": "Butch's Toothpick", "dst": "Зубочистка Буча"}
+{"id": "WEAP:0007843F:FULL:0", "rec": "WEAP", "form_id": "0007843F", "edid": "WeapUniqueFawkesSuperSledge", "sub": "FULL", "idx": 0, "src": "Fawkes' Super Sledge", "dst": "Супермолот Фокса"}
+{"id": "WEAP:0007843D:FULL:0", "rec": "WEAP", "form_id": "0007843D", "edid": "WeapUniqueOGradysPoliceBaton", "sub": "FULL", "idx": 0, "src": "O'Grady's Peacemaker", "dst": "Миротворець О'Ґрейді"}
+{"id": "WEAP:0006E8CE:FULL:0", "rec": "WEAP", "form_id": "0006E8CE", "edid": "QueenAnt2HL", "sub": "FULL", "idx": 0, "src": "Acid Spit", "dst": "Кислотний плювок"}
+{"id": "WEAP:0006B53A:FULL:0", "rec": "WEAP", "form_id": "0006B53A", "edid": "WeapUniqueKneecapper", "sub": "FULL", "idx": 0, "src": "The Kneecapper", "dst": "Колінобій"}
+{"id": "WEAP:0006B539:FULL:0", "rec": "WEAP", "form_id": "0006B539", "edid": "WeapUniqueA321PlasmaRifle", "sub": "FULL", "idx": 0, "src": "A3-21's Plasma Rifle", "dst": "Плазмова гвинтівка A3-21"}
+{"id": "WEAP:0006B538:FULL:0", "rec": "WEAP", "form_id": "0006B538", "edid": "WeapUniqueMS18Minigun", "sub": "FULL", "idx": 0, "src": "Eugene", "dst": "Юджин"}
+{"id": "WEAP:0006B536:FULL:0", "rec": "WEAP", "form_id": "0006B536", "edid": "WeapUniqueSmugglersEndLaserPistol", "sub": "FULL", "idx": 0, "src": "Smuggler's End", "dst": "Кінець контрабандиста"}
+{"id": "WEAP:0006B535:FULL:0", "rec": "WEAP", "form_id": "0006B535", "edid": "WeapUniqueBlackBartsBBGun", "sub": "FULL", "idx": 0, "src": "Black Bart's Bane", "dst": "Погибель Чорного Барта"}
+{"id": "WEAP:0006B534:FULL:0", "rec": "WEAP", "form_id": "0006B534", "edid": "WeapUniqueTerribleShotgun", "sub": "FULL", "idx": 0, "src": "The Terrible Shotgun", "dst": "Жахливий дробовик"}
+{"id": "WEAP:0006B533:FULL:0", "rec": "WEAP", "form_id": "0006B533", "edid": "WeapUniqueWandaAssaultRifle", "sub": "FULL", "idx": 0, "src": "Wanda", "dst": "Ванда"}
+{"id": "WEAP:0006B532:FULL:0", "rec": "WEAP", "form_id": "0006B532", "edid": "WeapUniqueLawDog32CalPistol", "sub": "FULL", "idx": 0, "src": "Law Dog", "dst": "Пес закону"}
+{"id": "WEAP:0006B531:FULL:0", "rec": "WEAP", "form_id": "0006B531", "edid": "WeapUniqueColAutumns10mmPistol", "sub": "FULL", "idx": 0, "src": "Col. Autumn's 10mm Pistol", "dst": "10-мм пістолет полк. Отема"}
+{"id": "WEAP:00089C51:FULL:0", "rec": "WEAP", "form_id": "00089C51", "edid": "VertibirdGun", "sub": "FULL", "idx": 0, "src": "Vertibird Gun", "dst": "Гармата гвинтокрила"}
+{"id": "WEAP:0007F598:FULL:0", "rec": "WEAP", "form_id": "0007F598", "edid": "MirelurkSonic2HL", "sub": "FULL", "idx": 0, "src": "Shriek", "dst": "Вереск"}
+{"id": "WEAP:0007B23A:FULL:0", "rec": "WEAP", "form_id": "0007B23A", "edid": "Turret03Laser2HR", "sub": "FULL", "idx": 0, "src": "Laser", "dst": "Лазер"}
+{"id": "WEAP:0007B239:FULL:0", "rec": "WEAP", "form_id": "0007B239", "edid": "Turret02Laser2HR", "sub": "FULL", "idx": 0, "src": "Laser", "dst": "Лазер"}
+{"id": "WEAP:0007B237:FULL:0", "rec": "WEAP", "form_id": "0007B237", "edid": "Turret01Laser2HR", "sub": "FULL", "idx": 0, "src": "Laser", "dst": "Лазер"}
+{"id": "WEAP:00078C60:FULL:0", "rec": "WEAP", "form_id": "00078C60", "edid": "MS04FireAntWorkerFlame2HL", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:0006F210:FULL:0", "rec": "WEAP", "form_id": "0006F210", "edid": "SonoraCruzWeap10mmPistol", "sub": "FULL", "idx": 0, "src": "10mm Pistol", "dst": "10-мм пістолет"}
+{"id": "WEAP:0006E7CC:FULL:0", "rec": "WEAP", "form_id": "0006E7CC", "edid": "WeapUniqueSydneys10mmSubGun", "sub": "FULL", "idx": 0, "src": "Sydney's 10mm \"Ultra\" SMG", "dst": "10-мм «Ультра» ПП Сідні"}
+{"id": "WEAP:00061793:FULL:0", "rec": "WEAP", "form_id": "00061793", "edid": "WeapUniqueWazerWifle", "sub": "FULL", "idx": 0, "src": "Wazer Wifle", "dst": "Лазейна гвинтівка"}
+{"id": "WEAP:0005932F:FULL:0", "rec": "WEAP", "form_id": "0005932F", "edid": "LibertyPrimeWeapBomb", "sub": "FULL", "idx": 0, "src": "LibertyPrimeWeapBomb", "dst": "Бомба Ліберті Прайма"}
+{"id": "WEAP:00058717:FULL:0", "rec": "WEAP", "form_id": "00058717", "edid": "CentaurSpitMissile", "sub": "FULL", "idx": 0, "src": "Radioactive Spit", "dst": "Радіоактивний плювок"}
+{"id": "WEAP:00057E8F:FULL:0", "rec": "WEAP", "form_id": "00057E8F", "edid": "SentryBotMissileLauncher2HL", "sub": "FULL", "idx": 0, "src": "Missile Launcher", "dst": "Ракетомет"}
+{"id": "WEAP:00057E8E:FULL:0", "rec": "WEAP", "form_id": "00057E8E", "edid": "SentryBotMinigun2HR", "sub": "FULL", "idx": 0, "src": "SentryBot Minigun", "dst": "Мініґан робота"}
+{"id": "WEAP:00033FE2:FULL:0", "rec": "WEAP", "form_id": "00033FE2", "edid": "LibertyPrimeLaser", "sub": "FULL", "idx": 0, "src": "Liberty Laser", "dst": "Лазер Свободи"}
+{"id": "WEAP:00033D84:FULL:0", "rec": "WEAP", "form_id": "00033D84", "edid": "TrapBaseball", "sub": "FULL", "idx": 0, "src": "Baseball", "dst": "Бейсбольний м'яч"}
+{"id": "WEAP:00050F92:FULL:0", "rec": "WEAP", "form_id": "00050F92", "edid": "MysteriousStranger44Magnum", "sub": "FULL", "idx": 0, "src": ".44 Magnum", "dst": "Магнум .44"}
+{"id": "WEAP:00050ED0:FULL:0", "rec": "WEAP", "form_id": "00050ED0", "edid": "RobobrainLaser1HPRight", "sub": "FULL", "idx": 0, "src": "Laser", "dst": "Лазер"}
+{"id": "WEAP:00040840:FULL:0", "rec": "WEAP", "form_id": "00040840", "edid": "FollowersJerichoChineseAssaultRifle", "sub": "FULL", "idx": 0, "src": "Chinese Assault Rifle", "dst": "Китайська штурмова гвинтівка"}
+{"id": "WEAP:000389AF:FULL:0", "rec": "WEAP", "form_id": "000389AF", "edid": "SentryBotGatling2HH", "sub": "FULL", "idx": 0, "src": "SentryBot Laser Gatling", "dst": "Лазер Ґатлінґа робота"}
+{"id": "WEAP:000303A2:FULL:0", "rec": "WEAP", "form_id": "000303A2", "edid": "WeapUniqueBlackhawk", "sub": "FULL", "idx": 0, "src": "Blackhawk", "dst": "Чорний яструб"}
+{"id": "WEAP:00022FF1:FULL:0", "rec": "WEAP", "form_id": "00022FF1", "edid": "EyeBot1HP", "sub": "FULL", "idx": 0, "src": "Electrical Zap", "dst": "Електророзряд"}
+{"id": "WEAP:0003C07A:FULL:0", "rec": "WEAP", "form_id": "0003C07A", "edid": "MS06LincolnsRifle", "sub": "FULL", "idx": 0, "src": "Lincoln's Repeater", "dst": "Гвинтівка Лінкольна"}
+{"id": "WEAP:0003BC6F:FULL:0", "rec": "WEAP", "form_id": "0003BC6F", "edid": "MisterHandyBuzzsaw", "sub": "FULL", "idx": 0, "src": "Buzzsaw", "dst": "Циркулярка"}
+{"id": "WEAP:00039550:FULL:0", "rec": "WEAP", "form_id": "00039550", "edid": "MisterGutsyFlamer2HL", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:0003954F:FULL:0", "rec": "WEAP", "form_id": "0003954F", "edid": "MisterGutsyPlasma1HP", "sub": "FULL", "idx": 0, "src": "Plasma Gun", "dst": "Плазмова рушниця"}
+{"id": "WEAP:000372B8:FULL:0", "rec": "WEAP", "form_id": "000372B8", "edid": "FollowersCharonShotgun", "sub": "FULL", "idx": 0, "src": "Combat Shotgun", "dst": "Бойовий дробовик"}
+{"id": "WEAP:0003713D:FULL:0", "rec": "WEAP", "form_id": "0003713D", "edid": "FollowersCharonShotgunScene", "sub": "FULL", "idx": 0, "src": "Combat Shotgun", "dst": "Бойовий дробовик"}
+{"id": "WEAP:0003422B:FULL:0", "rec": "WEAP", "form_id": "0003422B", "edid": "WeapUniqueMIRV", "sub": "FULL", "idx": 0, "src": "Experimental MIRV", "dst": "Експериментальний MIRV"}
+{"id": "WEAP:00030664:FULL:0", "rec": "WEAP", "form_id": "00030664", "edid": "MS03BaitGrenade", "sub": "FULL", "idx": 0, "src": "Mirelurk Bait Grenade", "dst": "Приманка на болотника"}
+{"id": "WEAP:0002D3B7:FULL:0", "rec": "WEAP", "form_id": "0002D3B7", "edid": "MS03Repellent", "sub": "FULL", "idx": 0, "src": "Repellent Stick", "dst": "Відлякувач"}
+{"id": "WEAP:0002B3CB:FULL:0", "rec": "WEAP", "form_id": "0002B3CB", "edid": "WeapChineseOfficerSword", "sub": "FULL", "idx": 0, "src": "Chinese Officer's Sword", "dst": "Меч китайського офіцера"}
+{"id": "WEAP:00028172:FULL:0", "rec": "WEAP", "form_id": "00028172", "edid": "MQ04Mine", "sub": "FULL", "idx": 0, "src": "Frag Mine", "dst": "Осколкова міна"}
+{"id": "WEAP:00029769:FULL:0", "rec": "WEAP", "form_id": "00029769", "edid": "MQ04RollingPin", "sub": "FULL", "idx": 0, "src": "Rolling Pin", "dst": "Качалка"}
+{"id": "WEAP:000289C3:FULL:0", "rec": "WEAP", "form_id": "000289C3", "edid": "WeapSwitchBlade", "sub": "FULL", "idx": 0, "src": "Switchblade", "dst": "Викидний ніж"}
+{"id": "WEAP:0002869C:FULL:0", "rec": "WEAP", "form_id": "0002869C", "edid": "MQ04SlasherKnife", "sub": "FULL", "idx": 0, "src": "Slasher Knife", "dst": "Ніж різника"}
+{"id": "WEAP:00021367:FULL:0", "rec": "WEAP", "form_id": "00021367", "edid": "BehemothFireHydrant", "sub": "FULL", "idx": 0, "src": "Fire Hydrant", "dst": "Пожежний гідрант"}
+{"id": "WEAP:0001FFEC:FULL:0", "rec": "WEAP", "form_id": "0001FFEC", "edid": "WeapAssaultRifle", "sub": "FULL", "idx": 0, "src": "Assault Rifle", "dst": "Штурмова гвинтівка"}
+{"id": "WEAP:00018B9F:FULL:0", "rec": "WEAP", "form_id": "00018B9F", "edid": "ProtectronHeadLaser2HL", "sub": "FULL", "idx": 0, "src": "Head Laser", "dst": "Головний лазер"}
+{"id": "WEAP:00018B9E:FULL:0", "rec": "WEAP", "form_id": "00018B9E", "edid": "ProtectronHandLaser1HP", "sub": "FULL", "idx": 0, "src": "Hand Laser", "dst": "Ручний лазер"}
+{"id": "WEAP:00004354:FULL:0", "rec": "WEAP", "form_id": "00004354", "edid": "WeapSpikedKnuckles", "sub": "FULL", "idx": 0, "src": "Spiked Knuckles", "dst": "Шипований кастет"}
+{"id": "WEAP:00004353:FULL:0", "rec": "WEAP", "form_id": "00004353", "edid": "WeapSniperRifle", "sub": "FULL", "idx": 0, "src": "Sniper Rifle", "dst": "Снайперська гвинтівка"}
+{"id": "WEAP:00004352:FULL:0", "rec": "WEAP", "form_id": "00004352", "edid": "WeapSuperSledge", "sub": "FULL", "idx": 0, "src": "Super Sledge", "dst": "Супермолот"}
+{"id": "WEAP:00004351:FULL:0", "rec": "WEAP", "form_id": "00004351", "edid": "WeapSledgehammer", "sub": "FULL", "idx": 0, "src": "Sledgehammer", "dst": "Кувалда"}
+{"id": "WEAP:00004350:FULL:0", "rec": "WEAP", "form_id": "00004350", "edid": "Weap10mmPistolSilenced", "sub": "FULL", "idx": 0, "src": "Silenced 10mm Pistol", "dst": "10-мм пістолет з глушником"}
+{"id": "WEAP:0000434F:FULL:0", "rec": "WEAP", "form_id": "0000434F", "edid": "Weap10mmPistol", "sub": "FULL", "idx": 0, "src": "10mm Pistol", "dst": "10-мм пістолет"}
+{"id": "WEAP:0000434E:FULL:0", "rec": "WEAP", "form_id": "0000434E", "edid": "WeapShishkebab", "sub": "FULL", "idx": 0, "src": "Shishkebab", "dst": "Шишкебаб"}
+{"id": "WEAP:0000434D:FULL:0", "rec": "WEAP", "form_id": "0000434D", "edid": "Weap44MagnumScoped", "sub": "FULL", "idx": 0, "src": "Scoped .44 Magnum", "dst": "Магнум .44 з прицілом"}
+{"id": "WEAP:0000434C:FULL:0", "rec": "WEAP", "form_id": "0000434C", "edid": "WeapShotgunSawedOff", "sub": "FULL", "idx": 0, "src": "Sawed-Off Shotgun", "dst": "Обріз"}
+{"id": "WEAP:0000434B:FULL:0", "rec": "WEAP", "form_id": "0000434B", "edid": "WeapRockItLauncher", "sub": "FULL", "idx": 0, "src": "Rock-It Launcher", "dst": "Хламомет"}
+{"id": "WEAP:00004349:FULL:0", "rec": "WEAP", "form_id": "00004349", "edid": "WeapRipper", "sub": "FULL", "idx": 0, "src": "Ripper", "dst": "Різник"}
+{"id": "WEAP:00004348:FULL:0", "rec": "WEAP", "form_id": "00004348", "edid": "WeapRailwayRifle", "sub": "FULL", "idx": 0, "src": "Railway Rifle", "dst": "Залізнична гвинтівка"}
+{"id": "WEAP:00004347:FULL:0", "rec": "WEAP", "form_id": "00004347", "edid": "WeapPowerFist", "sub": "FULL", "idx": 0, "src": "Power Fist", "dst": "Силовий кастет"}
+{"id": "WEAP:00004346:FULL:0", "rec": "WEAP", "form_id": "00004346", "edid": "WeapPoolCue", "sub": "FULL", "idx": 0, "src": "Pool Cue", "dst": "Більярдний кий"}
+{"id": "WEAP:00004345:FULL:0", "rec": "WEAP", "form_id": "00004345", "edid": "WeapPoliceBaton", "sub": "FULL", "idx": 0, "src": "Police Baton", "dst": "Поліцейський кийок"}
+{"id": "WEAP:00004344:FULL:0", "rec": "WEAP", "form_id": "00004344", "edid": "WeapPlasmaRifle", "sub": "FULL", "idx": 0, "src": "Plasma Rifle", "dst": "Плазмова гвинтівка"}
+{"id": "WEAP:00004343:FULL:0", "rec": "WEAP", "form_id": "00004343", "edid": "WeapPlasmaPistol", "sub": "FULL", "idx": 0, "src": "Plasma Pistol", "dst": "Плазмовий пістолет"}
+{"id": "WEAP:00004342:FULL:0", "rec": "WEAP", "form_id": "00004342", "edid": "WeapNukaCocktail", "sub": "FULL", "idx": 0, "src": "Nuka-Grenade", "dst": "Нюка-граната"}
+{"id": "WEAP:00004340:FULL:0", "rec": "WEAP", "form_id": "00004340", "edid": "WeapMissileLauncher", "sub": "FULL", "idx": 0, "src": "Missile Launcher", "dst": "Ракетомет"}
+{"id": "WEAP:0000433F:FULL:0", "rec": "WEAP", "form_id": "0000433F", "edid": "WeapMinigun", "sub": "FULL", "idx": 0, "src": "Minigun", "dst": "Мініґан"}
+{"id": "WEAP:0000433E:FULL:0", "rec": "WEAP", "form_id": "0000433E", "edid": "WeapMinePulse", "sub": "FULL", "idx": 0, "src": "Pulse Mine", "dst": "Імпульсна міна"}
+{"id": "WEAP:0000433D:FULL:0", "rec": "WEAP", "form_id": "0000433D", "edid": "WeapMinePlasma", "sub": "FULL", "idx": 0, "src": "Plasma Mine", "dst": "Плазмова міна"}
+{"id": "WEAP:0000433C:FULL:0", "rec": "WEAP", "form_id": "0000433C", "edid": "WeapMineFrag", "sub": "FULL", "idx": 0, "src": "Frag Mine", "dst": "Осколкова міна"}
+{"id": "WEAP:0000433A:FULL:0", "rec": "WEAP", "form_id": "0000433A", "edid": "WeapMineBottlecap", "sub": "FULL", "idx": 0, "src": "Bottlecap Mine", "dst": "Міна з кришечок"}
+{"id": "WEAP:00004339:FULL:0", "rec": "WEAP", "form_id": "00004339", "edid": "WeapMesmetron", "sub": "FULL", "idx": 0, "src": "Mesmetron", "dst": "Месметрон"}
+{"id": "WEAP:00004337:FULL:0", "rec": "WEAP", "form_id": "00004337", "edid": "WeapLeadPipe", "sub": "FULL", "idx": 0, "src": "Lead Pipe", "dst": "Свинцева труба"}
+{"id": "WEAP:00004336:FULL:0", "rec": "WEAP", "form_id": "00004336", "edid": "WeapLaserRifle", "sub": "FULL", "idx": 0, "src": "Laser Rifle", "dst": "Лазерна гвинтівка"}
+{"id": "WEAP:00004335:FULL:0", "rec": "WEAP", "form_id": "00004335", "edid": "WeapLaserPistol", "sub": "FULL", "idx": 0, "src": "Laser Pistol", "dst": "Лазерний пістолет"}
+{"id": "WEAP:00004334:FULL:0", "rec": "WEAP", "form_id": "00004334", "edid": "WeapKnife", "sub": "FULL", "idx": 0, "src": "Knife", "dst": "Ніж"}
+{"id": "WEAP:00004333:FULL:0", "rec": "WEAP", "form_id": "00004333", "edid": "WeapHuntingRifle", "sub": "FULL", "idx": 0, "src": "Hunting Rifle", "dst": "Мисливська гвинтівка"}
+{"id": "WEAP:00004332:FULL:0", "rec": "WEAP", "form_id": "00004332", "edid": "WeapGrenadePlasma", "sub": "FULL", "idx": 0, "src": "Plasma Grenade", "dst": "Плазмова граната"}
+{"id": "WEAP:00004331:FULL:0", "rec": "WEAP", "form_id": "00004331", "edid": "WeapGrenadePulse", "sub": "FULL", "idx": 0, "src": "Pulse Grenade", "dst": "Імпульсна граната"}
+{"id": "WEAP:00004330:FULL:0", "rec": "WEAP", "form_id": "00004330", "edid": "WeapGrenadeFrag", "sub": "FULL", "idx": 0, "src": "Frag Grenade", "dst": "Осколкова граната"}
+{"id": "WEAP:0000432E:FULL:0", "rec": "WEAP", "form_id": "0000432E", "edid": "WeapGatlingLaser", "sub": "FULL", "idx": 0, "src": "Gatling Laser", "dst": "Лазер Ґатлінґа"}
+{"id": "WEAP:0000432D:FULL:0", "rec": "WEAP", "form_id": "0000432D", "edid": "WeapFlamer", "sub": "FULL", "idx": 0, "src": "Flamer", "dst": "Вогнемет"}
+{"id": "WEAP:0000432C:FULL:0", "rec": "WEAP", "form_id": "0000432C", "edid": "WeapFatman", "sub": "FULL", "idx": 0, "src": "Fat Man", "dst": "Товстун"}
+{"id": "WEAP:0000432B:FULL:0", "rec": "WEAP", "form_id": "0000432B", "edid": "WeapDeathclawGauntlet", "sub": "FULL", "idx": 0, "src": "Deathclaw Gauntlet", "dst": "Рукавиця кігтя смерті"}
+{"id": "WEAP:0000432A:FULL:0", "rec": "WEAP", "form_id": "0000432A", "edid": "WeapDartGun", "sub": "FULL", "idx": 0, "src": "Dart Gun", "dst": "Дротикомет"}
+{"id": "WEAP:00004328:FULL:0", "rec": "WEAP", "form_id": "00004328", "edid": "WeapTireIron", "sub": "FULL", "idx": 0, "src": "Tire Iron", "dst": "Монтування"}
+{"id": "WEAP:00004327:FULL:0", "rec": "WEAP", "form_id": "00004327", "edid": "WeapShotgunCombat", "sub": "FULL", "idx": 0, "src": "Combat Shotgun", "dst": "Бойовий дробовик"}
+{"id": "WEAP:00004326:FULL:0", "rec": "WEAP", "form_id": "00004326", "edid": "WeapKnifeCombat", "sub": "FULL", "idx": 0, "src": "Combat Knife", "dst": "Бойовий ніж"}
+{"id": "WEAP:00004325:FULL:0", "rec": "WEAP", "form_id": "00004325", "edid": "WeapChinesePistol", "sub": "FULL", "idx": 0, "src": "Chinese Pistol", "dst": "Китайський пістолет"}
+{"id": "WEAP:00004324:FULL:0", "rec": "WEAP", "form_id": "00004324", "edid": "WeapBrassKnuckles", "sub": "FULL", "idx": 0, "src": "Brass Knuckles", "dst": "Кастет"}
+{"id": "WEAP:00004323:FULL:0", "rec": "WEAP", "form_id": "00004323", "edid": "WeapBBGun", "sub": "FULL", "idx": 0, "src": "BB Gun", "dst": "Пневматична рушниця"}
+{"id": "WEAP:00004322:FULL:0", "rec": "WEAP", "form_id": "00004322", "edid": "WeapAlienBlaster", "sub": "FULL", "idx": 0, "src": "Alien Blaster", "dst": "Бластер прибульців"}
+{"id": "WEAP:00004321:FULL:0", "rec": "WEAP", "form_id": "00004321", "edid": "Weap10mmSubmachineGun", "sub": "FULL", "idx": 0, "src": "10mm Submachine Gun", "dst": "10-мм пістолет-кулемет"}
+{"id": "WEAP:0000421C:FULL:0", "rec": "WEAP", "form_id": "0000421C", "edid": "WeapBaseballBat", "sub": "FULL", "idx": 0, "src": "Baseball Bat", "dst": "Бейсбольна бита"}
+{"id": "WEAP:0000080B:FULL:0", "rec": "WEAP", "form_id": "0000080B", "edid": "WeapChineseAssaultRifle", "sub": "FULL", "idx": 0, "src": "Chinese Assault Rifle", "dst": "Китайська штурмова гвинтівка"}
+{"id": "WEAP:0000080A:FULL:0", "rec": "WEAP", "form_id": "0000080A", "edid": "Weap32CaliberPistol", "sub": "FULL", "idx": 0, "src": ".32 Pistol", "dst": "Пістолет .32"}
+{"id": "AMMO:000615AF:FULL:0", "rec": "AMMO", "form_id": "000615AF", "edid": "AmmoElectronChargePackRobot", "sub": "FULL", "idx": 0, "src": "Electron Charge Pack", "dst": "Електронний заряд"}
+{"id": "AMMO:000615A8:FULL:0", "rec": "AMMO", "form_id": "000615A8", "edid": "Ammo5mmRobot", "sub": "FULL", "idx": 0, "src": "5mm Round", "dst": "Набій 5 мм"}
+{"id": "AMMO:0004C5F9:FULL:0", "rec": "AMMO", "form_id": "0004C5F9", "edid": "AmmoShotgunShellRobot", "sub": "FULL", "idx": 0, "src": "Shotgun Shell", "dst": "Дробовий набій"}
+{"id": "AMMO:00056634:FULL:0", "rec": "AMMO", "form_id": "00056634", "edid": "AmmoMirelurkKing", "sub": "FULL", "idx": 0, "src": "Sonic Energy", "dst": "Звукова енергія"}
+{"id": "AMMO:000B8791:FULL:0", "rec": "AMMO", "form_id": "000B8791", "edid": "AmmoAntSpit", "sub": "FULL", "idx": 0, "src": "Missile", "dst": "Ракета"}
+{"id": "AMMO:0006B53E:FULL:0", "rec": "AMMO", "form_id": "0006B53E", "edid": "AmmoElectronChargePack", "sub": "FULL", "idx": 0, "src": "Electron Charge Pack", "dst": "Електронний заряд"}
+{"id": "AMMO:0006B53D:FULL:0", "rec": "AMMO", "form_id": "0006B53D", "edid": "Ammo5mm", "sub": "FULL", "idx": 0, "src": "5mm Round", "dst": "Набій 5 мм"}
+{"id": "AMMO:0006B53C:FULL:0", "rec": "AMMO", "form_id": "0006B53C", "edid": "Ammo308Caliber", "sub": "FULL", "idx": 0, "src": ".308 Caliber Round", "dst": "Набій .308"}
+{"id": "AMMO:00078CC5:FULL:0", "rec": "AMMO", "form_id": "00078CC5", "edid": "AmmoMissileRobot", "sub": "FULL", "idx": 0, "src": "Missile", "dst": "Ракета"}
+{"id": "AMMO:00078CC4:FULL:0", "rec": "AMMO", "form_id": "00078CC4", "edid": "Ammo556mmRobot", "sub": "FULL", "idx": 0, "src": "5.56mm Round", "dst": "Набій 5.56 мм"}
+{"id": "AMMO:00078CC3:FULL:0", "rec": "AMMO", "form_id": "00078CC3", "edid": "AmmoMicroFusionCellRobot", "sub": "FULL", "idx": 0, "src": "Microfusion Cell", "dst": "Мікроядерна батарея"}
+{"id": "AMMO:00078CC2:FULL:0", "rec": "AMMO", "form_id": "00078CC2", "edid": "AmmoSmallEnergyCellRobot", "sub": "FULL", "idx": 0, "src": "Energy Cell", "dst": "Енергобатарея"}
+{"id": "AMMO:00078CC1:FULL:0", "rec": "AMMO", "form_id": "00078CC1", "edid": "AmmoFlamerFuelRobot", "sub": "FULL", "idx": 0, "src": "Flamer Fuel", "dst": "Пальне вогнемета"}
+{"id": "AMMO:0006A80D:FULL:0", "rec": "AMMO", "form_id": "0006A80D", "edid": "AmmoMesmetronPowerCell", "sub": "FULL", "idx": 0, "src": "Mesmetron Power Cell", "dst": "Батарея Месметрона"}
+{"id": "AMMO:0005F706:FULL:0", "rec": "AMMO", "form_id": "0005F706", "edid": "AmmoCentaurSpit", "sub": "FULL", "idx": 0, "src": "Missile", "dst": "Ракета"}
+{"id": "AMMO:00047419:FULL:0", "rec": "AMMO", "form_id": "00047419", "edid": "AmmoBloasflyDart", "sub": "FULL", "idx": 0, "src": "Dart", "dst": "Дротик"}
+{"id": "AMMO:00029384:FULL:0", "rec": "AMMO", "form_id": "00029384", "edid": "AmmoRailwaySpikes", "sub": "FULL", "idx": 0, "src": "Railway Spikes", "dst": "Залізничні костилі"}
+{"id": "AMMO:00029383:FULL:0", "rec": "AMMO", "form_id": "00029383", "edid": "AmmoMissile", "sub": "FULL", "idx": 0, "src": "Missile", "dst": "Ракета"}
+{"id": "AMMO:0002937E:FULL:0", "rec": "AMMO", "form_id": "0002937E", "edid": "Ammo44magnum", "sub": "FULL", "idx": 0, "src": ".44  Round, Magnum", "dst": "Набій .44 Магнум"}
+{"id": "AMMO:00029371:FULL:0", "rec": "AMMO", "form_id": "00029371", "edid": "AmmoFlamerFuel", "sub": "FULL", "idx": 0, "src": "Flamer Fuel", "dst": "Пальне вогнемета"}
+{"id": "AMMO:0002936E:FULL:0", "rec": "AMMO", "form_id": "0002936E", "edid": "AmmoDart", "sub": "FULL", "idx": 0, "src": "Dart", "dst": "Дротик"}
+{"id": "AMMO:00029364:FULL:0", "rec": "AMMO", "form_id": "00029364", "edid": "AmmoAlienPowerCell", "sub": "FULL", "idx": 0, "src": "Alien Power Cell", "dst": "Енергокомірка прибульців"}
+{"id": "AMMO:0002935B:FULL:0", "rec": "AMMO", "form_id": "0002935B", "edid": "AmmoBB", "sub": "FULL", "idx": 0, "src": "BB", "dst": "Кулька BB"}
+{"id": "AMMO:00028EEA:FULL:0", "rec": "AMMO", "form_id": "00028EEA", "edid": "AmmoShotgunShell", "sub": "FULL", "idx": 0, "src": "Shotgun Shell", "dst": "Дробовий набій"}
+{"id": "AMMO:000207F7:FULL:0", "rec": "AMMO", "form_id": "000207F7", "edid": "Ammo32Caliber", "sub": "FULL", "idx": 0, "src": ".32 Caliber Round", "dst": "Набій .32"}
+{"id": "AMMO:00020799:FULL:0", "rec": "AMMO", "form_id": "00020799", "edid": "ammoFatMan", "sub": "FULL", "idx": 0, "src": "Mini Nuke", "dst": "Міні-ядерка"}
+{"id": "AMMO:00020772:FULL:0", "rec": "AMMO", "form_id": "00020772", "edid": "AmmoSmallEnergyCell", "sub": "FULL", "idx": 0, "src": "Energy Cell", "dst": "Енергобатарея"}
+{"id": "AMMO:00004485:FULL:0", "rec": "AMMO", "form_id": "00004485", "edid": "AmmoMicroFusionCell", "sub": "FULL", "idx": 0, "src": "Microfusion Cell", "dst": "Мікроядерна батарея"}
+{"id": "AMMO:00004241:FULL:0", "rec": "AMMO", "form_id": "00004241", "edid": "Ammo10mm", "sub": "FULL", "idx": 0, "src": "10mm Round", "dst": "Набій 10 мм"}
+{"id": "AMMO:00004240:FULL:0", "rec": "AMMO", "form_id": "00004240", "edid": "Ammo556mm", "sub": "FULL", "idx": 0, "src": "5.56mm Round", "dst": "Набій 5.56 мм"}
+{"id": "ALCH:0007C10D:FULL:0", "rec": "ALCH", "form_id": "0007C10D", "edid": "BloatflyMeat", "sub": "FULL", "idx": 0, "src": "Bloatfly Meat", "dst": "М'ясо дутня"}
+{"id": "ALCH:00065175:FULL:0", "rec": "ALCH", "form_id": "00065175", "edid": "MirelurkMeatHatchling", "sub": "FULL", "idx": 0, "src": "Hatchling Mirelurk Meat", "dst": "М'ясо малого болотника"}
+{"id": "ALCH:000552CE:FULL:0", "rec": "ALCH", "form_id": "000552CE", "edid": "MirelurkMeatSoftshell", "sub": "FULL", "idx": 0, "src": "Softshell Mirelurk Meat", "dst": "М'ясо м'якопанцирника"}
+{"id": "ALCH:000C9CF4:FULL:0", "rec": "ALCH", "form_id": "000C9CF4", "edid": "MS09Ultrajet", "sub": "FULL", "idx": 0, "src": "Ultrajet", "dst": "Ультраджет"}
+{"id": "ALCH:000BF7C7:FULL:0", "rec": "ALCH", "form_id": "000BF7C7", "edid": "MS15Mentat03", "sub": "FULL", "idx": 0, "src": "Orange Mentats", "dst": "Апельсиновий Ментат"}
+{"id": "ALCH:000BF7C6:FULL:0", "rec": "ALCH", "form_id": "000BF7C6", "edid": "MS15Mentat02", "sub": "FULL", "idx": 0, "src": "Berry Mentats", "dst": "Ягідний Ментат"}
+{"id": "ALCH:000BF7C5:FULL:0", "rec": "ALCH", "form_id": "000BF7C5", "edid": "MS15Mentat01", "sub": "FULL", "idx": 0, "src": "Grape Mentats", "dst": "Виноградний Ментат"}
+{"id": "ALCH:000ABD17:FULL:0", "rec": "ALCH", "form_id": "000ABD17", "edid": "MoleRatWonderMeat", "sub": "FULL", "idx": 0, "src": "Mole Rat Wonder Meat", "dst": "Диво-м'ясо кротощура"}
+{"id": "ALCH:0009C957:FULL:0", "rec": "ALCH", "form_id": "0009C957", "edid": "RadroachMeat", "sub": "FULL", "idx": 0, "src": "Radroach Meat", "dst": "М'ясо радтаргана"}
+{"id": "ALCH:00095F48:FULL:0", "rec": "ALCH", "form_id": "00095F48", "edid": "MS05NukalurkMeat", "sub": "FULL", "idx": 0, "src": "NukaLurk Meat", "dst": "М'ясо нюка-болотника"}
+{"id": "ALCH:00085ABB:FULL:0", "rec": "ALCH", "form_id": "00085ABB", "edid": "MS04FireAntNectar", "sub": "FULL", "idx": 0, "src": "Fire Ant Nectar", "dst": "Нектар вогняної мурахи"}
+{"id": "ALCH:0008C564:FULL:0", "rec": "ALCH", "form_id": "0008C564", "edid": "RadioactiveGumDrops", "sub": "FULL", "idx": 0, "src": "Gum Drops", "dst": "Мармеладки"}
+{"id": "ALCH:0008C562:FULL:0", "rec": "ALCH", "form_id": "0008C562", "edid": "PotatoCrisps", "sub": "FULL", "idx": 0, "src": "Potato Crisps", "dst": "Картопляні чипси"}
+{"id": "ALCH:0008C560:FULL:0", "rec": "ALCH", "form_id": "0008C560", "edid": "Bubblegum", "sub": "FULL", "idx": 0, "src": "Bubblegum", "dst": "Жуйка"}
+{"id": "ALCH:0008C55E:FULL:0", "rec": "ALCH", "form_id": "0008C55E", "edid": "PorkNBeans", "sub": "FULL", "idx": 0, "src": "Pork N' Beans", "dst": "Свинина з бобами"}
+{"id": "ALCH:0008C55C:FULL:0", "rec": "ALCH", "form_id": "0008C55C", "edid": "YumYumDeviledEggs", "sub": "FULL", "idx": 0, "src": "YumYum Deviled Eggs", "dst": "Яйця «Ям-Ям»"}
+{"id": "ALCH:0008C55A:FULL:0", "rec": "ALCH", "form_id": "0008C55A", "edid": "FancyLadsSnackCakes", "sub": "FULL", "idx": 0, "src": "Fancy Lads Snack Cakes", "dst": "Тістечка «Фенсі Ледс»"}
+{"id": "ALCH:0008C558:FULL:0", "rec": "ALCH", "form_id": "0008C558", "edid": "InstaMash", "sub": "FULL", "idx": 0, "src": "InstaMash", "dst": "Пюре «ІнстаМеш»"}
+{"id": "ALCH:0008C556:FULL:0", "rec": "ALCH", "form_id": "0008C556", "edid": "BlamcoMacandCheese", "sub": "FULL", "idx": 0, "src": "Blamco Mac and Cheese", "dst": "Макарони з сиром «Бламко»"}
+{"id": "ALCH:0008C554:FULL:0", "rec": "ALCH", "form_id": "0008C554", "edid": "DandyBoyApples", "sub": "FULL", "idx": 0, "src": "Dandy Boy Apples", "dst": "Яблука «Денді Бой»"}
+{"id": "ALCH:0008C552:FULL:0", "rec": "ALCH", "form_id": "0008C552", "edid": "Cram", "sub": "FULL", "idx": 0, "src": "Cram", "dst": "Консерви «Крем»"}
+{"id": "ALCH:0008C551:FULL:0", "rec": "ALCH", "form_id": "0008C551", "edid": "SugarBombs01", "sub": "FULL", "idx": 0, "src": "Sugar Bombs", "dst": "Цукрові бомби"}
+{"id": "ALCH:0007E173:FULL:0", "rec": "ALCH", "form_id": "0007E173", "edid": "StrangeMeatPie", "sub": "FULL", "idx": 0, "src": "Strange Meat Pie", "dst": "Пиріг із дивного м'яса"}
+{"id": "ALCH:00050F8F:FULL:0", "rec": "ALCH", "form_id": "00050F8F", "edid": "Morphine", "sub": "FULL", "idx": 0, "src": "Med-X", "dst": "Мед-Ікс"}
+{"id": "ALCH:00049076:FULL:0", "rec": "ALCH", "form_id": "00049076", "edid": "MS05FinNukaPie", "sub": "FULL", "idx": 0, "src": "Miss. Quantum Pie", "dst": "Місс. квантовий пиріг"}
+{"id": "ALCH:00043E94:FULL:0", "rec": "ALCH", "form_id": "00043E94", "edid": "StealthBoy", "sub": "FULL", "idx": 0, "src": "Stealth Boy", "dst": "Стелс-Бой"}
+{"id": "ALCH:00040DCB:FULL:0", "rec": "ALCH", "form_id": "00040DCB", "edid": "MS05IceNukaCola", "sub": "FULL", "idx": 0, "src": "Ice Cold Nuka-Cola", "dst": "Крижана Нюка-Кола"}
+{"id": "ALCH:0003C345:FULL:0", "rec": "ALCH", "form_id": "0003C345", "edid": "AntMeat", "sub": "FULL", "idx": 0, "src": "Ant Meat", "dst": "М'ясо мурахи"}
+{"id": "ALCH:00038E0C:FULL:0", "rec": "ALCH", "form_id": "00038E0C", "edid": "CaveFungus", "sub": "FULL", "idx": 0, "src": "Cave Fungus", "dst": "Печерний гриб"}
+{"id": "ALCH:00034051:FULL:0", "rec": "ALCH", "form_id": "00034051", "edid": "BloodPack", "sub": "FULL", "idx": 0, "src": "Blood Pack", "dst": "Пакет крові"}
+{"id": "ALCH:00034050:FULL:0", "rec": "ALCH", "form_id": "00034050", "edid": "DogMeat", "sub": "FULL", "idx": 0, "src": "Dog Meat", "dst": "Собаче м'ясо"}
+{"id": "ALCH:0003404F:FULL:0", "rec": "ALCH", "form_id": "0003404F", "edid": "HumanFlesh", "sub": "FULL", "idx": 0, "src": "Human Flesh", "dst": "Людська плоть"}
+{"id": "ALCH:0003404E:FULL:0", "rec": "ALCH", "form_id": "0003404E", "edid": "MirelurkMeat", "sub": "FULL", "idx": 0, "src": "Mirelurk Meat", "dst": "М'ясо болотника"}
+{"id": "ALCH:0003404D:FULL:0", "rec": "ALCH", "form_id": "0003404D", "edid": "MirelurkCakes", "sub": "FULL", "idx": 0, "src": "Mirelurk Cakes", "dst": "Котлети з болотника"}
+{"id": "ALCH:0003404C:FULL:0", "rec": "ALCH", "form_id": "0003404C", "edid": "MoleRatMeat", "sub": "FULL", "idx": 0, "src": "Mole Rat Meat", "dst": "М'ясо кротощура"}
+{"id": "ALCH:0003404B:FULL:0", "rec": "ALCH", "form_id": "0003404B", "edid": "YaoGuaiMeat", "sub": "FULL", "idx": 0, "src": "Yao Guai Meat", "dst": "М'ясо яо-гая"}
+{"id": "ALCH:0003404A:FULL:0", "rec": "ALCH", "form_id": "0003404A", "edid": "Wine", "sub": "FULL", "idx": 0, "src": "Wine", "dst": "Вино"}
+{"id": "ALCH:00034049:FULL:0", "rec": "ALCH", "form_id": "00034049", "edid": "Mutfruit2", "sub": "FULL", "idx": 0, "src": "Mutfruit", "dst": "Мутафрукт"}
+{"id": "ALCH:0003359C:FULL:0", "rec": "ALCH", "form_id": "0003359C", "edid": "JunkFood", "sub": "FULL", "idx": 0, "src": "Junk Food", "dst": "Шкідлива їжа"}
+{"id": "ALCH:00033068:FULL:0", "rec": "ALCH", "form_id": "00033068", "edid": "AntQueenPheromones", "sub": "FULL", "idx": 0, "src": "Ant Queen Pheromones", "dst": "Феромони матки мурах"}
+{"id": "ALCH:00032C75:FULL:0", "rec": "ALCH", "form_id": "00032C75", "edid": "Whiskey", "sub": "FULL", "idx": 0, "src": "Whiskey", "dst": "Віскі"}
+{"id": "ALCH:00032C74:FULL:0", "rec": "ALCH", "form_id": "00032C74", "edid": "Vodka", "sub": "FULL", "idx": 0, "src": "Vodka", "dst": "Горілка"}
+{"id": "ALCH:0003194A:FULL:0", "rec": "ALCH", "form_id": "0003194A", "edid": "SquirrelStew", "sub": "FULL", "idx": 0, "src": "Squirrel Stew", "dst": "Рагу з білки"}
+{"id": "ALCH:00031949:FULL:0", "rec": "ALCH", "form_id": "00031949", "edid": "SquirrelOnAStick", "sub": "FULL", "idx": 0, "src": "Squirrel on a Stick", "dst": "Білка на паличці"}
+{"id": "ALCH:00031948:FULL:0", "rec": "ALCH", "form_id": "00031948", "edid": "SquirrelBits", "sub": "FULL", "idx": 0, "src": "Crispy Squirrel Bits", "dst": "Хрусткі шматочки білки"}
+{"id": "ALCH:00031020:FULL:0", "rec": "ALCH", "form_id": "00031020", "edid": "AntNectar", "sub": "FULL", "idx": 0, "src": "Ant Nectar", "dst": "Мурашиний нектар"}
+{"id": "ALCH:00030A23:FULL:0", "rec": "ALCH", "form_id": "00030A23", "edid": "CG02Sweetroll", "sub": "FULL", "idx": 0, "src": "Sweetroll", "dst": "Солодкий рулет"}
+{"id": "ALCH:0002E376:FULL:0", "rec": "ALCH", "form_id": "0002E376", "edid": "StrangeMeat", "sub": "FULL", "idx": 0, "src": "Strange Meat", "dst": "Дивне м'ясо"}
+{"id": "ALCH:000284F9:FULL:0", "rec": "ALCH", "form_id": "000284F9", "edid": "MS05NukaColaQtm", "sub": "FULL", "idx": 0, "src": "Nuka-Cola Quantum", "dst": "Квантова Нюка-Кола"}
+{"id": "ALCH:000293A9:FULL:0", "rec": "ALCH", "form_id": "000293A9", "edid": "SalisburySteak", "sub": "FULL", "idx": 0, "src": "Salisbury Steak", "dst": "Стейк «Солсбері»"}
+{"id": "ALCH:000151A4:FULL:0", "rec": "ALCH", "form_id": "000151A4", "edid": "WaterUnpurified", "sub": "FULL", "idx": 0, "src": "Dirty Water", "dst": "Брудна вода"}
+{"id": "ALCH:000151A3:FULL:0", "rec": "ALCH", "form_id": "000151A3", "edid": "WaterPurified", "sub": "FULL", "idx": 0, "src": "Purified Water", "dst": "Очищена вода"}
+{"id": "ALCH:000151A1:FULL:0", "rec": "ALCH", "form_id": "000151A1", "edid": "Scotch", "sub": "FULL", "idx": 0, "src": "Scotch", "dst": "Скотч"}
+{"id": "ALCH:000151A0:FULL:0", "rec": "ALCH", "form_id": "000151A0", "edid": "Potato", "sub": "FULL", "idx": 0, "src": "Fresh Potato", "dst": "Свіжа картопля"}
+{"id": "ALCH:0001519F:FULL:0", "rec": "ALCH", "form_id": "0001519F", "edid": "Pear", "sub": "FULL", "idx": 0, "src": "Fresh Pear", "dst": "Свіжа груша"}
+{"id": "ALCH:0001519E:FULL:0", "rec": "ALCH", "form_id": "0001519E", "edid": "NukaCola", "sub": "FULL", "idx": 0, "src": "Nuka-Cola", "dst": "Нюка-Кола"}
+{"id": "ALCH:0001519D:FULL:0", "rec": "ALCH", "form_id": "0001519D", "edid": "Noodles", "sub": "FULL", "idx": 0, "src": "Noodles", "dst": "Локшина"}
+{"id": "ALCH:0001519C:FULL:0", "rec": "ALCH", "form_id": "0001519C", "edid": "Mutfruit1", "sub": "FULL", "idx": 0, "src": "Crunchy Mutfruit", "dst": "Хрусткий мутафрукт"}
+{"id": "ALCH:0001519B:FULL:0", "rec": "ALCH", "form_id": "0001519B", "edid": "IguanaOnAStick", "sub": "FULL", "idx": 0, "src": "Iguana on a Stick", "dst": "Ігуана на паличці"}
+{"id": "ALCH:0001519A:FULL:0", "rec": "ALCH", "form_id": "0001519A", "edid": "IguanaBits", "sub": "FULL", "idx": 0, "src": "Iguana Bits", "dst": "Шматочки ігуани"}
+{"id": "ALCH:00015199:FULL:0", "rec": "ALCH", "form_id": "00015199", "edid": "Carrot", "sub": "FULL", "idx": 0, "src": "Fresh Carrot", "dst": "Свіжа морква"}
+{"id": "ALCH:00015198:FULL:0", "rec": "ALCH", "form_id": "00015198", "edid": "BrahminSteak", "sub": "FULL", "idx": 0, "src": "Brahmin Steak", "dst": "Стейк із браміна"}
+{"id": "ALCH:00015197:FULL:0", "rec": "ALCH", "form_id": "00015197", "edid": "Beer", "sub": "FULL", "idx": 0, "src": "Beer", "dst": "Пиво"}
+{"id": "ALCH:00015196:FULL:0", "rec": "ALCH", "form_id": "00015196", "edid": "Apple", "sub": "FULL", "idx": 0, "src": "Fresh Apple", "dst": "Свіже яблуко"}
+{"id": "ALCH:00015169:FULL:0", "rec": "ALCH", "form_id": "00015169", "edid": "Stimpak", "sub": "FULL", "idx": 0, "src": "Stimpak", "dst": "Стимпак"}
+{"id": "ALCH:00015168:FULL:0", "rec": "ALCH", "form_id": "00015168", "edid": "RadX", "sub": "FULL", "idx": 0, "src": "Rad-X", "dst": "Рад-Ікс"}
+{"id": "ALCH:00015167:FULL:0", "rec": "ALCH", "form_id": "00015167", "edid": "RadAway", "sub": "FULL", "idx": 0, "src": "RadAway", "dst": "Рад-Геть"}
+{"id": "ALCH:00015166:FULL:0", "rec": "ALCH", "form_id": "00015166", "edid": "Psycho", "sub": "FULL", "idx": 0, "src": "Psycho", "dst": "Психо"}
+{"id": "ALCH:00015165:FULL:0", "rec": "ALCH", "form_id": "00015165", "edid": "Mentats", "sub": "FULL", "idx": 0, "src": "Mentats", "dst": "Ментат"}
+{"id": "ALCH:00015164:FULL:0", "rec": "ALCH", "form_id": "00015164", "edid": "Jet", "sub": "FULL", "idx": 0, "src": "Jet", "dst": "Джет"}
+{"id": "ALCH:00015163:FULL:0", "rec": "ALCH", "form_id": "00015163", "edid": "Buffout", "sub": "FULL", "idx": 0, "src": "Buffout", "dst": "Баффут"}
